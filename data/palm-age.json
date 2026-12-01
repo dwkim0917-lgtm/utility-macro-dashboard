@@ -1,45 +1,634 @@
 {
   "note": "포스코인터내셔널 인니 팜농장 수령(식재연도) 분포. 원문 수치만 입력. PT.BIA = RSPO 인증심사 요약보고서(농장별 식재연도 표), PT.PAR = 2025 연차보고서(식재연도표 미공개 → 지역별 면적·평균 수령만). 갱신: PAR 연차보고서(매년 4월), BIA RSPO 심사보고서(연 1회) 확인 후 수정하고 updatedAt 변경.",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "bia": {
-    "name": "PT.BIA (PT Bio Inti Agrindo)", "region": "남파푸아주 메라우케군 울릴린", "cycle": "1차 식재(재식 없음)", "asOf": "2023-06 RSPO ASA-2 심사 기준(2024-06 PKS3 공고와 동일)",
-    "estates": ["Estate A", "플라즈마 Div1", "Estate B", "Estate C", "플라즈마 Div2~4"],
-    "rows": [
-      {"year": 2012, "ha": [1813.35, 0, 0, 0, 0]},
-      {"year": 2013, "ha": [3018.01, 0, 0, 0, 0]},
-      {"year": 2014, "ha": [22.39, 539.40, 2907.07, 0, 0]},
-      {"year": 2015, "ha": [9.10, 686.76, 3444.51, 2180.02, 0]},
-      {"year": 2016, "ha": [0, 0, 1352.06, 3881.95, 0]},
-      {"year": 2017, "ha": [0, 0, 1155.59, 1326.22, 3549.01]},
-      {"year": 2018, "ha": [0, 0, 6.91, 48.83, 0]}
+    "name": "PT.BIA (PT Bio Inti Agrindo)",
+    "region": "남파푸아주 메라우케군 울릴린",
+    "cycle": "1차 식재(재식 없음)",
+    "asOf": "2023-06 RSPO ASA-2 심사 기준(2024-06 PKS3 공고와 동일)",
+    "estates": [
+      "Estate A",
+      "플라즈마 Div1",
+      "Estate B",
+      "Estate C",
+      "플라즈마 Div2~4"
     ],
-    "yield": {"Estate A": 32.43, "플라즈마 Div1": 21.63, "Estate B": 34.00, "Estate C": 31.15, "플라즈마 Div2~4": 12.78},
+    "rows": [
+      {
+        "year": 2012,
+        "ha": [
+          1813.35,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "year": 2013,
+        "ha": [
+          3018.01,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "year": 2014,
+        "ha": [
+          22.39,
+          539.4,
+          2907.07,
+          0,
+          0
+        ]
+      },
+      {
+        "year": 2015,
+        "ha": [
+          9.1,
+          686.76,
+          3444.51,
+          2180.02,
+          0
+        ]
+      },
+      {
+        "year": 2016,
+        "ha": [
+          0,
+          0,
+          1352.06,
+          3881.95,
+          0
+        ]
+      },
+      {
+        "year": 2017,
+        "ha": [
+          0,
+          0,
+          1155.59,
+          1326.22,
+          3549.01
+        ]
+      },
+      {
+        "year": 2018,
+        "ha": [
+          0,
+          0,
+          6.91,
+          48.83,
+          0
+        ]
+      }
+    ],
+    "yield": {
+      "Estate A": 32.43,
+      "플라즈마 Div1": 21.63,
+      "Estate B": 34,
+      "Estate C": 31.15,
+      "플라즈마 Div2~4": 12.78
+    },
     "yieldBasis": "FFB t/ha, 2022-06~2023-05(심사 전 12개월)",
     "sources": [
-      {"title": "RSPO ASA-2 요약보고서 POM1(Estate A·플라즈마 Div1) p8", "url": "https://mutucertification.com/wp-content/uploads/2024/02/RSPO-ASA-2-Summary-Report-of-POM-1-PT-Bio-Inti-Agrindo-subsidiary-of-PT-Bio-Inti-Agrindo.pdf"},
-      {"title": "RSPO ASA-2 요약보고서 POM2(Estate B·C·플라즈마 Div2~4) p8", "url": "https://mutucertification.com/wp-content/uploads/2024/02/RSPO-ASA-2-Summary-Report-of-POM-2-PT-Bio-Inti-Agrindo-subsidiary-of-PT-Bio-Inti-Agrindo.pdf"}
+      {
+        "title": "RSPO ASA-2 요약보고서 POM1(Estate A·플라즈마 Div1) p8",
+        "url": "https://mutucertification.com/wp-content/uploads/2024/02/RSPO-ASA-2-Summary-Report-of-POM-1-PT-Bio-Inti-Agrindo-subsidiary-of-PT-Bio-Inti-Agrindo.pdf"
+      },
+      {
+        "title": "RSPO ASA-2 요약보고서 POM2(Estate B·C·플라즈마 Div2~4) p8",
+        "url": "https://mutucertification.com/wp-content/uploads/2024/02/RSPO-ASA-2-Summary-Report-of-POM-2-PT-Bio-Inti-Agrindo-subsidiary-of-PT-Bio-Inti-Agrindo.pdf"
+      }
     ]
   },
   "par": {
-    "name": "PT.PAR (PT Prime Agri Resources Tbk, 구 Sampoerna Agro, IDX SGRO)", "asOf": "2025년 말",
+    "name": "PT.PAR (PT Prime Agri Resources Tbk, 구 Sampoerna Agro, IDX SGRO)",
+    "asOf": "2025년 말",
     "regions": [
-      {"region": "수마트라(남수마트라)", "landHa": 106000, "plantedHa": 80000, "mills": "5기 · 360tph", "page": "p68"},
-      {"region": "칼리만탄(중·서칼리만탄)", "landHa": 69000, "plantedHa": 47000, "mills": "3기 · 150tph", "page": "p69"}
+      {
+        "region": "수마트라(남수마트라)",
+        "landHa": 106000,
+        "plantedHa": 80000,
+        "mills": "5기 · 360tph",
+        "page": "p68"
+      },
+      {
+        "region": "칼리만탄(중·서칼리만탄)",
+        "landHa": 69000,
+        "plantedHa": 47000,
+        "mills": "3기 · 150tph",
+        "page": "p69"
+      }
     ],
     "facts": [
-      ["식재면적(자사+플라즈마)", "약 127,000ha (수마트라 80k + 칼리만탄 47k)", "p105"],
-      ["자사농장(nucleus) 식재", "78,325ha", "p65"],
-      ["성숙(TM) 비율", "식재면적의 79%", "p105"],
-      ["평균 수령 · 자사농장", "15년 (대표 서한은 재식으로 약 16년 → 13년이라고 기술, 본문 간 불일치 → 13~15년)", "p105 · p47"],
-      ["평균 수령 · 플라즈마", "약 9년", "p105"],
-      ["생산성 정점 수령(회사 설명)", "8~15년 — '당사 농장은 정점 구간'", "p105"],
-      ["재식재 계획 2026", "자사농장 약 5,000ha (FFB 생산 최대 +1% 목표)", "p135"],
-      ["재식재 실적 2024~2025", "약 18,500ha — 재식 블록 FFB 23~27t/ha vs 평균 16~18t [2차 출처 1곳: 신한투자증권 인용 기사]", "fnnews 2026-11-30"]
+      [
+        "식재면적(자사+플라즈마)",
+        "약 127,000ha (수마트라 80k + 칼리만탄 47k)",
+        "p105"
+      ],
+      [
+        "자사농장(nucleus) 식재",
+        "78,325ha",
+        "p65"
+      ],
+      [
+        "성숙(TM) 비율",
+        "식재면적의 79%",
+        "p105"
+      ],
+      [
+        "평균 수령 · 자사농장",
+        "15년 (대표 서한은 재식으로 약 16년 → 13년이라고 기술, 본문 간 불일치 → 13~15년)",
+        "p105 · p47"
+      ],
+      [
+        "평균 수령 · 플라즈마",
+        "약 9년",
+        "p105"
+      ],
+      [
+        "생산성 정점 수령(회사 설명)",
+        "8~15년 — '당사 농장은 정점 구간'",
+        "p105"
+      ],
+      [
+        "재식재 계획 2026",
+        "자사농장 약 5,000ha (FFB 생산 최대 +1% 목표)",
+        "p135"
+      ],
+      [
+        "재식재 실적 2024~2025",
+        "약 18,500ha — 재식 블록 FFB 23~27t/ha vs 평균 16~18t [2차 출처 1곳: 신한투자증권 인용 기사]",
+        "fnnews 2026-11-30"
+      ]
     ],
-    "missing": "식재연도별(수령대별) 면적표는 연차보고서·POSCO인터 사업보고서·IR 모두 미공개 [미확보]. 자회사별 RSPO 보고서에 흩어져 있을 수 있음.",
+    "missing": "전사 식재연도별 표는 연차보고서·IR에 없음 → RSPO 단위별 보고서로 부분 구성(아래). 커버리지 약 47%.",
     "sources": [
-      {"title": "PT Prime Agri Resources 2025 Annual Report & Sustainability Report", "url": "https://cms.sampoernaagro.com/storage/files/shares/FILES/annual-reports/ARSR%202025%20SGRO%20(280426).pdf"},
-      {"title": "파이낸셜뉴스 2026-11-30 (신한투자증권 인용)", "url": "https://www.fnnews.com/news/202611300837210133"}
+      {
+        "title": "PT Prime Agri Resources 2025 Annual Report & Sustainability Report",
+        "url": "https://cms.sampoernaagro.com/storage/files/shares/FILES/annual-reports/ARSR%202025%20SGRO%20(280426).pdf"
+      },
+      {
+        "title": "파이낸셜뉴스 2026-11-30 (신한투자증권 인용)",
+        "url": "https://www.fnnews.com/news/202611300837210133"
+      }
+    ],
+    "units": [
+      {
+        "unit": "Hikmah Dua 자사농장 (Selapan Jaya 공장, PT Telaga Hikmah)",
+        "region": "남수마트라 OKI",
+        "asOf": "2022-11 감사",
+        "basis": "식재연도",
+        "kind": "자사",
+        "rows": [
+          [
+            1995,
+            1655.56
+          ],
+          [
+            1996,
+            249.11
+          ],
+          [
+            1997,
+            94.52
+          ],
+          [
+            2002,
+            15
+          ],
+          [
+            2005,
+            229.9
+          ],
+          [
+            2006,
+            43.9
+          ],
+          [
+            2008,
+            24
+          ],
+          [
+            2011,
+            34.8
+          ],
+          [
+            2012,
+            4
+          ]
+        ],
+        "src": {
+          "t": "Mutuagung RSPO ASA-1.1 p8-9",
+          "u": "https://mutucertification.com/wp-content/uploads/2023/03/RSPO-ASA-1.1-Summary-Report-of-Selapan-Jaya-POM-PT-Telaga-Hikmah-subsidiary-of-PT-Sampoerna-Agro-Tbk.pdf"
+        }
+      },
+      {
+        "unit": "KUD 11개 플라즈마 (Selapan Jaya 공장)",
+        "region": "남수마트라 OKI",
+        "asOf": "2022-11 감사",
+        "basis": "식재연도",
+        "kind": "플라즈마",
+        "rows": [
+          [
+            1994,
+            1377.25
+          ],
+          [
+            1995,
+            4027.06
+          ],
+          [
+            1996,
+            1248.72
+          ],
+          [
+            1997,
+            504.23
+          ],
+          [
+            2000,
+            75.13
+          ],
+          [
+            2001,
+            87.64
+          ],
+          [
+            2002,
+            104.13
+          ],
+          [
+            2021,
+            3714.72
+          ]
+        ],
+        "note": "2021 = 재식재",
+        "src": {
+          "t": "Mutuagung RSPO ASA-1.1 p8-9",
+          "u": "https://mutucertification.com/wp-content/uploads/2023/03/RSPO-ASA-1.1-Summary-Report-of-Selapan-Jaya-POM-PT-Telaga-Hikmah-subsidiary-of-PT-Sampoerna-Agro-Tbk.pdf"
+        }
+      },
+      {
+        "unit": "PT Gunung Tua Abadi (Sumber Sawit 공장)",
+        "region": "남수마트라 OKI",
+        "asOf": "2017-02 감사",
+        "basis": "5년 구간",
+        "kind": "자사+플라즈마",
+        "rows": [
+          [
+            "2011~15",
+            22.73
+          ],
+          [
+            "2006~10",
+            5585.34
+          ],
+          [
+            "2001~05",
+            2022.18
+          ],
+          [
+            "1996~2000",
+            2508.3
+          ],
+          [
+            "1991~95",
+            1100.91
+          ]
+        ],
+        "note": "구간 합 11,239ha vs 단위 면적 12,400ha(자사 10,471 + 플라즈마 1,929) — 원표 불일치",
+        "src": {
+          "t": "TUV Rheinland RSPO ASA1 Table 5 p9",
+          "u": "https://www.rspo.org/wp-content/uploads/Gunung_Tua_Abadi_Public_Summary_1st_RSPO.pdf"
+        }
+      },
+      {
+        "unit": "PT Mutiara Bunda Jaya (Permata Bunda 공장)",
+        "region": "남수마트라 OKI",
+        "asOf": "2017-07 감사",
+        "basis": "5년 구간",
+        "kind": "자사 2,781 + 플라즈마 10,641",
+        "rows": [
+          [
+            "2012~16",
+            459.87
+          ],
+          [
+            "2007~11",
+            120
+          ],
+          [
+            "2002~06",
+            134.97
+          ],
+          [
+            "1997~2001",
+            1117.77
+          ],
+          [
+            "1992~96",
+            9865.7
+          ],
+          [
+            "1986~91",
+            1724
+          ]
+        ],
+        "src": {
+          "t": "TUV Rheinland RSPO 1st Surveillance Table 5 p12",
+          "u": "https://rspo.org/wp-content/uploads/PT_Mutiara_Bunda_Jaya_POM_Public_Summary_Report.pdf"
+        }
+      },
+      {
+        "unit": "PT Aek Tarum (Belida 공장)",
+        "region": "남수마트라 OKI",
+        "asOf": "2017-03 감사",
+        "basis": "5년 구간",
+        "kind": "자사 3,286 + 플라즈마 7,307",
+        "rows": [
+          [
+            "2007~11",
+            75.7
+          ],
+          [
+            "2002~06",
+            74.9
+          ],
+          [
+            "1992~96",
+            7269.6
+          ],
+          [
+            "1986~91",
+            3172.53
+          ]
+        ],
+        "note": "원본 PDF 미확보 — 미러 사이트 텍스트만 확인(단일 출처). 2018~21년 자사 3,286ha 재식재 계획 기재",
+        "src": {
+          "t": "TUV RSPO 1st Surveillance(readkong 미러)",
+          "u": "https://www.readkong.com/page/roundtable-on-sustainable-palm-oil-public-summary-report-4941125"
+        }
+      },
+      {
+        "unit": "PT Usaha Agro Indonesia (Ulin·Kruing·Meranti + 협동조합 3)",
+        "region": "서칼리만탄 Ketapang",
+        "asOf": "2024-03 감사",
+        "basis": "수령 구간(2024 기준)",
+        "kind": "자사 7,955 + 플라즈마 2,168",
+        "rows": [
+          [
+            "0~3년",
+            1250.9
+          ],
+          [
+            "4~14년",
+            5423.49
+          ],
+          [
+            "15~25년",
+            3448.61
+          ],
+          [
+            "25년 초과",
+            0
+          ]
+        ],
+        "note": "최고령 식재 2006년",
+        "src": {
+          "t": "BSI RSPO ASA 1_1 p5",
+          "u": "https://www.bsigroup.com/siteassets/pdf/en/about-us/rspo/rspo-pc-public-summary-report-pt-uai-pom-asa-1-1.pdf"
+        }
+      }
+    ],
+    "unitsNote": "RSPO 인증 단위별 공개요약보고서의 식재연도(또는 구간) 표. 확보 합계 약 60,028ha = 식재면적 127천ha의 약 47%(수마트라 62%, 칼리만탄 22%). 이 중 36,415ha는 2017년 감사 자료라 이후 재식재(2023년 4,527ha 등)가 반영되지 않아 노령 비중이 과대. 미확보: Telaga Hikmah 자사 14,510ha, Sungai Rangit(중칼리만탄)·Lanang Agro Bersatu(서칼리만탄, ISPO만 보유). KUD Marga Mulya가 두 단위에 중복 기재됐을 가능성.",
+    "avgAge": [
+      [
+        "2017",
+        "자사 평균 10년",
+        "AR2017 p102"
+      ],
+      [
+        "2018",
+        "자사 10~11년(71%가 15년 미만) · 플라즈마 17년(32%가 15년 미만)",
+        "AR2018 p96·p29"
+      ],
+      [
+        "2023",
+        "자사 15년 · 플라즈마 16년",
+        "AR2023 p45·p96"
+      ],
+      [
+        "2024",
+        "자사 15년 · 플라즈마 13년",
+        "AR2024 p44·p101"
+      ],
+      [
+        "2025",
+        "자사 15년(서한은 16→13년) · 플라즈마 9년",
+        "AR2025 p105·p47"
+      ]
+    ]
+  },
+  "lx": {
+    "name": "LX인터내셔널 인니 팜농장 (전부 서칼리만탄, 지분 100%)",
+    "entities": [
+      [
+        "PT Parna Agromas (PAM)",
+        "스카다우군 블리탕힐리르",
+        "15,808 (인증범위)",
+        "5,319 + 플라즈마 3,562",
+        "60tph 1기",
+        "RSPO(2023~28)·ISPO",
+        "RSPO IC 2022"
+      ],
+      [
+        "PT Grand Utama Mandiri (GUM)",
+        "스카다우군 블리탕훌루",
+        "16,260",
+        "6,800",
+        "60tph 1기",
+        "ISPO",
+        "ISPO 2021"
+      ],
+      [
+        "PT Tintin Boyok Sawit Makmur (TBSM)",
+        "스카다우군 스카다우훌루",
+        "4,174",
+        "2,473(플라즈마 480 포함)",
+        "45tph(뉴스 1곳)",
+        "ISPO",
+        "ISPO 2021"
+      ],
+      [
+        "PT TBSM Dua",
+        "사나우군 카푸아스",
+        "3,201",
+        "1,780(플라즈마 395 포함)",
+        "없음",
+        "ISPO",
+        "ISPO 2021"
+      ]
+    ],
+    "entNote": "인증 문서 합계 식재 약 16.4천ha(PAM 플라즈마 포함 19.9천ha) vs 회사 IR \"24,000ha 식재면적\" — 차이 원인 [미확보]. 회사 공표 연 생산(천t, 품목 미명시): PAM 91 · TBSM 58 · GUM 41. 팜 4개 법인 매출 FY25 2,718억원 · 순이익 326억원(DART 종속기업 요약재무).",
+    "pam": {
+      "name": "PT Parna Agromas (PAM) 자사농장",
+      "estates": [
+        "Parna Utara 1",
+        "Parna Utara 2",
+        "Parna Tengah 1",
+        "Parna Tengah 2",
+        "Parna Selatan"
+      ],
+      "asOf": "2022-09 RSPO 최초인증 심사 기준 · 전부 성숙 · 1차 식재 · 향후 5년 재식재 계획 없음",
+      "rows": [
+        [
+          2000,
+          [
+            35.68,
+            0,
+            137.97,
+            82.26,
+            62.18
+          ]
+        ],
+        [
+          2006,
+          [
+            787.02,
+            0,
+            50.82,
+            57.35,
+            385.45
+          ]
+        ],
+        [
+          2007,
+          [
+            235.64,
+            5.85,
+            33.76,
+            17.74,
+            334.63
+          ]
+        ],
+        [
+          2008,
+          [
+            28.13,
+            2.23,
+            26,
+            2.82,
+            126.58
+          ]
+        ],
+        [
+          2009,
+          [
+            10.8,
+            0,
+            9.35,
+            0,
+            61.48
+          ]
+        ],
+        [
+          2010,
+          [
+            91.46,
+            5.51,
+            35.31,
+            5.27,
+            68.26
+          ]
+        ],
+        [
+          2011,
+          [
+            149.84,
+            168.92,
+            98.23,
+            92.38,
+            295.26
+          ]
+        ],
+        [
+          2012,
+          [
+            151.71,
+            205.47,
+            42.68,
+            160.84,
+            115.15
+          ]
+        ],
+        [
+          2013,
+          [
+            125.15,
+            189.27,
+            90.73,
+            69.83,
+            56.93
+          ]
+        ],
+        [
+          2014,
+          [
+            51,
+            119.97,
+            32.7,
+            13.56,
+            16.58
+          ]
+        ],
+        [
+          2015,
+          [
+            56.02,
+            78.15,
+            26.69,
+            10.35,
+            4.89
+          ]
+        ],
+        [
+          2016,
+          [
+            66.18,
+            83.21,
+            28.86,
+            11.83,
+            6.95
+          ]
+        ]
+      ],
+      "src": {
+        "t": "RSPO IC Summary Report PAM POM §1.6.1 (PDF p8~9)",
+        "u": "https://mutucertification.com/wp-content/uploads/2023/03/RSPO-IC-Summary-Report-of-PAM-POM-PT-Parna-Agromas-subsidiary-of-PT-Parna-Agromas.pdf"
+      }
+    },
+    "missing": "GUM·TBSM·TBSM Dua는 RSPO 비인증(ISPO만)이라 식재연도표 미공개 [미확보]. DART 생산용식물 미성숙분 장부가 FY25말 200.9억 → 3Q26말 148.1억원(성숙 전환 진행, 추론).",
+    "sources": [
+      {
+        "title": "ISPO GUM 2021",
+        "url": "https://mutucertification.com/wp-content/uploads/2021/07/Pengumuman-Publik-ISPO-Stage-2-PT-Grand-Utama-Mandiri.pdf"
+      },
+      {
+        "title": "ISPO TBSM 2021",
+        "url": "https://mutucertification.com/wp-content/uploads/2021/08/Pengumuman-Publik-ISPO-Stage-2-PT-Tintin-Boyok-Sawit-Makmur-1.pdf"
+      },
+      {
+        "title": "ISPO TBSM Dua 2021",
+        "url": "https://mutucertification.com/wp-content/uploads/2021/08/Pengumuman-Publik-ISPO-Stage-2-PT-Tintin-Boyok-Sawit-Makmur-Dua.pdf"
+      },
+      {
+        "title": "LX 회사소개서 2025-07",
+        "url": "https://www.lxinternational.com/asset/files/Introducing_LX_International_ENG(2507).pdf"
+      }
     ]
   }
 }
