@@ -404,7 +404,7 @@
         }
       }
     ],
-    "unitsNote": "RSPO 인증 단위별 공개요약보고서의 식재연도(또는 구간) 표. 확보 합계 약 60,028ha = 식재면적 127천ha의 약 47%(수마트라 62%, 칼리만탄 22%). 이 중 36,415ha는 2017년 감사 자료라 이후 재식재(2023년 4,527ha 등)가 반영되지 않아 노령 비중이 과대. 미확보: Telaga Hikmah 자사 14,510ha, Sungai Rangit(중칼리만탄)·Lanang Agro Bersatu(서칼리만탄, ISPO만 보유). KUD Marga Mulya가 두 단위에 중복 기재됐을 가능성.",
+    "unitsNote": "RSPO 인증 단위별 공개요약보고서의 식재연도(또는 구간) 표. 확보 단위 면적 합계 약 60,028ha = 식재면적 127천ha의 약 47%(표의 구간 합계 58,867ha와의 차이 1,161ha는 Gunung Tua Abadi 원표의 구간 합 불일치)(수마트라 62%, 칼리만탄 22%). 이 중 36,415ha는 2017년 감사 자료라 이후 재식재(2023년 4,527ha 등)가 반영되지 않아 노령 비중이 과대. 미확보: Telaga Hikmah 자사 14,510ha, Sungai Rangit(중칼리만탄)·Lanang Agro Bersatu(서칼리만탄, ISPO만 보유). KUD Marga Mulya가 두 단위에 중복 기재됐을 가능성.",
     "avgAge": [
       [
         "2017",
