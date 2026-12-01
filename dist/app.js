@@ -139,6 +139,9 @@ document.addEventListener('click',ev=>{const b=ev.target.closest('[data-star]');
 // ===== 복합 그래프 패널 (2026-10-13) — 유틸리티_매크로_자료_20261010.pdf 2~8장 재현. ★로 핵심 지표에 추가 =====
 const PCOL={blue:'#2a78d6',green:'#1a9a73',orange:'#e0892b',purple:'#5b4fd6',ink:'#203540',grey:'#9aa5aa',red:'#d85a30',teal:'#279a8a',lav:'#8a7ce0'};
 const PANELS=[
+ {id:'kdhc_heat',title:'지역난방공사 열판매량 · 기온 상관관계',group:'수요·가동',codes:['071320'],extra:()=>kdhcHeatExtra(),src:'DART 사업보고서 MD&A 열판매량 · DART 정기보고서 열 생산실적(분기 누적 차분) · Open-Meteo ERA5 서울 기온(연평균·난방도일 18°C)',subs:[
+  {title:'연간 열판매량 (천Gcal, 좌) · 서울 난방도일 (우)',from:'2012-01-01',unit:'천Gcal',unit2:'°C·일',series:[{id:'kdhc_heat_sales',type:'line',dots:true,color:'red',w:2.2,label:'열판매량(연)'},{id:'seoul_hdd_annual',axis:2,type:'line',dots:true,dash:true,color:'blue',label:'서울 난방도일(우축)'}]},
+  {title:'분기 열 생산량 (천Gcal) — 열판매 분기 대리지표',from:'2015-01-01',unit:'천Gcal',h:.6,series:[{id:'kdhc_heat_prod_q',type:'bars',monthly:true,label:'분기 열 생산량'}]}]},
  {id:'kdhc_oh',title:'지역난방공사 열병합 O/H(정기점검 보수공사) 일정',group:'수요·가동',codes:['071320'],extra:()=>kdhcOhExtra(),src:'지역난방공사 분기 실적발표 O/H 표(data/kdhc-oh.json) · 설비용량: 회사 홈페이지 전력사업 · 일별 정지 용량은 일정으로 자체 산출',subs:[
   {title:'정비 중 설비용량 (MW, 일별 · 오늘까지)',from:'2025-01-01',unit:'MW',h:.62,series:[{id:'kdhc_oh_mw',type:'area',color:'purple',label:'O/H 정지 용량'}]}]},
  {id:'nuclear',title:'원전 이용률 · 계획예방정비 기반 추정',group:'수요·가동',codes:['015760'],src:'KPX EPSIS 원자력 전력거래량 · 한수원 연간 이용률 · 한수원 계획예방정비 공시(매일) · E = 정비 반영 상한 → 실적 보정',extra:()=>ohExtra()+lifeExtra(),subs:[
@@ -596,3 +599,34 @@ function sparkExtra(){try{const S=payload.db.series,E=payload.sparkEst||{rows:[]
  const head=`<p class="p-sum">스파크 스프레드 최근 실적 <b>${L}: ${sg(sp.get(L))}</b> 원/kWh${e?` · <b>${e.month} 추정 ${sg(e.spark)}</b>${e.sparkLo!=null?` (범위 ${f(e.sparkLo)}~${f(e.sparkHi)})`:''}`:''} · 최근 12개월 평균 ${sg(y12)}. 음수 = SMP가 평균 LNG 연료비보다 낮음.</p>`;
  return head+`<div class="kd-wrap" style="max-height:420px;overflow:auto"><table class="kd-t"><thead><tr><th>월</th><th>SMP</th><th>LNG 연료비</th><th>스파크</th><th>전년동월 대비</th><th>유연탄 연료비</th><th>다크</th><th>LNG 가격결정 비율</th><th>구분</th></tr></thead><tbody>${body}</tbody></table></div>
  <p class="kd-n">원/kWh. 스파크 = 육지 SMP 월평균 − KPX LNG 연료비단가(전 LNG 발전기 평균, 용량요금 제외) · 다크 = SMP − 유연탄 연료비단가. 연료비단가는 KPX가 해당 월 초에 고시 → SMP만 추정하면 됨. 추정(E) SMP는 한전 모델(당월 일간 SMP 누적 + 연료비 모델, 범위 = 과거 오차) 값이며 월 공식 SMP 공표 시 실적으로 대체.</p>`;}catch(e){return `<p class="p-sum">스프레드 표 오류: ${esc(e.message)}</p>`;}}
+
+// ── 2026-12-02 지역난방공사 열판매량 vs 기온: 산점도 2개(수준·전년 대비 변화) + 회귀·상관계수 + 분기 누적 비교
+function kdhcHeatExtra(){try{const S=payload.db.series;const by=id=>new Map((S[id]||[]).map(r=>[r.date.slice(0,4),r.value]));const H=by('kdhc_heat_sales'),T=by('seoul_temp_annual'),D=by('seoul_hdd_annual');
+ const yrs=[...H.keys()].filter(y=>T.has(y)).sort();if(yrs.length<4)return '<p class="p-sum">열판매·기온 데이터 부족</p>';
+ const reg=(xs,ys)=>{const n=xs.length,mx=xs.reduce((s,v)=>s+v,0)/n,my=ys.reduce((s,v)=>s+v,0)/n;let sxy=0,sxx=0,syy=0;for(let i=0;i<n;i++){sxy+=(xs[i]-mx)*(ys[i]-my);sxx+=(xs[i]-mx)**2;syy+=(ys[i]-my)**2;}const b=sxy/sxx;return {b,a:my-b*mx,r:sxy/Math.sqrt(sxx*syy),n};};
+ const f=(v,d=0)=>v==null||!Number.isFinite(v)?'–':n(Math.round(v*10**d)/10**d,d);
+ const css=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim();const ink=css('--ink')||'#333',mut=css('--muted')||'#888',grid=css('--line')||'#ddd';
+ const scatter=(pts,xl,yl,xf,yf)=>{const W=360,Hh=240,L=46,R=10,Tp=10,B=34;const xs=pts.map(p=>p.x),ys=pts.map(p=>p.y);const pad=(lo,hi)=>{const d=(hi-lo)||1;return [lo-d*.08,hi+d*.08];};const [x0,x1]=pad(Math.min(...xs),Math.max(...xs)),[y0,y1]=pad(Math.min(...ys),Math.max(...ys));
+  const X=v=>L+(v-x0)/(x1-x0)*(W-L-R),Y=v=>Hh-B-(v-y0)/(y1-y0)*(Hh-B-Tp);const g=reg(xs,ys);const tk=(lo,hi,k)=>Array.from({length:k+1},(_,i)=>lo+(hi-lo)*i/k);
+  let s=`<svg viewBox="0 0 ${W} ${Hh}" style="width:100%;max-width:420px;height:auto" role="img" aria-label="${esc(yl)} 대 ${esc(xl)} 산점도">`;
+  for(const v of tk(y0,y1,4))s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${grid}" stroke-width=".5"/><text x="${L-4}" y="${Y(v)+3}" font-size="9" text-anchor="end" fill="${mut}">${yf(v)}</text>`;
+  for(const v of tk(x0,x1,4))s+=`<text x="${X(v)}" y="${Hh-B+12}" font-size="9" text-anchor="middle" fill="${mut}">${xf(v)}</text>`;
+  s+=`<line x1="${X(x0)}" y1="${Y(g.a+g.b*x0)}" x2="${X(x1)}" y2="${Y(g.a+g.b*x1)}" stroke="#d85a30" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+  for(const p of pts)s+=`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="3.5" fill="#2a78d6" fill-opacity=".85"><title>${p.lab}: ${xl} ${xf(p.x)}, ${yl} ${yf(p.y)}</title></circle><text x="${X(p.x)+5}" y="${Y(p.y)-4}" font-size="8.5" fill="${ink}">${p.lab}</text>`;
+  s+=`<text x="${(L+W-R)/2}" y="${Hh-4}" font-size="10" text-anchor="middle" fill="${ink}">${esc(xl)}</text><text x="10" y="${(Tp+Hh-B)/2}" font-size="10" text-anchor="middle" fill="${ink}" transform="rotate(-90 10 ${(Tp+Hh-B)/2})">${esc(yl)}</text></svg>`;return {svg:s,g};};
+ // ① 수준: 연평균기온 vs 열판매량
+ const p1=yrs.map(y=>({lab:"'"+y.slice(2),x:T.get(y),y:H.get(y)}));const s1=scatter(p1,'서울 연평균기온 (°C)','열판매량 (천Gcal)',v=>v.toFixed(1),v=>f(v));
+ // ② 변화: 난방도일 전년 대비 % vs 열판매량 전년 대비 % (공급세대 증가 추세를 일부 제거)
+ const ych=yrs.filter(y=>H.has(String(+y-1))&&D.has(y)&&D.has(String(+y-1)));const p2=ych.map(y=>({lab:"'"+y.slice(2),x:(D.get(y)/D.get(String(+y-1))-1)*100,y:(H.get(y)/H.get(String(+y-1))-1)*100}));const s2=p2.length>=4?scatter(p2,'난방도일 전년 대비 (%)','열판매량 전년 대비 (%)',v=>v.toFixed(0)+'%',v=>v.toFixed(0)+'%'):null;
+ // ③ 1°C 민감도(수준 회귀)와 해석
+ const g1=s1.g,g2=s2?.g;const lastY=yrs.at(-1);
+ // 분기 누적: 올해 vs 작년 같은 분기 누적
+ const Y=(S.kdhc_heat_prod_ytd||[]).slice().sort((a,b)=>a.date<b.date?-1:1);const L=Y.at(-1);const P=L&&Y.find(r=>r.date===(+L.date.slice(0,4)-1)+L.date.slice(4));
+ const ytd=L&&P?`<p class="p-sum">열 생산 연초 누적 <b>${L.date.slice(0,7)}: ${f(L.value)}천Gcal</b> · 전년 동기 ${f(P.value)} (<span class="${L.value>=P.value?'up':'dn'}">${((L.value/P.value-1)*100).toFixed(1)}%</span>) — 분기 공시 기준(판매량은 연 1회만 공시)</p>`:'';
+ const rows=yrs.slice().reverse().map(y=>{const py=String(+y-1);return `<tr><td>${y}</td><td class="num"><b>${f(H.get(y))}</b></td><td class="num">${H.has(py)?((H.get(y)/H.get(py)-1)*100).toFixed(1)+'%':'–'}</td><td class="num">${T.get(y).toFixed(2)}</td><td class="num">${f(D.get(y))}</td><td class="num">${D.has(py)?((D.get(y)/D.get(py)-1)*100).toFixed(1)+'%':'–'}</td></tr>`;}).join('');
+ return ytd+`<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;margin:6px 0">
+  <div><div class="kd-n"><b>① 연평균기온 vs 열판매량</b> · r = ${g1.r.toFixed(2)} · 기울기 ${f(g1.b)}천Gcal/°C · n=${g1.n}</div>${s1.svg}</div>
+  ${s2?`<div><div class="kd-n"><b>② 난방도일 변화 vs 열판매량 변화 (전년 대비)</b> · r = ${g2.r.toFixed(2)} · 난방도일 +1% → 판매량 ${g2.b>=0?'+':''}${g2.b.toFixed(2)}% · n=${g2.n}</div>${s2.svg}</div>`:''}</div>
+ <p class="kd-n">①은 수준 비교라 공급세대 증가(장기 추세)가 섞여 상관이 약하게 나올 수 있음 → ②처럼 전년 대비 변화끼리 비교하면 기온 효과가 더 잘 드러남(추세 성장분은 절편에 남음). 서울 기온은 수도권 중심 공급지역의 대리값(대구·청주·양산·광주전남 등 지방 지사 포함). 상관은 인과를 뜻하지 않음.</p>
+ <div class="kd-wrap" style="max-height:300px;overflow:auto"><table class="kd-t"><thead><tr><th>연도</th><th>열판매량(천Gcal)</th><th>전년 대비</th><th>서울 연평균기온(°C)</th><th>난방도일</th><th>전년 대비</th></tr></thead><tbody>${rows}</tbody></table></div>
+ <p class="kd-n">열판매량: DART 사업보고서 MD&A(냉수 제외, 최신 ${lastY}) · 분기 열 생산량: 정기보고서 열 생산실적 누적 차분 · 기온: Open-Meteo ERA5 서울 일평균, 난방도일 = Σmax(0, 18 − 일평균기온).</p>`;}catch(e){return `<p class="p-sum">열판매·기온 표 오류: ${esc(e.message)}</p>`;}}

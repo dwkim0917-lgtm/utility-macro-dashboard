@@ -142,6 +142,13 @@ catalog.push(item('kdhc_oh_mw','지역난방공사 · O/H 정지 용량(일별)'
  for(const [k,nm] of [['res','주택용'],['com','일반용'],['ind','산업용'],['tot','합계']])catalog.push(item('kp_sales_'+k,'한전 판매량 · '+nm+' (연)','전력·요금','TWh','연간',KA,KE(nm+' 판매량. 산업용 비중이 높아 경기·수출에 민감.'),{priority:'보완',staleDays:500}));}
 // 2026-11-17 원전 계속운전(수명연장) 심사 — nuclear-life-source.mjs, data/nuclear-life-ext.json
 catalog.push(item('nuclear_life_off_mw','원전 · 계속운전 심사·재가동 대기 정지 용량','수요·가동','MW','일간','설계수명 만료로 정지한 뒤 재가동 전인 원전의 설비용량 합(정지일~발전 재개 전날). 원안위 계속운전 허가 전(심사 중)과 허가 후 설비개선·현장확인 중을 모두 포함. 원자료 data/nuclear-life-ext.json(원안위 의결·한수원 발표 때 갱신). 2026-11 기준 고리3·4(허가, 2027 상반기 재가동 예정)·한빛1·2(2027 상반기 상정)·월성2(11/1 만료).',[e('015760','정지 원전 1기(950MW)는 연 약 7TWh 저원가 전력 손실 → LNG·석탄 대체로 한전 구입비 증가. 재가동 시 반대.','재가동 월부터 즉시',0),e('036460','원전 정지 기간 LNG 발전 대체 수요 증가.','당월',0)],{priority:'핵심',sourceHint:'원안위·한수원 발표 기반 자체 산출',staleDays:4}));
+// 2026-12-02 지역난방공사 열판매·열생산(DART) + 서울 연평균기온·난방도일 — 패널 'kdhc_heat'
+{const KE=[e('071320','열판매량은 열 매출(2025년 매출의 44%)의 물량 변수. 기온이 낮을수록(난방도일↑) 판매량 증가, 신규 공급세대 증가가 추세를 만든다.','당분기',0)];
+ catalog.push(item('kdhc_heat_sales','지역난방공사 · 연간 열판매량','수요·가동','천Gcal','연간','DART 사업보고서 경영진단(MD&A)의 "열판매량은 전년도 …천Gcal 대비 …천Gcal" 문장(냉수 제외). 연 1회(3월) 갱신.',KE,{priority:'핵심',sourceHint:'DART · 지역난방공사 사업보고서',staleDays:460}),
+  item('kdhc_heat_prod_ytd','지역난방공사 · 열 생산실적(연초 누적)','수요·가동','천Gcal','분기','DART 정기보고서 "생산실적 및 가동률 — 열 생산실적" 합계(지사별 합, 냉수·증기 포함, 공사용·소내소비 제외). 분기·반기·사업보고서마다 연초부터 누적.',KE,{priority:'보완',sourceHint:'DART · 지역난방공사 정기보고서',staleDays:150}),
+  item('kdhc_heat_prod_q','지역난방공사 · 분기 열 생산량','수요·가동','천Gcal','분기','열 생산실적 연초 누적의 분기 차분(자체 산출). 분기 열판매량의 대리지표 — 판매량은 분기 공시에 없음. 1분기가 연간의 약 45%.',KE,{priority:'핵심',sourceHint:'자체 산출 · DART',staleDays:150}),
+  item('seoul_temp_annual','서울 연평균기온','수요·가동','°C','연간','Open-Meteo ERA5 재분석 서울 일평균기온의 연평균(완결 연도만).',KE,{priority:'보완',sourceHint:'Open-Meteo ERA5',staleDays:460}),
+  item('seoul_hdd_annual','서울 연간 난방도일','수요·가동','°C·일','연간','서울 일평균기온 기준 난방도일 Σmax(0, 18 − 일평균기온). 난방 수요의 기온 지표(연평균기온보다 겨울 추위를 직접 반영).',KE,{priority:'보완',sourceHint:'Open-Meteo ERA5(계산)',staleDays:460}));}
 // 2026-12-01 철강(열연)·배터리 원재료(리튬·각형 LFP 셀) — 패널 'steel_hrc'·'battery_mat'
 {const ST=[e('047050','철강 트레이딩 판가·마진 방향(포스코 제품 수출 대행·3국간 거래). 실제 판가는 계약·지역별(미확인).','분기',0)];const BT=[e('475150','ESS 사업의 배터리 조달단가. 셀 가격 하락 시 ESS 사업비 감소(추론).','발주 시점',0)];
  catalog.push(item('hrc_shfe','열연 · 중국 SHFE 선물','상사·원자재','RMB/t','일간','상하이선물거래소 열연코일(HC) 연속(주력)월물 종가, 위안/톤(증치세 포함). 아시아 열연 가격의 대표 지표. Sina Finance 재게시.',ST,{priority:'핵심',sourceHint:'Sina Finance · SHFE HC0',staleDays:6}),

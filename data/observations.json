@@ -2258559,6 +2258559,1136 @@
         "url": "https://finance.yahoo.com/quote/HRC%3DF/",
         "collectedAt": "2026-12-01T05:35:32.986Z"
       }
+    ],
+    "kdhc_heat_sales": [
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2012-12-31",
+        "value": 12876,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal, 전년)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20140331001672",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2013-12-31",
+        "value": 12685,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20140331001672",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2014-12-31",
+        "value": 11375,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150331001638",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2015-12-31",
+        "value": 11394,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20160330002645",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2016-12-31",
+        "value": 12085,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170418000468",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2017-12-31",
+        "value": 13013,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20180329001072",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2018-12-31",
+        "value": 14004,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190711000374",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2019-12-31",
+        "value": 13588,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200330002710",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2020-12-31",
+        "value": 14229,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210322001012",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2021-12-31",
+        "value": 14654,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal, 전년)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230322000036",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2022-12-31",
+        "value": 15710,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230322000036",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2023-12-31",
+        "value": 14490,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240321001996",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2024-12-31",
+        "value": 14344,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250327000192",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_sales",
+        "date": "2025-12-31",
+        "value": 15112,
+        "source": "DART 사업보고서 MD&A · 열판매량(천Gcal)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313000652",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      }
+    ],
+    "kdhc_heat_prod_ytd": [
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2015-03-31",
+        "value": 5759,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150515000289",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2015-06-30",
+        "value": 7516,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150813000893",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2015-09-30",
+        "value": 8555,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20151113000255",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2015-12-31",
+        "value": 12335,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20160330002645",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2016-03-31",
+        "value": 6177,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20160512003441",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2016-06-30",
+        "value": 7880,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20160812001073",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2016-09-30",
+        "value": 9014,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20161111000269",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2016-12-31",
+        "value": 13089,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170418000468",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2017-03-31",
+        "value": 6207,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170512004978",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2017-06-30",
+        "value": 8019,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170810000529",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2017-09-30",
+        "value": 8910,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20171113000552",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2017-12-31",
+        "value": 14092,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20180329001072",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2018-03-31",
+        "value": 6721,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20180514005474",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2018-06-30",
+        "value": 8778,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20180814000577",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2018-09-30",
+        "value": 10373,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20181114000138",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2018-12-31",
+        "value": 15189,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190711000374",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2019-03-31",
+        "value": 6525,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190515000893",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2019-06-30",
+        "value": 8774,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190813000419",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2019-09-30",
+        "value": 10236,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20191113000192",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2019-12-31",
+        "value": 14832,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200330002710",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2020-03-31",
+        "value": 6397,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200515001761",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2020-06-30",
+        "value": 8771,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200814001865",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2020-09-30",
+        "value": 10358,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20201113001161",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2020-12-31",
+        "value": 15462,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210322001012",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2021-03-31",
+        "value": 7024,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210517001219",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2021-06-30",
+        "value": 9304,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210817001195",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2021-09-30",
+        "value": 10923,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20211115000844",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2021-12-31",
+        "value": 15983,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220322000684",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2022-03-31",
+        "value": 7670,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220516001148",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2022-06-30",
+        "value": 9973,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220816001219",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2022-09-30",
+        "value": 11739,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20221114000715",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2022-12-31",
+        "value": 17036,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230322000036",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2023-03-31",
+        "value": 6688,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230515000601",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2023-06-30",
+        "value": 8911,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230814000412",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2023-09-30",
+        "value": 10660,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20231114000173",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2023-12-31",
+        "value": 15706,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240321001996",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2024-03-31",
+        "value": 6972,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240516000653",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2024-06-30",
+        "value": 9157,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240814002085",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2024-09-30",
+        "value": 10994,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241114000882",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2024-12-31",
+        "value": 15605,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250327000192",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2025-03-31",
+        "value": 7373,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250513000303",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2025-06-30",
+        "value": 9793,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250812000578",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2025-09-30",
+        "value": 11618,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251112000042",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2025-12-31",
+        "value": 16333,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313000652",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2026-03-31",
+        "value": 7268,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260513000363",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2026-06-30",
+        "value": 9474,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813000083",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_ytd",
+        "date": "2026-09-30",
+        "value": 11313,
+        "source": "DART 정기보고서 · 열 생산실적 합계(천Gcal, 연초 누적)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000015",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      }
+    ],
+    "kdhc_heat_prod_q": [
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2015-03-31",
+        "value": 5759,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2015-06-30",
+        "value": 1757,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2015-09-30",
+        "value": 1039,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2015-12-31",
+        "value": 3780,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2016-03-31",
+        "value": 6177,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2016-06-30",
+        "value": 1703,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2016-09-30",
+        "value": 1134,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2016-12-31",
+        "value": 4075,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2017-03-31",
+        "value": 6207,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2017-06-30",
+        "value": 1812,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2017-09-30",
+        "value": 891,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2017-12-31",
+        "value": 5182,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2018-03-31",
+        "value": 6721,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2018-06-30",
+        "value": 2057,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2018-09-30",
+        "value": 1595,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2018-12-31",
+        "value": 4816,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2019-03-31",
+        "value": 6525,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2019-06-30",
+        "value": 2249,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2019-09-30",
+        "value": 1462,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2019-12-31",
+        "value": 4596,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2020-03-31",
+        "value": 6397,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2020-06-30",
+        "value": 2374,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2020-09-30",
+        "value": 1587,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2020-12-31",
+        "value": 5104,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2021-03-31",
+        "value": 7024,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2021-06-30",
+        "value": 2280,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2021-09-30",
+        "value": 1619,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2021-12-31",
+        "value": 5060,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2022-03-31",
+        "value": 7670,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2022-06-30",
+        "value": 2303,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2022-09-30",
+        "value": 1766,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2022-12-31",
+        "value": 5297,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2023-03-31",
+        "value": 6688,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2023-06-30",
+        "value": 2223,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2023-09-30",
+        "value": 1749,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2023-12-31",
+        "value": 5046,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2024-03-31",
+        "value": 6972,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2024-06-30",
+        "value": 2185,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2024-09-30",
+        "value": 1837,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2024-12-31",
+        "value": 4611,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2025-03-31",
+        "value": 7373,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2025-06-30",
+        "value": 2420,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2025-09-30",
+        "value": 1825,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2025-12-31",
+        "value": 4715,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2026-03-31",
+        "value": 7268,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2026-06-30",
+        "value": 2206,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "kdhc_heat_prod_q",
+        "date": "2026-09-30",
+        "value": 1839,
+        "source": "자체 산출 · DART 열 생산실적 누적 차분",
+        "url": "https://opendart.fss.or.kr",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      }
+    ],
+    "seoul_temp_annual": [
+      {
+        "id": "seoul_temp_annual",
+        "date": "2010-12-31",
+        "value": 11.08,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2011-12-31",
+        "value": 10.97,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2012-12-31",
+        "value": 11.11,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2013-12-31",
+        "value": 11.11,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2014-12-31",
+        "value": 12.13,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2015-12-31",
+        "value": 12.46,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2016-12-31",
+        "value": 12.37,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2017-12-31",
+        "value": 11.44,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2018-12-31",
+        "value": 11.07,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2019-12-31",
+        "value": 11.84,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2020-12-31",
+        "value": 11.58,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2021-12-31",
+        "value": 11.96,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2022-12-31",
+        "value": 11.37,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2023-12-31",
+        "value": 12.17,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2024-12-31",
+        "value": 12.88,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_temp_annual",
+        "date": "2025-12-31",
+        "value": 12.73,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      }
+    ],
+    "seoul_hdd_annual": [
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2010-12-31",
+        "value": 3229,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2011-12-31",
+        "value": 3145,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2012-12-31",
+        "value": 3210,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2013-12-31",
+        "value": 3208,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2014-12-31",
+        "value": 2773,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2015-12-31",
+        "value": 2699,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2016-12-31",
+        "value": 2805,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2017-12-31",
+        "value": 3021,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2018-12-31",
+        "value": 3212,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2019-12-31",
+        "value": 2913,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2020-12-31",
+        "value": 2913,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2021-12-31",
+        "value": 2890,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2022-12-31",
+        "value": 3061,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2023-12-31",
+        "value": 2831,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2024-12-31",
+        "value": 2704,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      },
+      {
+        "id": "seoul_hdd_annual",
+        "date": "2025-12-31",
+        "value": 2845,
+        "source": "Open-Meteo ERA5 재분석 · 서울 일평균기온 · 난방도일(18°C 기준)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api",
+        "collectedAt": "2026-12-01T05:54:20.290Z"
+      }
     ]
   },
   "runs": [
