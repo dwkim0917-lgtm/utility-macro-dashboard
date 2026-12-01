@@ -1,0 +1,45 @@
+{
+  "note": "포스코인터내셔널 인니 팜농장 수령(식재연도) 분포. 원문 수치만 입력. PT.BIA = RSPO 인증심사 요약보고서(농장별 식재연도 표), PT.PAR = 2025 연차보고서(식재연도표 미공개 → 지역별 면적·평균 수령만). 갱신: PAR 연차보고서(매년 4월), BIA RSPO 심사보고서(연 1회) 확인 후 수정하고 updatedAt 변경.",
+  "updatedAt": "2026-12-01",
+  "bia": {
+    "name": "PT.BIA (PT Bio Inti Agrindo)", "region": "남파푸아주 메라우케군 울릴린", "cycle": "1차 식재(재식 없음)", "asOf": "2023-06 RSPO ASA-2 심사 기준(2024-06 PKS3 공고와 동일)",
+    "estates": ["Estate A", "플라즈마 Div1", "Estate B", "Estate C", "플라즈마 Div2~4"],
+    "rows": [
+      {"year": 2012, "ha": [1813.35, 0, 0, 0, 0]},
+      {"year": 2013, "ha": [3018.01, 0, 0, 0, 0]},
+      {"year": 2014, "ha": [22.39, 539.40, 2907.07, 0, 0]},
+      {"year": 2015, "ha": [9.10, 686.76, 3444.51, 2180.02, 0]},
+      {"year": 2016, "ha": [0, 0, 1352.06, 3881.95, 0]},
+      {"year": 2017, "ha": [0, 0, 1155.59, 1326.22, 3549.01]},
+      {"year": 2018, "ha": [0, 0, 6.91, 48.83, 0]}
+    ],
+    "yield": {"Estate A": 32.43, "플라즈마 Div1": 21.63, "Estate B": 34.00, "Estate C": 31.15, "플라즈마 Div2~4": 12.78},
+    "yieldBasis": "FFB t/ha, 2022-06~2023-05(심사 전 12개월)",
+    "sources": [
+      {"title": "RSPO ASA-2 요약보고서 POM1(Estate A·플라즈마 Div1) p8", "url": "https://mutucertification.com/wp-content/uploads/2024/02/RSPO-ASA-2-Summary-Report-of-POM-1-PT-Bio-Inti-Agrindo-subsidiary-of-PT-Bio-Inti-Agrindo.pdf"},
+      {"title": "RSPO ASA-2 요약보고서 POM2(Estate B·C·플라즈마 Div2~4) p8", "url": "https://mutucertification.com/wp-content/uploads/2024/02/RSPO-ASA-2-Summary-Report-of-POM-2-PT-Bio-Inti-Agrindo-subsidiary-of-PT-Bio-Inti-Agrindo.pdf"}
+    ]
+  },
+  "par": {
+    "name": "PT.PAR (PT Prime Agri Resources Tbk, 구 Sampoerna Agro, IDX SGRO)", "asOf": "2025년 말",
+    "regions": [
+      {"region": "수마트라(남수마트라)", "landHa": 106000, "plantedHa": 80000, "mills": "5기 · 360tph", "page": "p68"},
+      {"region": "칼리만탄(중·서칼리만탄)", "landHa": 69000, "plantedHa": 47000, "mills": "3기 · 150tph", "page": "p69"}
+    ],
+    "facts": [
+      ["식재면적(자사+플라즈마)", "약 127,000ha (수마트라 80k + 칼리만탄 47k)", "p105"],
+      ["자사농장(nucleus) 식재", "78,325ha", "p65"],
+      ["성숙(TM) 비율", "식재면적의 79%", "p105"],
+      ["평균 수령 · 자사농장", "15년 (대표 서한은 재식으로 약 16년 → 13년이라고 기술, 본문 간 불일치 → 13~15년)", "p105 · p47"],
+      ["평균 수령 · 플라즈마", "약 9년", "p105"],
+      ["생산성 정점 수령(회사 설명)", "8~15년 — '당사 농장은 정점 구간'", "p105"],
+      ["재식재 계획 2026", "자사농장 약 5,000ha (FFB 생산 최대 +1% 목표)", "p135"],
+      ["재식재 실적 2024~2025", "약 18,500ha — 재식 블록 FFB 23~27t/ha vs 평균 16~18t [2차 출처 1곳: 신한투자증권 인용 기사]", "fnnews 2026-11-30"]
+    ],
+    "missing": "식재연도별(수령대별) 면적표는 연차보고서·POSCO인터 사업보고서·IR 모두 미공개 [미확보]. 자회사별 RSPO 보고서에 흩어져 있을 수 있음.",
+    "sources": [
+      {"title": "PT Prime Agri Resources 2025 Annual Report & Sustainability Report", "url": "https://cms.sampoernaagro.com/storage/files/shares/FILES/annual-reports/ARSR%202025%20SGRO%20(280426).pdf"},
+      {"title": "파이낸셜뉴스 2026-11-30 (신한투자증권 인용)", "url": "https://www.fnnews.com/news/202611300837210133"}
+    ]
+  }
+}

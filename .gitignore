@@ -39,6 +39,7 @@ data/ici/*.png
 !data/nuclear-oh-ceiling.json
 !data/khnp-oh.json
 !data/nickel-forecast.json
+!data/palm-age.json
 !data/nuclear-life-ext.json
 !data/kdhc-oh.json
 !data/skgas-ir-indicators.json
