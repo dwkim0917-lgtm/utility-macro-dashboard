@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {parseSina,parseInfolinkEss} from '../metals-source.mjs';
+const rows=n=>Array.from({length:n},(_,i)=>({d:new Date(Date.UTC(2024,0,1+i)).toISOString().slice(0,10),o:'1',h:'1',l:'1',c:String(3000+i),v:'1',p:'1',s:'1'}));
+test('Sina JSONP → daily close rows',()=>{const r=parseSina(`/*x*/var _x=(${JSON.stringify(rows(150))});`,'hrc_shfe');assert.equal(r.length,150);assert.deepEqual([r[0].date,r[0].value],['2024-01-01',3000]);});
+test('Sina out-of-range → throws',()=>{const x=rows(150);x[5].c='99';assert.throws(()=>parseSina(`var _x=(${JSON.stringify(x)});`,'hrc_shfe'),/범위/);});
+test('InfoLink ESS table → lithium (RMB/t) and prismatic LFP cells',()=>{const h='<div>November 25, 2026</div><table><tr><td>Spodumene concentrate (SC6) CIF (USD)</td><td>1140</td><td>1040</td><td>1090</td><td>-4.4</td></tr><tr><td>Battery-grade lithium carbonate (RMB)</td><td>8.7</td><td>8.4</td><td>8.6</td></tr><tr><td>Prismatic LFP cell- 100Ah (RMB)</td><td>0.410</td><td>0.370</td><td>0.390</td></tr><tr><td>Prismatic LFP cell- 280Ah (RMB)</td><td>0.365</td><td>0.320</td><td>0.343</td></tr><tr><td>Prismatic LFP cell- 314Ah (RMB)</td><td>0.365</td><td>0.320</td><td>0.343</td></tr></table>';
+ const r=parseInfolinkEss(h);const g=id=>r.find(x=>x.id===id);assert.equal(g('il_li2co3').value,86000);assert.equal(g('il_lfp280').value,0.343);assert.equal(g('il_sc6').date,'2026-11-25');});

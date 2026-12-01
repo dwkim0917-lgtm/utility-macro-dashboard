@@ -142,6 +142,16 @@ catalog.push(item('kdhc_oh_mw','지역난방공사 · O/H 정지 용량(일별)'
  for(const [k,nm] of [['res','주택용'],['com','일반용'],['ind','산업용'],['tot','합계']])catalog.push(item('kp_sales_'+k,'한전 판매량 · '+nm+' (연)','전력·요금','TWh','연간',KA,KE(nm+' 판매량. 산업용 비중이 높아 경기·수출에 민감.'),{priority:'보완',staleDays:500}));}
 // 2026-11-17 원전 계속운전(수명연장) 심사 — nuclear-life-source.mjs, data/nuclear-life-ext.json
 catalog.push(item('nuclear_life_off_mw','원전 · 계속운전 심사·재가동 대기 정지 용량','수요·가동','MW','일간','설계수명 만료로 정지한 뒤 재가동 전인 원전의 설비용량 합(정지일~발전 재개 전날). 원안위 계속운전 허가 전(심사 중)과 허가 후 설비개선·현장확인 중을 모두 포함. 원자료 data/nuclear-life-ext.json(원안위 의결·한수원 발표 때 갱신). 2026-11 기준 고리3·4(허가, 2027 상반기 재가동 예정)·한빛1·2(2027 상반기 상정)·월성2(11/1 만료).',[e('015760','정지 원전 1기(950MW)는 연 약 7TWh 저원가 전력 손실 → LNG·석탄 대체로 한전 구입비 증가. 재가동 시 반대.','재가동 월부터 즉시',0),e('036460','원전 정지 기간 LNG 발전 대체 수요 증가.','당월',0)],{priority:'핵심',sourceHint:'원안위·한수원 발표 기반 자체 산출',staleDays:4}));
+// 2026-12-01 철강(열연)·배터리 원재료(리튬·각형 LFP 셀) — 패널 'steel_hrc'·'battery_mat'
+{const ST=[e('047050','철강 트레이딩 판가·마진 방향(포스코 제품 수출 대행·3국간 거래). 실제 판가는 계약·지역별(미확인).','분기',0)];const BT=[e('475150','ESS 사업의 배터리 조달단가. 셀 가격 하락 시 ESS 사업비 감소(추론).','발주 시점',0)];
+ catalog.push(item('hrc_shfe','열연 · 중국 SHFE 선물','상사·원자재','RMB/t','일간','상하이선물거래소 열연코일(HC) 연속(주력)월물 종가, 위안/톤(증치세 포함). 아시아 열연 가격의 대표 지표. Sina Finance 재게시.',ST,{priority:'핵심',sourceHint:'Sina Finance · SHFE HC0',staleDays:6}),
+  item('hrc_us','열연 · 미국 중서부 CME 선물','상사·원자재','USD/st','일간','CME U.S. Midwest Domestic Hot-Rolled Coil(CRU 지수) 최근월 선물 종가, 달러/숏톤. 미국 내수 열연(관세 보호로 아시아보다 높음).',ST,{priority:'보완',sourceHint:'Yahoo Finance · HRC=F',staleDays:6}),
+  item('lc_gfex','탄산리튬 · 중국 GFEX 선물','상사·원자재','RMB/t','일간','광저우선물거래소 탄산리튬(배터리급) 연속(주력)월물 종가, 위안/톤. Sina Finance 재게시. 2023-07 상장.',BT,{priority:'핵심',sourceHint:'Sina Finance · GFEX LC0',staleDays:6}),
+  item('il_li2co3','탄산리튬 · 중국 현물(InfoLink)','상사·원자재','RMB/t','주간','InfoLink 주간 배터리급 탄산리튬 현물(중국 주요 브랜드 인도·세후) 평균가, 위안/톤.',BT,{priority:'보완',sourceHint:'InfoLink · spot-price-energy-storage',staleDays:10}),
+  item('il_sc6','리튬 정광 · 스포듀민 SC6 CIF','상사·원자재','USD/t','주간','InfoLink 주간 리튬 정광(스포듀민 SC6, Li2O 6%) CIF 평균가, 달러/톤.',BT,{priority:'보완',sourceHint:'InfoLink · spot-price-energy-storage',staleDays:10}),
+  item('il_lfp100','각형 LFP 셀 · 100Ah(ESS, 중국)','상사·원자재','RMB/Wh','주간','InfoLink 주간 중국 ESS용 각형 LFP 셀 100Ah(장수명 6,000회+) 평균가, 위안/Wh(증치세 포함). 공개 페이지에 과거 추이가 없어 2026-11-25부터 주간 누적.',BT,{priority:'보완',sourceHint:'InfoLink · spot-price-energy-storage',staleDays:10}),
+  item('il_lfp280','각형 LFP 셀 · 280Ah(ESS, 중국)','상사·원자재','RMB/Wh','주간','InfoLink 주간 중국 ESS용 각형 LFP 셀 280Ah 평균가, 위안/Wh(증치세 포함). 약 20개 주요 제조사 세후 거래 기준. 2026-11-25부터 주간 누적.',BT,{priority:'핵심',sourceHint:'InfoLink · spot-price-energy-storage',staleDays:10}),
+  item('il_lfp314','각형 LFP 셀 · 314Ah(ESS, 중국)','상사·원자재','RMB/Wh','주간','InfoLink 주간 중국 ESS용 각형 LFP 셀 314Ah 평균가, 위안/Wh(증치세 포함). 2026-11-25부터 주간 누적.',BT,{priority:'보완',sourceHint:'InfoLink · spot-price-energy-storage',staleDays:10}));}
 // 2026-11-26 InfoLink 태양광 밸류체인 주간 스팟가 — 패널 '태양광 밸류체인 스팟가(InfoLink)'
 import {IL_ITEMS} from './infolink-source.mjs';
 {const ILE=id=>/^il_mod/.test(id)?[e('322000','모듈 판가(ASP) 방향. 미국向(동남아산 FOB·미국 조립 DDP)은 미국 판매 단가, 중국·유럽 가격은 글로벌 경쟁가 하한. 실제 계약가는 분기·프로젝트별(미확인).','계약 1~2분기',0),e('475150','태양광 개발·EPC 사업의 모듈 조달단가. 하락 시 신규 발전소 사업비 감소(추론).','발주 시점',0)]:[e('322000','셀·모듈 제조원가(폴리실리콘→웨이퍼→셀) 방향. 원재료 조달 구조·재고 시차 미확인.','재고 1~2분기',0)];
