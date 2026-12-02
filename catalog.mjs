@@ -147,6 +147,9 @@ catalog.push(item('nuclear_life_off_mw','원전 · 계속운전 심사·재가�
  catalog.push(item('kdhc_heat_sales','지역난방공사 · 연간 열판매량','수요·가동','천Gcal','연간','DART 사업보고서 경영진단(MD&A)의 "열판매량은 전년도 …천Gcal 대비 …천Gcal" 문장(냉수 제외). 연 1회(3월) 갱신.',KE,{priority:'핵심',sourceHint:'DART · 지역난방공사 사업보고서',staleDays:460}),
   item('kdhc_heat_prod_ytd','지역난방공사 · 열 생산실적(연초 누적)','수요·가동','천Gcal','분기','DART 정기보고서 "생산실적 및 가동률 — 열 생산실적" 합계(지사별 합, 냉수·증기 포함, 공사용·소내소비 제외). 분기·반기·사업보고서마다 연초부터 누적.',KE,{priority:'보완',sourceHint:'DART · 지역난방공사 정기보고서',staleDays:150}),
   item('kdhc_heat_prod_q','지역난방공사 · 분기 열 생산량','수요·가동','천Gcal','분기','열 생산실적 연초 누적의 분기 차분(자체 산출). 분기 열판매량의 대리지표 — 판매량은 분기 공시에 없음. 1분기가 연간의 약 45%.',KE,{priority:'핵심',sourceHint:'자체 산출 · DART',staleDays:150}),
+  item('seoul_temp_m','서울 월평균기온','수요·가동','°C','월간','Open-Meteo ERA5 재분석 서울 일평균기온의 월평균(27일 이상 관측 월만). 겨울(12·1·2월) 열판매 비교용.',KE,{priority:'보완',sourceHint:'Open-Meteo ERA5',staleDays:70}),
+  item('seoul_hdd_m','서울 월 난방도일','수요·가동','°C·일','월간','서울 일평균기온 기준 월 난방도일 Σmax(0, 18 − 일평균기온).',KE,{priority:'보완',sourceHint:'Open-Meteo ERA5(계산)',staleDays:70}),
+  item('kdhc_heat_prod_m','지역난방공사 · 월별 열생산량','수요·가동','천Gcal','월간','공공데이터포털 "한국지역난방공사_열생산량 정보조회 서비스"(월별·지사별·설비별) 합계. 월 열판매량의 대리지표(판매량은 월 공시 없음). 공공데이터포털 활용신청 키 필요.',KE,{priority:'핵심',sourceHint:'공공데이터포털 · kdhcHeatProd2',staleDays:75}),
   item('seoul_temp_annual','서울 연평균기온','수요·가동','°C','연간','Open-Meteo ERA5 재분석 서울 일평균기온의 연평균(완결 연도만).',KE,{priority:'보완',sourceHint:'Open-Meteo ERA5',staleDays:460}),
   item('seoul_hdd_annual','서울 연간 난방도일','수요·가동','°C·일','연간','서울 일평균기온 기준 난방도일 Σmax(0, 18 − 일평균기온). 난방 수요의 기온 지표(연평균기온보다 겨울 추위를 직접 반영).',KE,{priority:'보완',sourceHint:'Open-Meteo ERA5(계산)',staleDays:460}));}
 // 2026-12-01 철강(열연)·배터리 원재료(리튬·각형 LFP 셀) — 패널 'steel_hrc'·'battery_mat'

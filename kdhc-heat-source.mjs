@@ -40,3 +40,18 @@ export async function fetchSeoulAnnual(from=2010){const end=new Date(Date.now()-
 export function annualTemp(time,temp){const acc={};time.forEach((d,i)=>{const v=temp[i];if(v==null)return;const y=d.slice(0,4);(acc[y]||={n:0,s:0,hdd:0});acc[y].n++;acc[y].s+=v;acc[y].hdd+=Math.max(0,18-v);});const out=[];const src='Open-Meteo ERA5 재분석 · 서울 일평균기온',url='https://open-meteo.com/en/docs/historical-weather-api';
  for(const [y,a] of Object.entries(acc)){if(a.n<360)continue;out.push({id:'seoul_temp_annual',date:`${y}-12-31`,value:Math.round(a.s/a.n*100)/100,source:src,url},{id:'seoul_hdd_annual',date:`${y}-12-31`,value:Math.round(a.hdd),source:src+' · 난방도일(18°C 기준)',url});}
  if(out.length<4)throw Error('기온 연간 집계 부족');return out;}
+// 2026-12-02 월평균 기온(서울) — 겨울(12·1·2월) 분석용
+export function monthlyTemp(time,temp){const acc={};time.forEach((d,i)=>{const v=temp[i];if(v==null)return;const m=d.slice(0,7);(acc[m]||={n:0,s:0,hdd:0});acc[m].n++;acc[m].s+=v;acc[m].hdd+=Math.max(0,18-v);});const out=[];const src='Open-Meteo ERA5 재분석 · 서울 일평균기온',url='https://open-meteo.com/en/docs/historical-weather-api';
+ for(const [m,a] of Object.entries(acc)){if(a.n<27)continue;out.push({id:'seoul_temp_m',date:m+'-01',value:Math.round(a.s/a.n*100)/100,source:src,url},{id:'seoul_hdd_m',date:m+'-01',value:Math.round(a.hdd),source:src+' · 난방도일(18°C)',url});}return out;}
+export async function fetchSeoulTemps(from=2010){const end=new Date(Date.now()-6*864e5).toISOString().slice(0,10);const url=`https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=${from}-01-01&end_date=${end}&daily=temperature_2m_mean&timezone=Asia%2FSeoul`;
+ const r=await fetch(url,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error('Open-Meteo HTTP '+r.status);const j=await r.json();return [...annualTemp(j.daily.time,j.daily.temperature_2m_mean),...monthlyTemp(j.daily.time,j.daily.temperature_2m_mean)];}
+// 지역난방공사 월별 열생산량(공공데이터포털 kdhcHeatProd2/heatProd2, 지사·설비 합계) — 키: 환경변수 DATA_GO_KR_KEY 또는 로컬 키 파일(출력·저장 안 함)
+export const DGK_FILE='C:/Users/park jiyeon/Desktop/김동욱/공공데이터포털 API.txt';
+export function parseHeatProdXml(xml){const err=xml.match(/<returnAuthMsg>([^<]*)/)||xml.match(/<resultMsg>([^<]*)/);const items=[...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m=>{const g=k=>(m[1].match(new RegExp(`<${k}>([^<]*)</${k}>`))||[])[1];return {ym:g('yyyymm'),qty:Number(g('prodQty')),unit:g('prodUnit'),branch:g('branchName'),fac:g('facTypeCd')};});
+ const total=Number((xml.match(/<totalCount>(\d+)/)||[])[1]||0);return {items,total,err:items.length?null:(err?err[1]:null)};}
+export async function fetchKdhcHeatMonthly(key,from=2013){if(!key)throw Error('공공데이터포털 키 없음(DATA_GO_KR_KEY)');const now=new Date();const sum={};
+ for(let y=from;y<=now.getFullYear();y++){let page=1;for(;;){const u=`https://apis.data.go.kr/B550373/kdhcHeatProd2/heatProd2?serviceKey=${encodeURIComponent(key)}&pageNo=${page}&numOfRows=1000&startDate=${y}01&endDate=${y}12`;const r=await fetch(u,{signal:AbortSignal.timeout(60000)});const x=parseHeatProdXml(await r.text());
+   if(x.err&&!x.items.length){if(/등록되지 않은|NOT_REGISTERED|SERVICE_KEY/i.test(x.err))throw Error('공공데이터포털: 이 API 활용신청 필요('+x.err+')');break;}
+   for(const it of x.items){if(!/^\d{6}$/.test(it.ym)||!Number.isFinite(it.qty))continue;const k=it.ym.slice(0,4)+'-'+it.ym.slice(4)+'-01';sum[k]=(sum[k]||0)+it.qty*(/^Gcal$/i.test(it.unit||'Gcal')?1:1000);}
+   if(page*1000>=x.total)break;page++;}await new Promise(s=>setTimeout(s,300));}
+ const out=Object.entries(sum).map(([d,v])=>({id:'kdhc_heat_prod_m',date:d,value:Math.round(v/100)/10,source:'공공데이터포털 · 지역난방공사 열생산량(지사·설비 합계, 천Gcal)',url:'https://www.data.go.kr/data/15157868/openapi.do'}));if(!out.length)throw Error('월별 열생산 응답 없음');return out;}

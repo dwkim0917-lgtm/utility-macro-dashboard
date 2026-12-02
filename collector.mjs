@@ -13,7 +13,7 @@ import {environmentalJobs} from './environmental-source.mjs';
 import {catalog} from './catalog.mjs';
 import {mergeRows,mutate,today,ROOT,seriesRows} from './store.mjs';
 import {pathToFileURL} from 'node:url';
-import {settledBars} from './yahoo-bars.mjs';import {fetchCapacity} from './capacity-source.mjs';import {readKdhcOh,deriveKdhcOhDaily} from './kdhc-oh-source.mjs';import {readLifeExt,lifeExtOutages,deriveLifeDaily} from './nuclear-life-source.mjs';import {fetchNickel} from './nickel-source.mjs';import {fetchInfolink,IL_ITEMS} from './infolink-source.mjs';import {fetchSina,fetchInfolinkEss,ESS_ITEMS} from './metals-source.mjs';import {fetchKdhcHeat,deriveQuarterly,fetchSeoulAnnual} from './kdhc-heat-source.mjs';import {readStore} from './store.mjs';import {parseEpsisMix,MIX_COLS,fetchSolarEst,fetchKepcoAnnual} from './epsis-stats-source.mjs';import {fetchPtdText} from './drivers-source.mjs';
+import {settledBars} from './yahoo-bars.mjs';import {fetchCapacity} from './capacity-source.mjs';import {readKdhcOh,deriveKdhcOhDaily} from './kdhc-oh-source.mjs';import {readLifeExt,lifeExtOutages,deriveLifeDaily} from './nuclear-life-source.mjs';import {fetchNickel} from './nickel-source.mjs';import {fetchInfolink,IL_ITEMS} from './infolink-source.mjs';import {fetchSina,fetchInfolinkEss,ESS_ITEMS} from './metals-source.mjs';import {fetchKdhcHeat,deriveQuarterly,fetchSeoulTemps,fetchKdhcHeatMonthly,DGK_FILE} from './kdhc-heat-source.mjs';import {readStore} from './store.mjs';import {parseEpsisMix,MIX_COLS,fetchSolarEst,fetchKepcoAnnual} from './epsis-stats-source.mjs';import {fetchPtdText} from './drivers-source.mjs';
 const clean=s=>s.replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/g,' ').replace(/\s+/g,' ').trim();
 export const tables=html=>[...html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(m=>[...m[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(c=>clean(c[1])));
 const num=s=>Number(s.replaceAll(',','').trim());
@@ -94,7 +94,8 @@ export async function refresh(){const jobs=catalog.filter(x=>x.fred).map(x=>({na
  jobs.push({name:'한수원 계획예방정비(본부별 공시)',ids:['nuclear_oh_gw'],run:async()=>{const st=await refreshOh(ROOT,today());try{st.lifeExt=lifeExtOutages(await readLifeExt(ROOT),st);}catch{}return deriveOhDaily(st,today());}});
  jobs.push({name:'DART 지역난방공사 열판매·열생산',ids:['kdhc_heat_sales','kdhc_heat_prod_ytd','kdhc_heat_prod_q'],run:async()=>{const db=await readStore();const ytd=db.series.kdhc_heat_prod_ytd||[];const per=[...new Set(ytd.map(r=>r.date.slice(0,7)))].sort();/* 최근 2개 기간은 정정 공시 대비 다시 확인 */const known=new Set(per.slice(0,-2));
   const rows=await fetchKdhcHeat(process.env.DART_API_KEY,{known,from:'20140101'});const all=new Map(ytd.map(r=>[r.date,r]));for(const r of rows.filter(r=>r.id==='kdhc_heat_prod_ytd'))all.set(r.date,r);return [...rows,...deriveQuarterly([...all.values()])];}});
- jobs.push({name:'Open-Meteo 서울 연평균기온·난방도일',ids:['seoul_temp_annual','seoul_hdd_annual'],run:()=>fetchSeoulAnnual(2010)});
+ jobs.push({name:'Open-Meteo 서울 연·월 평균기온·난방도일',ids:['seoul_temp_annual','seoul_hdd_annual','seoul_temp_m','seoul_hdd_m'],run:()=>fetchSeoulTemps(2010)});
+ jobs.push({name:'공공데이터포털 지역난방공사 월별 열생산',ids:['kdhc_heat_prod_m'],run:async()=>{let key=process.env.DATA_GO_KR_KEY;if(!key){try{key=(await fs.readFile(DGK_FILE,'utf8')).split(/\r?\n/)[0].trim();}catch{}}return fetchKdhcHeatMonthly(key,2013);}});
  jobs.push({name:'Sina SHFE 열연 HC0',ids:['hrc_shfe'],run:()=>fetchSina('hrc_shfe',browserUA)});
  jobs.push({name:'Sina GFEX 탄산리튬 LC0',ids:['lc_gfex'],run:()=>fetchSina('lc_gfex',browserUA)});
  jobs.push({name:'InfoLink 에너지저장 주간(리튬·각형 LFP 셀)',ids:ESS_ITEMS.map(x=>x[0]),run:()=>fetchInfolinkEss(browserUA)});
