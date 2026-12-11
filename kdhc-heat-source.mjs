@@ -55,3 +55,20 @@ export async function fetchKdhcHeatMonthly(key,from=2013){if(!key)throw Error('�
    for(const it of x.items){if(!/^\d{6}$/.test(it.ym)||!Number.isFinite(it.qty))continue;const k=it.ym.slice(0,4)+'-'+it.ym.slice(4)+'-01';sum[k]=(sum[k]||0)+it.qty*(/^Gcal$/i.test(it.unit||'Gcal')?1:1000);}
    if(page*1000>=x.total)break;page++;}await new Promise(s=>setTimeout(s,300));}
  const out=Object.entries(sum).map(([d,v])=>({id:'kdhc_heat_prod_m',date:d,value:Math.round(v/100)/10,source:'공공데이터포털 · 지역난방공사 열생산량(지사·설비 합계, 천Gcal)',url:'https://www.data.go.kr/data/15157868/openapi.do'}));if(!out.length)throw Error('월별 열생산 응답 없음');return out;}
+// 2026-12-11 서울 일평균기온(최근 약 14개월) · 1991~2020 평년(ERA5, 같은 격자) · 향후 16일 예보 — 겨울 월(12·1·2·3월) 진행 중 기온 비교와 열판매 영향 추정용
+const OM_SRC='Open-Meteo ERA5 재분석 · 서울 일평균기온',OM_URL='https://open-meteo.com/en/docs/historical-weather-api';
+export function seoulDailyRows(time,temp,{keepDays=430,today=new Date().toISOString().slice(0,10)}={}){const out=[];const cut=new Date(Date.parse(today)-keepDays*864e5).toISOString().slice(0,10);
+ // 평년: 1991~2020 같은 달·일 평균을 ±7일 이동평균(윤일 포함 2000년 날짜로 기록), 월 평년 기온·난방도일 = 30년 월값 평균
+ const doy={},mon={};time.forEach((d,i)=>{const v=temp[i];if(v==null)return;const y=+d.slice(0,4);if(d>=cut&&d<today)out.push({id:'seoul_temp_d',date:d,value:Math.round(v*10)/10,source:OM_SRC,url:OM_URL});if(y<1991||y>2020)return;const md=d.slice(5);(doy[md]||={s:0,n:0});doy[md].s+=v;doy[md].n++;const ym=d.slice(0,7);(mon[ym]||={s:0,n:0,h:0});mon[ym].s+=v;mon[ym].n++;mon[ym].h+=Math.max(0,18-v);});
+ const keys=Object.keys(doy).sort();if(keys.length<360)throw Error('평년 산출용 일자료 부족');const base=keys.map(k=>doy[k].s/doy[k].n);
+ keys.forEach((k,i)=>{let s=0,n=0;for(let j=-7;j<=7;j++){const v=base[(i+j+keys.length)%keys.length];s+=v;n++;}out.push({id:'seoul_temp_norm',date:'2000-'+k,value:Math.round(s/n*100)/100,source:'자체 산출 · ERA5 서울 1991~2020 평년(±7일 평활)',url:OM_URL});});
+ const bm={};for(const [ym,a] of Object.entries(mon)){if(a.n<27)continue;const m=ym.slice(5);(bm[m]||={t:0,h:0,n:0});bm[m].t+=a.s/a.n;bm[m].h+=a.h;bm[m].n++;}
+ for(const [m,a] of Object.entries(bm))out.push({id:'seoul_temp_norm_m',date:`2000-${m}-01`,value:Math.round(a.t/a.n*100)/100,source:'자체 산출 · ERA5 서울 1991~2020 월 평년',url:OM_URL},{id:'seoul_hdd_norm_m',date:`2000-${m}-01`,value:Math.round(a.h/a.n),source:'자체 산출 · ERA5 서울 1991~2020 월 평년 난방도일',url:OM_URL});
+ return out;}
+export async function fetchSeoulDaily(){const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);const end=new Date(Date.now()-3*864e5).toISOString().slice(0,10);
+ const a=await (await fetch(`https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1991-01-01&end_date=${end}&daily=temperature_2m_mean&timezone=Asia%2FSeoul`,{signal:AbortSignal.timeout(120000)})).json();
+ if(!a.daily)throw Error('Open-Meteo archive 응답 없음');const rows=seoulDailyRows(a.daily.time,a.daily.temperature_2m_mean,{today});const have=new Set(rows.filter(r=>r.id==='seoul_temp_d').map(r=>r.date));
+ // 최근 며칠(재분석 미확정)·향후 16일: 예보 API(best_match). 지난 날은 관측 기반 분석값, 오늘 이후는 예보
+ const f=await (await fetch(`https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.9780&daily=temperature_2m_mean&past_days=10&forecast_days=16&timezone=Asia%2FSeoul`,{signal:AbortSignal.timeout(60000)})).json();
+ const fc=[];if(f.daily)f.daily.time.forEach((d,i)=>{const v=f.daily.temperature_2m_mean[i];if(v==null||have.has(d))return;if(d<today)rows.push({id:'seoul_temp_d',date:d,value:Math.round(v*10)/10,source:'Open-Meteo 예보모델 분석값 · 서울 일평균기온(ERA5 확정 전)',url:'https://open-meteo.com/en/docs'});else fc.push({date:d,value:Math.round(v*10)/10});});
+ /* 예보(오늘 이후)는 관측 저장소에 넣지 않고 data/seoul-forecast.json 으로 */return {rows,fc:{at:new Date().toISOString(),source:'Open-Meteo 예보(best_match) · 서울 일평균기온',rows:fc}};}

@@ -43,3 +43,4 @@ data/ici/*.png
 !data/nuclear-life-ext.json
 !data/kdhc-oh.json
 !data/skgas-ir-indicators.json
+!data/seoul-forecast.json
