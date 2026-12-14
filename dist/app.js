@@ -366,6 +366,37 @@ function ohExtra(){const O=payload.nuclearOH;if(!O||O.error)return `<p class="p-
  <details><summary>호기별 현황표 (26기)</summary><div class="table-wrap"><table class="k-up oh-tbl"><thead><tr><th>호기</th><th>본부</th><th>MW</th><th>상태</th><th>현재 정비</th><th>차기 정비</th><th>일수</th><th>성격 · 주요 정비내용</th></tr></thead><tbody>${ut}</tbody></table></div></details>
  <details><summary>E(추정) 계산 방법</summary><ul class="k-m"><li>한수원 본부별 계획예방정비 표(고리·한빛·월성·한울·새울)를 매일 읽어 호기·차수별로 보관하고, 일정이 바뀌면 변경 이력에 남긴다.</li><li>월별 정지 MW·일 = Σ 호기 설비 × 그 달 정지 일수(공시 OH + 불시정지 + 미공시 차기 OH 추정). 고리2는 2026-04 재가동부터 설비에 포함.</li><li>명판 상한과 실제 이용률(EPSIS 거래량, 공식 연간치 보정) 사이에는 출력감발·소내소비·보정 차이가 있어, 2026-01 이후 실적으로 선형 보정(E = a + b × 상한)한다. 2025년 이전은 지난 회차 공시가 없어 적합에서 제외.</li><li>범위 = 잔차 표준편차 × 1.5. 일정 변경·불시정지가 생기면 다음 수집 때 자동 반영된다.</li></ul></details></div>`;}
 
+// ── 2026-12-14 LMP(지역별 한계가격) · 원가연동 소매요금 시나리오 + LMP 변경 가능성 업데이트 (data/lmp-model.json · lmp-model.mjs)
+function lmpExtra(){const L=payload.lmp;if(!L||L.error)return `<p class="p-sum">LMP 시나리오 계산 불가${L?.error?': '+esc(L.error):''}</p>`;const f1=v=>v==null?'–':n(v,1),sg=v=>v==null?'–':`<span class="${v>=0?'rise':'fall'}">${v>=0?'+':''}${n(v,1)}%</span>`;const A=L.assumptions,C=L.current,P=L.period;
+ const S=L.stack;const row=(lab,f,cls='')=>`<tr class="${cls}"><td>${lab}</td>${S.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`;
+ const st=`<table class="k-qt2"><thead><tr><th>원/kWh · 수도권</th>${S.map(x=>`<th>${esc(x.name)}<br><small>${esc(x.voltage)} · 판매량 ${n(x.share,0)}%</small></th>`).join('')}</tr></thead><tbody>
+ ${row('<b>현재 판매단가</b> (실적)',x=>`<b>${f1(x.current)}</b>`)}
+ ${row('① 에너지 = B × 부하 계수',x=>`${f1(x.energy)} <small>×${A.classes[x.k].loadFactor}</small>`)}
+ ${row('② 수도권 지역 조정',x=>(x.zone>=0?'+':'')+f1(x.zone))}
+ ${row('③ 송배전 + 손실',x=>f1(x.network))}
+ ${row('④ 고객·판매비',x=>f1(x.customer))}
+ ${row('⑤ 적정이윤 +'+A.marginPct+'%',x=>f1(x.margin))}
+ ${row('<b>LMP 원가연동 소매가</b>',x=>`<b>${f1(x.retail)}</b> ${sg(x.chg)}`,'b')}
+ ${row('수도권 혼잡 프리미엄 +'+A.zone.capital.hi+' (미국식 노드)',x=>`${f1(x.retailHi)} ${sg(x.chgHi)}`)}
+ ${row('비수도권 ('+A.zone.noncapital.base+', KPX 모의)',x=>`${f1(x.nonCap)} ${sg(x.chgNonCap)}`)}
+ ${row('<small>참고: 에너지 = A(현행 구입단가)</small>',x=>`<small>${f1(x.retailA)} ${sg(x.chgA)}</small>`)}</tbody></table>`;
+ const sc=`<table class="k-qt2"><thead><tr><th>SMP</th>${L.scen.map(r=>`<th>${r.smp}</th>`).join('')}</tr></thead><tbody><tr><td>에너지 원가 B</td>${L.scen.map(r=>`<td>${f1(r.energy)}</td>`).join('')}</tr>${S.map(x=>`<tr${x.k==='res'?' class="b"':''}><td>${esc(x.name)}</td>${L.scen.map(r=>`<td>${f1(r[x.k])}</td>`).join('')}</tr>`).join('')}<tr><td><small>현재 SMP ${f1(C.smp)}</small></td>${L.scen.map(r=>`<td><small>${r.smp===196?'2022년 평균':r.smp===240?'2022.12 수준':''}</small></td>`).join('')}</tr></tbody></table>`;
+ const pc={'매우 낮음':'#9aa5aa','낮음':'#8a7ce0','중':'#e0892b','높음':'#d85a30','시행':'#1a9a73'};
+ const stg=`<table class="k-up"><thead><tr><th>단계</th><th>상태</th><th>가능성(O)</th><th>기준일</th><th>내용</th></tr></thead><tbody>${L.stages.map(s=>`<tr><td><b>${esc(s.stage)}</b></td><td>${esc(s.status)}</td><td><span class="oh-st" style="background:${pc[s.prob]||'#9aa5aa'};color:#fff">${esc(s.prob)}</span></td><td class="num">${esc(s.asOf)}</td><td><small>${esc(s.note)}</small></td></tr>`).join('')}</tbody></table>`;
+ const dm={'+':['rise','▲ 진전'],'-':['fall','▼ 후퇴'],'0':['','· 정보']};
+ const up=`<table class="k-up"><thead><tr><th>날짜</th><th>방향</th><th>내용</th><th>출처</th></tr></thead><tbody>${L.updates.map(u=>`<tr><td class="num">${esc(u.date)}</td><td><span class="${dm[u.dir]?.[0]||''}">${dm[u.dir]?.[1]||esc(u.dir)}</span></td><td>${esc(u.event)}</td><td><small>${u.url?`<a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.src)}</a>`:esc(u.src)}</small></td></tr>`).join('')}</tbody></table>`;
+ const K=L.kpxSim;
+ return `<div class="k-extra"><p class="p-sum"><b>가정:</b> 한전이 도매시장(미국식 균일가·지역 가격)에서 사서 원가 + 적정이윤으로 용도별 소매가를 정하면? · 기준 ${esc(P.from)}~${esc(P.to)} 판매량 가중 실적(전력통계월보) · 현재 평균 ${f1(C.avg)} → 환산 ${f1(L.lmpAvg)} (${L.lmpAvgChg>=0?'+':''}${n(L.lmpAvgChg,1)}%) · <b>총액은 거의 같고 교차보조만 사라짐: 주택용 ↑ · 산업용 ↓</b></p>
+ <div class="k-mean"><p><b>에너지 원가 B(미국식 균일가)</b> = SMP 평균 ${f1(C.smp)} + 용량요금 가정 ${A.capacityAdder} + RPS 비용 ${f1(C.rps)} = <b>${f1(C.energyB)}</b> · 현행 구입단가 A = ${f1(C.purchase)}. 2026년엔 A≈B지만, 정산조정계수가 없으면 고SMP 국면(2022년 196원)에서 원전·석탄도 SMP를 그대로 받아 B가 A보다 크게 높아진다 → 아래 차트 점선.</p>
+ <p><b>LMP 지역 조정</b>: KPX 2분할 설계는 송전 혼잡 시간에만 분리하고 수도권 가격은 현행 단일 SMP와 같다(비수도권만 하락) → 수도권 기본 0. KPX 모의(${esc(K.period)}) 수도권 ${f1(K.capital)} vs 비수도권 ${f1(K.noncapital)}원, 분리 ${n(K.splitHours,0)}시간(${n(K.splitShare,1)}%). ${esc(K.trend)}.</p></div>
+ <h4>용도별 원가 적층 (추정) <small>원/kWh · 부가세·기금 제외 · ③④ 배분과 부하 계수는 공개 원가 없이 추정</small></h4><div class="table-wrap">${st}</div>
+ <h4>SMP 시나리오별 수도권 소매가 <small>원/kWh · SMP 10원 → 소매가 약 ${n(1.05,2)}×부하계수 × 10원</small></h4><div class="table-wrap">${sc}</div>
+ <details open><summary>LMP 변경 가능성 · 단계별 상태 <small>마지막 업데이트 ${esc(L.lastUpdate||'–')} · 가능성 = 의견(O)</small></summary><div class="table-wrap">${stg}</div></details>
+ <details open><summary>LMP 변경 가능성 Update <small>최신순 · 진전(▲)/후퇴(▼) · data/lmp-model.json에 추가</small></summary><div class="table-wrap">${up}</div><p class="p-sum"><small>체크 포인트: ${L.watch.map(esc).join(' · ')}</small></p></details>
+ <details><summary>가정·한계</summary><ul class="k-m">${A.notes.map(x=>`<li>${esc(x)}</li>`).join('')}<li>${esc(A.legacyRecovery)}</li><li>${esc(A.zone.capital.note)}</li></ul></details></div>`;}
+{const i=PANELS.findIndex(p=>p.id==='kepco');PANELS.splice(i+1,0,{id:'lmp',title:'LMP · 원가연동 소매요금 시나리오 (수도권 용도별)',group:'전력·요금',codes:['015760','018670','047050','005090','071320'],src:'전력통계월보 용도별 판매단가·판매량·구입단가 · KPX SMP · KPX LMP 모의분석(언론 보도) · 원가 배분·부하 계수 = 대시보드 추정',extra:lmpExtra,subs:[
+ {title:'용도별 판매단가(실선) vs LMP 원가연동 환산(점선, 수도권·에너지 B) · 원/kWh',from:'2019-01-01',unit:'원/kWh',series:[{id:'kpm_price_res',type:'line',color:'red',w:2,label:'주택용 실적'},{ext:'lmp.res',type:'line',dash:true,color:'red',label:'주택용 LMP 환산'},{id:'kpm_price_com',type:'line',color:'teal',w:2,label:'일반용 실적'},{ext:'lmp.com',type:'line',dash:true,color:'teal',label:'일반용 LMP 환산'},{id:'kpm_price_ind',type:'line',color:'ink',w:2,label:'산업용 실적'},{ext:'lmp.ind',type:'line',dash:true,color:'ink',label:'산업용 LMP 환산'}]},
+ {title:'에너지 원가: 현행 구입단가 A vs 미국식 균일가 B(SMP + 용량 + RPS) · 원/kWh',from:'2019-01-01',unit:'원/kWh',h:.6,series:[{id:'purchase',type:'line',color:'blue',w:2,label:'구입단가 A(현행)'},{ext:'lmp.energyB',type:'line',dash:true,color:'orange',label:'균일가 B'},{id:'smp',type:'line',color:'grey',w:1.2,label:'SMP'}]}]});}
 // 2026-10-22 원전 이용률 통합 차트는 맨 아래로
 {const i=PANELS.findIndex(p=>p.id==='nuclear');if(i>=0)PANELS.push(...PANELS.splice(i,1));}
 
