@@ -140,7 +140,7 @@ export async function refresh(){const jobs=catalog.filter(x=>x.fred).map(x=>({na
  jobs.push({name:'EIA PJM West Hub',ids:['pjm_west'],run:()=>fetchEiaPjm()});
  jobs.push({name:'PJM 용량시장 BRA(수기 표)',ids:['pjm_cap'],run:async()=>pjmCapacityRows()});
  // 2026-10-14 공식 원천: JKM은 CME 정산가를 1순위로 수집(수기 Investing 대체), 국고채·회사채 AA−·원/달러는 한국은행 ECOS
- jobs.push({name:'CME JKM 확정 정산가',ids:['jkm_futures'],run:()=>fetchCme('jkm_futures')});
+ jobs.push({name:'CME JKM 확정 정산가(근월·차월)',ids:['jkm_futures','jkm_m2'],run:()=>fetchCme('jkm_futures')});
  jobs.push({name:'CME TTF 확정 정산가',ids:['ttf'],run:()=>fetchCme('ttf')});
  jobs.push({name:'KPX EPSIS 연료원별 SMP 결정',ids:['smp_set_lng','smp_set_coal'],run:async()=>parseEpsisSmpSetter(await fetchText('https://epsis.kpx.or.kr/epsisnew/selectEkmaSmpNsmChart.do?menuId=040203'))});
  jobs.push({name:'KPX 오늘 최대부하 전망',ids:['peak_fcst'],run:fetchPeakForecastRow});

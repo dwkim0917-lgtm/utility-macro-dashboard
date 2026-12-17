@@ -1,0 +1,35 @@
+name: live-snapshot-deploy
+# 2026-12-17 '실시간 현황' 띠(KPX 전력수급·오늘 SMP·원전·REC, Yahoo 장중 선물·환율, CME 최신 정산 근월/차월)를 15분마다 갱신해 재배포.
+# 저장 시계열은 건드리지 않고 커밋하지 않는다(시계열 수집·커밋은 daily.yml). 최신 main을 매번 다시 빌드하므로 daily 배포가 실패해도 다음 회차에 반영된다.
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-live
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: node build-static.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

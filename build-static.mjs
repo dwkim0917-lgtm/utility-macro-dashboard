@@ -8,7 +8,7 @@ await fs.rm(SITE,{recursive:true,force:true});await fs.mkdir(path.join(SITE,'api
 const rewrite=s=>s
  .replace(/fetch\('\/api\/data'\)/g,"fetch('api/data.json')").replace(/fetch\('\/api\/analysis'\)/g,"fetch('api/analysis.json')")
  .replace(/fetch\('\/api\/analysis-global'\)/g,"fetch('api/analysis-global.json')")
- .replace(/fetch\('\/api\/live'\)/g,"fetch('api/live.json')")
+ .replace(/fetch\('\/api\/live'/g,"fetch('api/live.json'")
  .replace(/fetch\('\/api\/impact'\)/g,"fetch('api/impact.json')").replace(/fetch\('\/api\/sensitivity'\)/g,"fetch('api/sensitivity.json')")
  .replace(/href="\/api\/export"/g,'href="api/utility-macro.csv"').replace(/href="\/api\/analysis\/export"/g,'href="api/relationship-tests.csv"')
  .replace(/href="\/analysis(\?|")/g,'href="analysis.html$1').replace(/href="\/sensitivity"/g,'href="sensitivity.html"').replace(/href="\/"/g,'href="./"')
