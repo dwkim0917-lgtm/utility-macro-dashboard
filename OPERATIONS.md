@@ -297,3 +297,5 @@ Henry Hub NG1·Brent B1·WTI CL1 선물 3계열(brent_bf/hh_bf/wti_bf)은 대시
 - 불시정지는 `data/khnp-oh.json`의 `unplanned` 배열에 수기 입력(unit,start,end,days,work,src).
 - 파생: `nuclear_oh_gw`(일별 정지 GW, 2026-01~), 월별 이용률 상한(명판) = 1 − 정지 MW·일 ÷ (설비×일수), 미공시 차기 OH는 직전 종료+16개월·50일 가정. 설비표·재가동 월은 `oh-source.mjs` OH_UNITS.
 - E: 상한 → 실적(nuclear_m, 공식 보정) 선형 보정(2026-01~ 적합) → payload `kepcoForecast.nucE`, 화면 표·간트는 `nuclearOH`. 기존 `data/nuclear-oh-ceiling.json`(엑셀 트래커 수출본)은 더 이상 쓰지 않음.
+
+- 2026-12-17(목) 평일 검증: 1·3·4단계 Haiku 위임. collector 성공(실패 7: FRED WCESTUS1·WCRFPUS2·WPULEUS3 404, DART 키 없음, 공공데이터포털 미신청, Drewry WCI 문구 변경, KPX 최대부하 형식 변경). Investing 35행 반영(석탄 11-17~12-16 22행 포함), 보류 2행(JKM 12-16 20.255 −22.7%, 국고채 12-16 3.501 ECOS 대비 2.6bp → data/manual-held-2026-12-17.json). 석탄 11-03~11-16 공백. usdkrw X✗(ECOS↔FRED 정의차 ≤0.81%) 정정 없음. BigFinance 204 재로그인 필요. 로컬 server.mjs 2개(8765·8766) 자동 갱신이 잠금 경합·rename 실패 반복(09:4x), 12/2자 잔존 write.lock 제거.
