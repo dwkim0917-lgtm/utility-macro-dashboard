@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-01T22:27:44.774Z",
+  "checkedAt": "2026-12-17T01:12:24.125Z",
   "status": "partial",
-  "note": "저장 잠금으로 collector 및 웹9행 import 실패. BigFinance 세션 만료. Telegram08:30 단일 대기. 기존 관측으로 분석 실행 중.",
+  "note": "2026-12-17 평일 검증: BigFinance 세션 무효(/api/user/me 204) — 재로그인 필요, 5계열 미갱신. Investing 35행 반영(석탄 11-17~12-16), JKM·국고채 12-16 2행 보류. 석탄 11-03~11-16 공백.",
   "missing": [
     "jkm",
     "lpg_cp",
