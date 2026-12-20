@@ -1,94 +1,94 @@
 {
- "asOf": "2026-12-19T01:23:12.969Z",
+ "asOf": "2026-12-20T23:14:11.162Z",
  "wti": [
   {
    "contract": "2027-01",
    "symbol": "CLF27.NYM",
-   "price": 81.6,
+   "price": 81.25,
    "at": "2026-12-18T21:50:16.000Z"
   },
   {
    "contract": "2027-02",
    "symbol": "CLG27.NYM",
-   "price": 81.05,
-   "at": "2026-12-18T21:59:53.000Z"
+   "price": 80.69,
+   "at": "2026-12-20T23:04:26.000Z"
   },
   {
    "contract": "2027-03",
    "symbol": "CLH27.NYM",
-   "price": 80.28,
-   "at": "2026-12-18T21:59:41.000Z"
+   "price": 79.91,
+   "at": "2026-12-20T23:04:16.000Z"
   },
   {
    "contract": "2027-04",
    "symbol": "CLJ27.NYM",
-   "price": 79.32,
-   "at": "2026-12-18T21:59:41.000Z"
+   "price": 78.94,
+   "at": "2026-12-20T23:04:16.000Z"
   },
   {
    "contract": "2027-05",
    "symbol": "CLK27.NYM",
-   "price": 78.28,
-   "at": "2026-12-18T21:59:30.000Z"
+   "price": 77.86,
+   "at": "2026-12-20T23:03:03.000Z"
   },
   {
    "contract": "2027-06",
    "symbol": "CLM27.NYM",
-   "price": 77.08,
-   "at": "2026-12-18T21:59:51.000Z"
+   "price": 76.7,
+   "at": "2026-12-20T23:04:16.000Z"
   },
   {
    "contract": "2027-07",
    "symbol": "CLN27.NYM",
-   "price": 75.83,
+   "price": 75.51,
    "at": "2026-12-18T21:14:05.000Z"
   },
   {
    "contract": "2027-08",
    "symbol": "CLQ27.NYM",
-   "price": 74.68,
+   "price": 74.36,
    "at": "2026-12-18T21:29:55.000Z"
   },
   {
    "contract": "2027-09",
    "symbol": "CLU27.NYM",
-   "price": 73.59,
+   "price": 73.26,
    "at": "2026-12-18T21:42:21.000Z"
   },
   {
    "contract": "2027-10",
    "symbol": "CLV27.NYM",
-   "price": 72.5,
+   "price": 72.21,
    "at": "2026-12-18T21:29:20.000Z"
   },
   {
    "contract": "2027-11",
    "symbol": "CLX27.NYM",
-   "price": 71.53,
+   "price": 71.28,
    "at": "2026-12-18T21:23:34.000Z"
   },
   {
    "contract": "2027-12",
    "symbol": "CLZ27.NYM",
-   "price": 70.8,
-   "at": "2026-12-18T21:59:55.000Z"
+   "price": 70.46,
+   "at": "2026-12-20T23:01:36.000Z"
   },
   {
    "contract": "2028-01",
    "symbol": "CLF28.NYM",
-   "price": 70.29,
+   "price": 69.74,
    "at": "2026-12-17T20:09:30.000Z"
   },
   {
    "contract": "2028-02",
    "symbol": "CLG28.NYM",
-   "price": 70.09,
+   "price": 69.13,
    "at": "2026-12-18T14:08:11.000Z"
   },
   {
    "contract": "2028-03",
    "symbol": "CLH28.NYM",
-   "price": 68.74,
+   "price": 68.62,
    "at": "2026-12-18T19:06:05.000Z"
   }
  ],
@@ -96,85 +96,85 @@
   {
    "contract": "2027-02",
    "symbol": "BZG27.NYM",
-   "price": 90.48,
-   "at": "2026-12-18T21:59:30.000Z"
+   "price": 90.02,
+   "at": "2026-12-20T23:04:16.000Z"
   },
   {
    "contract": "2027-03",
    "symbol": "BZH27.NYM",
-   "price": 88.23,
-   "at": "2026-12-18T21:59:30.000Z"
+   "price": 87.8,
+   "at": "2026-12-20T23:04:04.000Z"
   },
   {
    "contract": "2027-04",
    "symbol": "BZJ27.NYM",
-   "price": 86.08,
+   "price": 85.73,
    "at": "2026-12-18T21:29:55.000Z"
   },
   {
    "contract": "2027-05",
    "symbol": "BZK27.NYM",
-   "price": 84.75,
+   "price": 84.08,
    "at": "2026-12-18T15:03:24.000Z"
   },
   {
    "contract": "2027-06",
    "symbol": "BZM27.NYM",
-   "price": 82.92,
+   "price": 82.62,
    "at": "2026-12-18T21:34:36.000Z"
   },
   {
    "contract": "2027-07",
    "symbol": "BZN27.NYM",
-   "price": 81.34,
+   "price": 81.24,
    "at": "2026-12-17T21:46:23.000Z"
   },
   {
    "contract": "2027-08",
    "symbol": "BZQ27.NYM",
-   "price": 80.41,
+   "price": 79.94,
    "at": "2026-12-17T13:16:03.000Z"
   },
   {
    "contract": "2027-09",
    "symbol": "BZU27.NYM",
-   "price": 76.94,
+   "price": 78.72,
    "at": "2026-12-15T13:59:28.000Z"
   },
   {
    "contract": "2027-10",
    "symbol": "BZV27.NYM",
-   "price": 77.87,
+   "price": 77.6,
    "at": "2026-12-18T20:27:47.000Z"
   },
   {
    "contract": "2027-11",
    "symbol": "BZX27.NYM",
-   "price": 74.49,
+   "price": 76.59,
    "at": "2026-12-15T16:43:59.000Z"
   },
   {
    "contract": "2027-12",
    "symbol": "BZZ27.NYM",
-   "price": 75.64,
+   "price": 75.68,
    "at": "2026-12-18T19:25:20.000Z"
   },
   {
    "contract": "2028-01",
    "symbol": "BZF28.NYM",
-   "price": 75.7,
+   "price": 74.88,
    "at": "2026-12-18T15:58:49.000Z"
   },
   {
    "contract": "2028-02",
    "symbol": "BZG28.NYM",
-   "price": 82.18,
+   "price": 74.19,
    "at": "2026-11-03T16:10:33.000Z"
   },
   {
    "contract": "2028-03",
    "symbol": "BZH28.NYM",
-   "price": 73.5,
+   "price": 73.61,
    "at": "2026-12-16T17:12:34.000Z"
   }
  ]
