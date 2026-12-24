@@ -2,7 +2,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {ROOT,readStore,csvExport} from './store.mjs';
-import {dataPayload,impactPayload,analysisPayload,sensitivityPayload} from './payload.mjs';
+import {dataPayload,impactPayload,analysisPayload,sensitivityPayload,nuclearPayload} from './payload.mjs';
 const SITE=path.join(ROOT,'site'),DIST=path.join(ROOT,'dist');
 await fs.rm(SITE,{recursive:true,force:true});await fs.mkdir(path.join(SITE,'api'),{recursive:true});
 const rewrite=s=>s
@@ -11,7 +11,7 @@ const rewrite=s=>s
  .replace(/fetch\('\/api\/live'/g,"fetch('api/live.json'")
  .replace(/fetch\('\/api\/impact'\)/g,"fetch('api/impact.json')").replace(/fetch\('\/api\/sensitivity'\)/g,"fetch('api/sensitivity.json')")
  .replace(/href="\/api\/export"/g,'href="api/utility-macro.csv"').replace(/href="\/api\/analysis\/export"/g,'href="api/relationship-tests.csv"')
- .replace(/href="\/analysis(\?|")/g,'href="analysis.html$1').replace(/href="\/sensitivity"/g,'href="sensitivity.html"').replace(/href="\/"/g,'href="./"')
+ .replace(/href="\/analysis(\?|")/g,'href="analysis.html$1').replace(/href="\/sensitivity"/g,'href="sensitivity.html"').replace(/href="\/nuclear(#|")/g,'href="nuclear.html$1').replace(/href="\/\?tab=/g,'href="./?tab=').replace(/fetch\('\/api\/nuclear'\)/g,"fetch('api/nuclear.json')").replace(/href="\/"/g,'href="./"')
  .replace(/\/analysis\?indicator=/g,'analysis.html?indicator=')
  .replace(/(href|src)="\/([a-z-]+\.(css|js|svg))"/g,'$1="$2"');
 for(const f of await fs.readdir(DIST)){let s=await fs.readFile(path.join(DIST,f),'utf8');if(/\.(html|js|css)$/.test(f))s=rewrite(s);
@@ -19,6 +19,7 @@ for(const f of await fs.readdir(DIST)){let s=await fs.readFile(path.join(DIST,f)
  await fs.writeFile(path.join(SITE,f),s);}
 const write=(name,obj)=>fs.writeFile(path.join(SITE,'api',name),typeof obj==='string'?obj:JSON.stringify(obj));
 await write('data.json',await dataPayload({analysisBase:'analysis.html',isStatic:true}));
+await write('nuclear.json',await nuclearPayload());
 await write('impact.json',await impactPayload());
 try{const {fetchLive}=await import('./live-source.mjs');await write('live.json',{...await fetchLive(),snapshot:true});}catch(e){console.log('live snapshot 실패',e.message);}await write('analysis.json',await analysisPayload());await write('analysis-global.json',await analysisPayload('global'));await write('sensitivity.json',await sensitivityPayload());
 await write('utility-macro.csv',csvExport(await readStore()));

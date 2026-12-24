@@ -47,3 +47,4 @@ data/ici/*.png
 !data/nuclear-world.json
 !data/nuclear-news.json
 !data/nuclear-events.json
+!data/nuclear-stocks.json

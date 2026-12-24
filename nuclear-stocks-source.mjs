@@ -1,0 +1,21 @@
+// 2026-12-24 원전 페이지: 원전 관련주 수정종가(Yahoo, 최근 2년)와 사건 전후 KOSPI 대비 초과수익률, 이용률 민감도 입력값. 결과 data/nuclear-stocks.json
+import fs from 'node:fs/promises';import path from 'node:path';
+export const NUC_STOCKS={'034020':'두산에너빌리티','052690':'한전기술','051600':'한전KPS','015760':'한전','000720':'현대건설','047040':'대우건설','028260':'삼성물산'};
+const kst=t=>new Date(t+9*36e5);
+export function parseBars(raw,symbol,now=Date.now()){const j=raw.chart?.result?.[0];if(!j?.timestamp||j.meta.symbol!==symbol)throw Error(symbol+' 응답 검증 실패');const adj=j.indicators.adjclose?.[0]?.adjclose,cl=j.indicators.quote[0].close;if(!adj)throw Error(symbol+' 수정종가 없음');const k=kst(now),today=k.toISOString().slice(0,10),closed=k.getUTCHours()>=16; // 당일 종가는 16시(KST) 이후만 사용. 2026-12-24 KIS 일봉 종가와 일치 확인
+ const m=new Map();j.timestamp.forEach((t,i)=>{const d=kst(t*1000).toISOString().slice(0,10);if(d>today||(d===today&&!closed)||!(adj[i]>0)||!(cl[i]>0))return;m.set(d,[d,Math.round(adj[i]*100)/100,cl[i]]);});const r=[...m.values()].sort((a,b)=>a[0]<b[0]?-1:1);if(r.length<200)throw Error(symbol+' 관측 부족 '+r.length);return r;}
+export async function collectNuclearStocks(dataDir){const get=async sym=>{const r=await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=2y&interval=1d`,{headers:{'User-Agent':'Mozilla/5.0'},signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error(sym+' HTTP '+r.status);return parseBars(await r.json(),sym);};
+ const series={};await Promise.all([['KOSPI','^KS11'],...Object.keys(NUC_STOCKS).map(c=>[c,c+'.KS'])].map(async([c,s])=>{series[c]=await get(s);}));await fs.writeFile(path.join(dataDir,'nuclear-stocks.json'),JSON.stringify({at:new Date().toISOString(),series}));return Object.values(series).flat();}
+const pct=(a,b)=>Math.round((a/b-1)*1000)/10;
+// 사건일(휴장이면 다음 거래일)=D. 기준가는 D 직전 거래일 종가. d1=당일, d5=5거래일 누적, pre=직전 5거래일. 모두 KOSPI 대비 %p
+export function reaction(rows,mkt,date){const M=new Map(mkt.map(r=>[r[0],r[1]]));const R=rows.filter(r=>M.has(r[0]));const i=R.findIndex(r=>r[0]>=date);if(i<1)return null;const ex=(a,b)=>a>=0&&b<R.length?Math.round(((R[b][1]/R[a][1])-(M.get(R[b][0])/M.get(R[a][0])))*1000)/10:null;return {day:R[i][0],pre:ex(i-6,i-1),d1:ex(i-1,i),d5:ex(i-1,i+4)};}
+export function stockSummary(S,events=[]){if(!S?.series?.KOSPI)return null;const mk=S.series.KOSPI,at=(rows,days)=>{const t=new Date(Date.parse(rows.at(-1)[0])-days*864e5).toISOString().slice(0,10);return [...rows].reverse().find(r=>r[0]<=t);};
+ const ret=rows=>{const l=rows.at(-1),y=l[0].slice(0,4),b=[...rows].reverse().find(r=>r[0]<y);const f=d=>{const x=at(rows,d);return x?pct(l[1],x[1]):null;};return {d1:pct(l[1],rows.at(-2)[1]),m1:f(30),m3:f(91),ytd:b?pct(l[1],b[1]):null,y1:f(365)};};
+ const spark=rows=>{const x=rows.slice(-245),o=[];for(let i=0;i<x.length;i+=5)o.push(x[i]);if(o.at(-1)!==x.at(-1))o.push(x.at(-1));return o.map(r=>[r[0],Math.round(r[1]/x[0][1]*1000)/10]);};
+ const rows=[...Object.entries(NUC_STOCKS),['KOSPI','KOSPI']].map(([code,name])=>({code,name,date:S.series[code].at(-1)[0],close:S.series[code].at(-1)[2],...ret(S.series[code]),spark:spark(S.series[code])}));
+ const byName=Object.fromEntries(Object.entries(NUC_STOCKS).map(([c,n])=>[n,c]));byName['한수원(한전)']='015760';
+ const ev=events.map(e=>({d:e.d,t:e.t,k:e.k,c:e.c,u:e.u,r:e.s.map(n=>byName[n]).filter(Boolean).map(code=>({code,name:NUC_STOCKS[code],...reaction(S.series[code],mk,e.d)})).filter(r=>r.d1!=null)})).filter(e=>e.r.length);
+ return {at:S.at,rows,events:ev};}
+// 이용률 1%p 민감도(억원)를 TWh당 금액으로 환산. fleetGW는 WNA 한국 운영 순용량
+export function utilInputs({view,series,fleetGW}){const s=view.find(x=>x.indicator==='nuclear'&&x.stock==='015760');const twh=fleetGW*8.76*.01;const m=new Map((series.nuclear_m||[]).map(r=>[r.date.slice(0,7),r.value]));const last=[...m.keys()].sort().at(-1);const y=last?.slice(0,4),avg=yy=>{const a=[];for(let i=1;i<=+last.slice(5);i++){const v=m.get(yy+'-'+String(i).padStart(2,'0'));if(v==null)return null;a.push(v);}return a.reduce((p,q)=>p+q,0)/a.length;};
+ const l=(series.smp_mtd||[]).at(-1);return {lo:s.range?.[0]??s.op,hi:s.range?.[1]??s.op,src:s.source,url:s.url,asOf:s.asOf,twhPerPt:Math.round(twh*1000)/1000,fleetGW,last,ytd:last?avg(y):null,prev:last?avg(String(+y-1)):null,smp:l?{date:l.date,value:l.value}:null,oh:(series.nuclear_oh_gw||[]).at(-1)||null};}

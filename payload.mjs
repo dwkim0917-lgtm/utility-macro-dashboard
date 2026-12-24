@@ -1,3 +1,4 @@
+import {stockSummary,utilInputs} from './nuclear-stocks-source.mjs';import {opBase,sensitivities} from './sensitivity-data.mjs';
 import {readOhState,ohCeiling,ohSummary} from './oh-source.mjs';import {readKdhcOh,kdhcOhSummary} from './kdhc-oh-source.mjs';import {readLifeExt,lifeExtOutages,lifeSummary} from './nuclear-life-source.mjs';import {readNickelForecast,nickelSummary} from './nickel-source.mjs';import {infolinkSummary} from './infolink-source.mjs';
 import {deriveNuclearMonthly,estimateNuclear} from './drivers-source.mjs';
 import {buildKepcoForecast} from './kepco-forecast.mjs';
@@ -19,3 +20,4 @@ export const impactPayload=()=>readJson('impact-evidence.json',{});
 const effectMap=()=>Object.fromEntries(catalog.map(c=>[c.id,c.effects.flatMap(e=>e.codes.map(code=>[code,{text:e.text,lag:e.lag}]))]).map(([id,l])=>[id,Object.fromEntries(l)]));
 export async function analysisPayload(universe){return {effects:effectMap(),analysis:await readJson(universe==='global'?'relationship-analysis-global.json':'relationship-analysis.json',{}),evidence:await readJson('impact-evidence.json',{})};}
 export async function sensitivityPayload(){const db=await readStore();const v=buildView(db);return {...v,checks:buildChecks(db,v)};}
+export async function nuclearPayload(){const [db,nucWorld,nucNews,nucEvents,st]=await Promise.all([readStore(),readJson('nuclear-world.json'),readJson('nuclear-news.json'),readJson('nuclear-events.json'),readJson('nuclear-stocks.json')]);let nucUtil=null;try{const kr=nucWorld.countries.find(r=>r.c==='한국');nucUtil={...utilInputs({view:sensitivities,series:db.series,fleetGW:kr.op[1]/1000}),...opBase['015760']};}catch(e){console.log('원전 민감도 실패',e.message);}return {nucWorld,nucNews,nucEvents,nucStocks:stockSummary(st,nucEvents?.events||[]),nucUtil,builtAt:new Date().toISOString()};}

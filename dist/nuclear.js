@@ -1,0 +1,2 @@
+import {setNuclearData,nuclearTab,stockSection,sensSection} from './nuclear-ui.js';
+const el=document.getElementById('nuclear');try{const r=await fetch('/api/nuclear');if(!r.ok)throw Error('HTTP '+r.status);setNuclearData(await r.json());el.innerHTML=nuclearTab(stockSection()+sensSection());if(location.hash)document.querySelector(location.hash)?.scrollIntoView();}catch(e){el.textContent='원전 데이터를 불러오지 못했습니다: '+e.message;}
