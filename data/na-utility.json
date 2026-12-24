@@ -1,0 +1,1053 @@
+{
+ "asOf": "2026-12-24",
+ "companies": [
+  {
+   "tk": "VST",
+   "name": "Vistra",
+   "type": "IPP",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-11-06",
+    "res": "Ongoing Ops 조정 EBITDA $2,378M(전년 $1,581M), 순이익 $1,140M(미실현 헤지이익 $559M 포함), 매출 $6,347M. 9개월 누적 조정 EBITDA $5,639M.",
+    "guide": "FY26 조정 EBITDA $7.1~7.5B(범위 축소·중간값 상향), FY27 신규 $7.7~8.5B(Cogentrix·Meta PPA 포함). 조정 FCFbG FY26 $4.3~4.7B, FY27 $4.3~5.1B.",
+    "capex": "9개월 누적 $2,319M(핵연료·LTSA 선급 포함). 연간 capex는 출처별 정의가 달라 [미확보].",
+    "load": "2030년까지 연 수요성장 전망 ERCOT 4~6%, PJM 2~3% 유지. 텍사스 데이터센터 접속 지연·감사·인허가 중단을 단기 불확실성으로 언급(2차 출처).",
+    "deals": "Cogentrix 인수 10월 말 종결(가스 약 5,500MW, 총 설비 약 50GW). Odessa CCGT 20년 207MW PPA. Pulaski 태양광 405MW(Microsoft PPA) 상업운전. Moss Landing 350 손상 $269M.",
+    "comments": [
+     "헤지(10/30 기준): 2026 약 100%, 2027 약 98%, 2028 약 78%",
+     "자사주 한도 $1.5B 추가, 잔여 약 $2.5B(2028년 말까지)",
+     "12/02 Diamondback·Helix와 서부 텍사스 독립운전 가스 486MW+ESS 캠퍼스 JV(약 $2.3B, 15년 PPA, COD 2027년 4분기)",
+     "12/21 Amazon·X-energy와 Beaver Valley 부지 Xe-100 12기(960MW) 타당성 검토 착수"
+    ],
+    "o": "FY27 가이던스 범위가 넓지만 헤지 비율이 높아 하단 방어력은 확인됨. 콜 이후 신규 계약 2건이 이어져 계약 누적 속도가 관전 포인트(추론).",
+    "src": [
+     {
+      "t": "3Q26 실적 보도자료(SEC)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
+     },
+     {
+      "t": "IR 캘린더",
+      "u": "https://investor.vistracorp.com/news-events/ir-calendar"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-02 하순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 4Q25는 2026-02-26"
+   }
+  },
+  {
+   "tk": "CEG",
+   "name": "Constellation",
+   "type": "IPP·원전",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-11-09",
+    "res": "조정 영업 EPS $5.06(전년 $3.04), GAAP EPS $5.19.",
+    "guide": "FY26 조정 영업 EPS $12.50~12.80(연중 2번째 상향). FY27·FY28 가이던스와 2030년까지 성장 전망은 4Q26 실적 콜에서 제시 예고.",
+    "capex": "9개월 누적 capex $3,461M(전년 $1,963M). 업레이트 투자 약 $4.3B(2026~27 약 $1.3B, 2028~32 약 $3B, 2차 출처). DOE 조건부 대출보증 최대 $5.0B.",
+    "load": "3분기에 3개 고객과 4,560MW 계약, 그중 업레이트 신규 용량 1,165MW(2차 출처). 2026년 누적 장기계약 8,500MW 이상(2차 출처).",
+    "deals": "Google 20년 PPA(11개 호기, 약 890MW 증설) + PJM 2,700MW 15년 계약. Amazon Calvert Cliffs 20년 690MW PPA. 첫 Peak+ 20년 270MW(2028 개시). Rhode Island State Energy Center(609MW CCGT) $715M 인수 합의. Crane 재가동 2027년 하반기.",
+    "comments": [
+     "Dominguez CEO: 중간선거 후 주가 반응은 \"a bit of an overreaction\"",
+     "9개월 누적 자사주 $3,001M(전년 $400M)",
+     "12/09 Daniel Eggers를 2027-01-01부 President & COO로 선임",
+     "12/22 PJM 2029/30 경매 18,625MW 청산(2차 출처, 회사 공시 미확인)"
+    ],
+    "o": "계약 누적과 Calpine 편입으로 상향이 이어짐. 다음 콜에서 FY27/28 가이던스가 처음 제시되므로 이벤트 비중이 큼(추론).",
+    "src": [
+     {
+      "t": "3Q26 실적 보도자료(SEC)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm"
+     },
+     {
+      "t": "ANS 콜 요약",
+      "u": "https://www.ans.org/news/2026-11-12/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-02 하순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 2026-02-24 · FY27/28 가이던스 제시 예고"
+   }
+  },
+  {
+   "tk": "NRG",
+   "name": "NRG Energy",
+   "type": "IPP·소매",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-11-09",
+    "res": "조정 EPS $4.68(전년 $2.78), 조정 EBITDA $2,013M, FCFbG $1,242M, GAAP 순이익 $561M.",
+    "guide": "FY26 유지: 조정 EBITDA $5,325~5,825M, 조정 EPS $7.90~9.90(경영진은 EBITDA가 중간값을 소폭 밑돌 것으로 언급, ERCOT 가격 약세). FY27 신규(자산매각 미반영): 조정 EBITDA $5,500~6,000M, 조정 EPS $8.05~10.05, FCFbG $2,900~3,400M.",
+    "capex": "2026~27 자사주 합계 $3B, 2027 부채 감축 $3B. 2027 배당 +8%(연 $2.05).",
+    "load": "텍사스 1.2GW BYOP 하이퍼스케일러 프로젝트는 \"on track\", 연말까지 확정계약 발표 예상이라고 했으나 12/24 현재 발표 미확인.",
+    "deals": "가스발전 4.9GW를 LS Power에 현금 $4B 매각(2027E 조정 EBITDA의 약 8배, 2Q27 종결 예상, HSR·FERC·NYPSC 승인 필요). PJM 포트폴리오와 CPower는 보유.",
+    "comments": [
+     "Gaudette CEO: \"We were not pursuing a sale.\"",
+     "장기 조정 EPS·FCFbG/주 CAGR 14% 이상(2030년까지, 2차 출처)",
+     "12/22 PJM 2029/30 경매 6,203MW 청산(회사 발표, 헤드라인 기준)"
+    ],
+    "o": "FY27 중간값 성장은 완만. BYOP 최종계약 발표 여부와 2Q27 매각 종결 후 전망 갱신이 다음 확인 지점(추론).",
+    "src": [
+     {
+      "t": "3Q26 실적 보도자료(SEC)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0001013871/000101387126000022/nrgq32026ex991.htm"
+     },
+     {
+      "t": "Utility Dive · 자산 매각",
+      "u": "https://www.utilitydive.com/news/nrg-energy-gas-plants-ls-power-4b/874761/"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-02 하순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 2026-02-24"
+   }
+  },
+  {
+   "tk": "TLN",
+   "name": "Talen Energy",
+   "type": "IPP",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-11-03",
+    "res": "조정 EBITDA $669M(전년 $363M), 조정 FCF $433M, GAAP 순이익 $138M.",
+    "guide": "FY26 유지·축소: 조정 EBITDA $2,050~2,200M, 조정 FCF $1,225~1,325M. FY27 신규: 조정 EBITDA $2,500~2,850M, 조정 FCF $1,500~1,750M.",
+    "capex": "자사주 프로그램 $3.0B로 증액(2028년 말까지), $1.5B ASR은 1Q27 말 완료 예정. 레버리지 목표 3.5x.",
+    "load": "두 번째 데이터센터 계약은 미체결. 대형부하 대상 baseload 6GW + 부지 4GW 식별(2차 출처).",
+    "deals": "Cornerstone 인수 6/15 종결(가스 약 2.6GW). PJM 2027/28·2028/29 용량수익 약 $1.5B 유동화(10/01 종결, 순수령 $1.3B). 11/11 Guernsey 750MW 7년 용량계약(연 약 $100M, 2029/30~).",
+    "comments": [
+     "헤지(9/30): 4Q26 약 80%, 2027 약 70%, 2028 약 35%",
+     "Nutt President: \"Share repurchases remain the benchmark against which we evaluate capital allocation.\"",
+     "12/22 PJM 2029/30 경매 7,827MW 청산, 용량수익 약 $965M(회사 발표, 본문 미확인)"
+    ],
+    "o": "미래 용량수익을 선현금화해 자사주를 매입하는 구조. 추가 데이터센터 계약 시점이 미제시라 이벤트 공백이 리스크(추론).",
+    "src": [
+     {
+      "t": "3Q26 실적 보도자료(SEC)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm"
+     },
+     {
+      "t": "Guernsey 용량계약",
+      "u": "https://www.publicpower.org/periodical/article/talen-signs-750-mw-long-term-capacity-agreement"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-02 하순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 2026-02-26"
+   }
+  },
+  {
+   "tk": "NEE",
+   "name": "NextEra Energy",
+   "type": "규제+재생",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-10-21",
+    "res": "조정 EPS $1.24(전년 $1.13). FPL 순이익 $1.62B, NEER 조정 순이익 $1.247B (트랜스크립트 기준, 2차 출처).",
+    "guide": "FY26 조정 EPS $3.92~4.02 유지, 상단 목표. 장기 조정 EPS CAGR 8% 이상(2032년까지), Dominion 결합 시 9% 이상. 배당 성장 2026년까지 약 10%, 이후 2028년까지 약 6%.",
+    "capex": "FPL 2026 capex 약 $12B. 2032년까지 지분 조달 필요 $12~17B.",
+    "load": "재생·저장 백로그 약 36.7GW(3분기 신규 3.7GW). 대형부하 advanced 프로젝트 20GW 이상(대부분 가스). FPL 대형부하 전망 2032년 8GW(종전 6GW).",
+    "deals": "Dominion 합병: 주주 승인 9/03, DOJ 반독점 조사 종결(11월), SC 합의 12/08(최종 명령 2027-01-29까지), 버지니아 SCC 결정 2027-01-11~15(출처 상이), NC 청문 2027-02. 종결 2H27 예상. Duane Arnold 재가동 늦어도 1Q29.",
+    "comments": [
+     "Ketchum CEO: \"we expect to be at the high end of our range despite those impacts.\"",
+     "버지니아 SCC staff는 \"제안된 형태로는 승인 불가\" 입장(보도)"
+    ],
+    "o": "단기 주가 변수는 실적보다 1월 버지니아·SC 합병 명령. 조건 수용에 따른 주주 비용 누적은 확인 필요(추론).",
+    "src": [
+     {
+      "t": "트랜스크립트(2차)",
+      "u": "https://www.mitrade.com/insights/news/live-news/article-8-2181758-20261022"
+     },
+     {
+      "t": "SC 합의 보도자료",
+      "u": "https://newsroom.nexteraenergy.com/2026-12-08-NextEra-Energy-and-Dominion-Energy-reach-South-Carolina-Agreement-and-Stipulation-of-Settlement-to-end-V-C-Summer-surcharge-early-and-restore-SCE-G"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-01 하순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 2026-01-27"
+   }
+  },
+  {
+   "tk": "SO",
+   "name": "Southern Company",
+   "type": "규제",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-11-05",
+    "res": "조정 EPS $1.94(전년 $1.60), GAAP EPS $1.77, 매출 $8.8B(+13.0%).",
+    "guide": "FY26 조정 EPS 전망 $4.70으로 상향(연초 범위 $4.50~4.60). 장기 성장률은 이번 조사에서 [미확보].",
+    "capex": "2030년까지 기본 계획 $81B + 추가 식별 약 $4B = 약 $85B, 추가 기회 반영 시 5개년 약 $100B 가능(2차 출처).",
+    "load": "대형부하 계약 21GW(33개 프로젝트, 가중평균 17년), 후기 협상 약 7GW, 잠재 파이프라인 75GW 이상. 소매 판매 +7.7%, 데이터센터 사용량 +59% YoY.",
+    "deals": "11/12 Equity Units $1.75B 발행(연 분배율 8.625%, 매입 의무일 2029-12-15). 조지아·앨라배마 기본요금 2029년까지 동결 약속.",
+    "comments": [
+     "Womack CEO: \"The Southeast is growing at a pace that is both unprecedented and transformational.\"",
+     "2월 연례 업데이트에서 2031년까지 capex·판매·자금조달·이익 전망 갱신 예고"
+    ],
+    "o": "부하 계약은 늘지만 지분성 조달이 이어져 희석 부담 병존. 조지아 데이터센터 규제 논의는 정책 리스크(추론).",
+    "src": [
+     {
+      "t": "3Q26 실적 보도자료",
+      "u": "https://southerncompany.mediaroom.com/2026-11-05-Southern-Company-reports-third-quarter-2026-earnings"
+     },
+     {
+      "t": "Equity Units 발행",
+      "u": "https://southerncompany.mediaroom.com/2026-11-12-Southern-Company-announces-pricing-of-equity-units"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-02 중순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 2026-02-19(1월 중순 공지)"
+   }
+  },
+  {
+   "tk": "DUK",
+   "name": "Duke Energy",
+   "type": "규제",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-11-05",
+    "res": "조정 EPS $1.99(전년 $1.81).",
+    "guide": "FY26 조정 EPS $6.70~6.80으로 축소(종전 $6.55~6.80). 장기 조정 EPS 성장 5~7%(2030년까지), 2028년부터 범위 상반부.",
+    "capex": "5개년 $103B + 대형부하 계약 확정 시 $5~10B 추가 가능. 2026 capex 가정 $17.75B. 지분 필요 총 $10B 중 약 3분의 1 해소.",
+    "load": "3분기 전력수요 +2%. 후기 단계 대형부하 파이프라인 15.4GW(1H27까지 ESA 전환 목표). 건설 중 데이터센터 5.2GW. 체결 ESA 규모는 출처 불일치로 [미확보].",
+    "deals": "11/17 노스캐롤라이나 요금 인상 승인: ROE 9.8%(요청 10.95%), 주택용 2년 평균 +3.7%, 50MW 초과 데이터센터 전용 요금 신설.",
+    "comments": [
+     "Sideris CEO: \"We're not counting anything until it hits the ESA level\"",
+     "2031년까지 발전 16GW 추가 계획(가스·배터리·태양광·원전 업레이트)",
+     "2월 4Q 콜에서 갱신 재무계획 제시 예고"
+    ],
+    "o": "capex 상향 여지와 지분 조달 오버행이 병존. NC ROE 하향은 부정적, 대형부하 비용 분리는 긍정적(추론).",
+    "src": [
+     {
+      "t": "3Q26 실적 보도자료(SEC)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0001326160/000132616026000048/er-20260930xearningsreleas.htm"
+     },
+     {
+      "t": "NC 요금 결정(WUNC)",
+      "u": "https://www.wunc.org/2026-11-17/duke-energy-rates-are-going-up-next-year-as-nc-utilities-commission-approves-increase"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-02 초·중순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 2026-02-10"
+   }
+  },
+  {
+   "tk": "AEP",
+   "name": "American Electric Power",
+   "type": "규제·송전",
+   "call": {
+    "q": "3Q26",
+    "d": "2026-10-28",
+    "res": "영업 EPS $2.23(전년 $1.80), GAAP EPS $2.18, 매출 $6.83B.",
+    "guide": "FY26 영업 EPS는 $6.25~6.55 범위 상단 이상. FY27 $6.75~7.05, FY28 $7.40~7.70 신규. 장기 영업 EPS 성장 9~11%(2027~2031, 종전 7~9%).",
+    "capex": "5개년 $100B(2031년까지, 종전 $78B). 송전 약 $37B, 발전 $36B, 배전 약 $22B. Rate base $87B(2026) → $162B(2031). 향후 2년 marketed equity $2.5B, 배당 성장 연 약 2%로 하향(2차 출처).",
+    "load": "2031년까지 증분 계약 부하 84GW(전 분기 69GW). PJM·SPP take-or-pay ESA 35GW, ERCOT LOA 46GW.",
+    "deals": "오하이오 765kV 송전 프로젝트(약 9GW 부하, 20년 오프테이크, 1Q27 착공 예상). 와이오밍 연료전지 20년 PPA(Google). X-energy·Amazon SMR 개발 협약(인디애나).",
+    "comments": [
+     "Fehrman CEO: \"we want to make sure we under promise and over deliver\"",
+     "12/01 BAAJA 통과 환영 성명에서 $100B 계획 재확인",
+     "12/08 재무조직 개편(CFO 유임)"
+    ],
+    "o": "규제 유틸리티 중 부하 성장 노출이 가장 큼. 같은 이유로 중간선거 이후 데이터센터 규제 리스크에 가장 민감(추론).",
+    "src": [
+     {
+      "t": "3Q26 실적 보도자료(SEC)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0000004904/000000490426000069/a3q20268kpressreleaseex991.htm"
+     },
+     {
+      "t": "Utility Dive 콜 요약",
+      "u": "https://www.utilitydive.com/news/aep-transmission-data-center-earnings/873189/"
+     }
+    ]
+   },
+   "next": {
+    "d": "2027-02 중순",
+    "status": "추정",
+    "note": "회사 미발표 · 전년 2026-02-12"
+   }
+  }
+ ],
+ "news": [
+  {
+   "d": "2026-12-22",
+   "tk": [
+    "SECTOR",
+    "VST",
+    "CEG",
+    "TLN",
+    "NRG"
+   ],
+   "k": "up",
+   "t": "PJM 2029/30 용량경매 상한가 $337.83 청산, 16.3GW 부족",
+   "f": "전 지역 상한가 청산. 확보 131,466MW로 신뢰도 요구량에 16,313MW 미달(직전 두 경매 약 6,800·6,500MW 부족). 총액 $16.2B. PJM은 FERC 승인을 전제로 3월 Reliability Backstop 경매를 제안.",
+   "o": "상한 4회 연속 적용과 부족분 확대로 쌍무계약·backstop 프리미엄의 근거가 강화. PJM이 기존 발전기의 대형부하 직계약 이탈을 공개 비판한 점은 규제 리스크.",
+   "u": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+   "p": "PJM"
+  },
+  {
+   "d": "2026-12-22",
+   "tk": [
+    "TLN"
+   ],
+   "k": "up",
+   "t": "Talen, 2029/30 경매 7,827MW 청산 · 용량수익 약 $965M",
+   "f": "회사 발표(본문은 접근 차단으로 미확인, 제목·요약 기준).",
+   "o": "2029/30 용량수익 가시성 확보.",
+   "u": "https://www.globenewswire.com/news-release/2026/12/22/3426527/0/en/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-year.html",
+   "p": "GlobeNewswire"
+  },
+  {
+   "d": "2026-12-21",
+   "tk": [
+    "VST"
+   ],
+   "k": "up",
+   "t": "Vistra·Amazon·X-energy, Beaver Valley 부지 SMR 960MW 타당성 검토",
+   "f": "Xe-100 12기(960MW) 개발 타당성 검토 착수. Amazon이 개발비 부담·신규 용량 구매. 보도자료는 기존 약 1,900MW에 대한 20년 PPA도 언급. 금액·가동 시점 미공개.",
+   "o": "기존 원전 장기계약에 SMR 옵션 추가. FID 전 단계라 실적 기여는 멀다.",
+   "u": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+   "p": "Vistra"
+  },
+  {
+   "d": "2026-12-17",
+   "tk": [
+    "SECTOR",
+    "VST",
+    "NRG"
+   ],
+   "k": "flat",
+   "t": "텍사스 PUCT, 대형부하 송전비용 배분 규칙 승인",
+   "f": "연중 12개월 피크 사용량 기준 배분. '계약용량 85%·15년 과금, 2027-01-06 발효' 세부는 2차 출처뿐이라 미확인.",
+   "o": "데이터센터 계통 접속 비용 상승 → 자가발전(BYOP)·BTM 유인 확대.",
+   "u": "https://news.bgov.com/texas-brief/texas-regulator-oks-overhaul-to-spread-grid-upgrade-costs",
+   "p": "Bloomberg Government"
+  },
+  {
+   "d": "2026-12-10",
+   "tk": [
+    "SECTOR"
+   ],
+   "k": "flat",
+   "t": "ERCOT 대형부하 감사: 18건 약 11.2GW 실격",
+   "f": "주지사 지시 감사 결과 18건 약 11.2GW 실격. 통과 물량은 약 180GW로 보도(모수 건수는 출처별 252·344건으로 상이).",
+   "o": "대기열 거품은 일부만 걸러짐. Batch Zero 결과 지연 보도는 접속 시점 리스크.",
+   "u": "https://investinglive.com/stocks/ercot-disqualifies-18-texas-data-center-projects-worth-11-gw-in-abbott-ordered-audit",
+   "p": "investingLive(2차)"
+  },
+  {
+   "d": "2026-12-09",
+   "tk": [
+    "CEG"
+   ],
+   "k": "flat",
+   "t": "Constellation, Daniel Eggers를 President & COO로 선임",
+   "f": "2027-01-01부. Dominguez는 회장 겸 CEO 유지.",
+   "o": "승계 구도 명확화.",
+   "u": "https://www.constellationenergy.com/news/2026/12/constellation-appoints-daniel-l-eggers-as-president-and-chief-operating-officer.html",
+   "p": "Constellation"
+  },
+  {
+   "d": "2026-12-08",
+   "tk": [
+    "NEE"
+   ],
+   "k": "up",
+   "t": "NextEra-Dominion 합병, 사우스캐롤라이나 합의 체결",
+   "f": "주주 부담 혜택 $499M(그중 $494M은 V.C. Summer 할증료 조기 종료). PSC 최종 명령은 2027-01-29까지.",
+   "o": "3개 주 승인 중 SC 리스크 축소. 대가로 주주 비용 누적.",
+   "u": "https://newsroom.nexteraenergy.com/2026-12-08-NextEra-Energy-and-Dominion-Energy-reach-South-Carolina-Agreement-and-Stipulation-of-Settlement-to-end-V-C-Summer-surcharge-early-and-restore-SCE-G",
+   "p": "NextEra"
+  },
+  {
+   "d": "2026-12-03",
+   "tk": [
+    "SECTOR",
+    "AEP",
+    "NEE",
+    "DUK",
+    "SO"
+   ],
+   "k": "up",
+   "t": "인허가 개혁법 BAAJA 대통령 서명",
+   "f": "Bipartisan American Affordability and Jobs Act(H.R. 2347). 하원 12/01 249-176 통과, 상원 11월 62-33 통과(일자 미확인). 소송 기한 150일, NEPA 등 심사 축소, FERC 송전 입지·지역간 계획 권한 강화, 대형 연산부하의 송전비용 자기부담.",
+   "o": "송전·가스 인프라 건설 속도에 긍정적. FERC 업그레이드 명령·ROE 페널티와 대형부하 비용 배분은 유틸리티에 양면적.",
+   "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+   "p": "White House"
+  },
+  {
+   "d": "2026-12-02",
+   "tk": [
+    "VST"
+   ],
+   "k": "up",
+   "t": "Vistra·Diamondback·Helix, 서부 텍사스 데이터센터 캠퍼스 JV",
+   "f": "1단계 모듈형 가스 486MW+ESS 독립운전, 약 $2.3B. 고객은 'frontier AI lab', 15년 PPA. COD 2027년 4분기. 계통 연결은 최대 800MW, 빠르면 2029년.",
+   "o": "ERCOT 접속 지연을 우회하는 bridge-to-grid 신규 건설 계약 사례. 가격·지분 미공개.",
+   "u": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+   "p": "Vistra"
+  },
+  {
+   "d": "2026-12-01",
+   "tk": [
+    "NEE"
+   ],
+   "k": "flat",
+   "t": "버지니아 SCC 합병 청문 종료, staff는 '제안된 형태로는 승인 불가'",
+   "f": "회사는 117개 조건 중 101개 수용. 결정 시한은 2027-01-11 또는 01-15로 출처가 엇갈림.",
+   "o": "1월 중순 SCC 결정이 딜의 최대 분기점.",
+   "u": "https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision",
+   "p": "Axios"
+  },
+  {
+   "d": "2026-11-23",
+   "tk": [
+    "NEE"
+   ],
+   "k": "up",
+   "t": "DOJ, NextEra-Dominion 반독점 조사 종결",
+   "f": "FERC·NRC·버지니아·NC(청문 2027-02)·SC 승인이 남음.",
+   "o": "연방 반독점 리스크 해소.",
+   "u": "https://www.utilitydive.com/news/doj-closes-nextera-dominion-antitrust-probe-as-state-hearings-continue/875489/",
+   "p": "Utility Dive"
+  },
+  {
+   "d": "2026-11-17",
+   "tk": [
+    "DUK"
+   ],
+   "k": "down",
+   "t": "노스캐롤라이나, Duke 요금 인상 승인 · ROE 9.8%",
+   "f": "ROE 9.8%(최초 요청 10.95%). 주택용 2년 평균 +3.7%. 50MW 초과 데이터센터 전용 요금과 Stranded Generation Charge 신설. 신규 원전 투자 승인.",
+   "o": "ROE 하향은 부정적, 대형부하 비용 분리와 원전 개발비 회수 승인은 capex 가시성에 긍정적.",
+   "u": "https://www.wunc.org/2026-11-17/duke-energy-rates-are-going-up-next-year-as-nc-utilities-commission-approves-increase",
+   "p": "WUNC"
+  },
+  {
+   "d": "2026-11-12",
+   "tk": [
+    "SO"
+   ],
+   "k": "down",
+   "t": "Southern, Equity Units $1.75B 발행",
+   "f": "3,500만 단위, 연 분배율 8.625%, 주식 매입 의무일 2029-12-15.",
+   "o": "capex 확대에 따른 지분성 조달 지속, 희석 부담.",
+   "u": "https://southerncompany.mediaroom.com/2026-11-12-Southern-Company-announces-pricing-of-equity-units",
+   "p": "Southern Company"
+  },
+  {
+   "d": "2026-11-11",
+   "tk": [
+    "TLN"
+   ],
+   "k": "up",
+   "t": "Talen, Guernsey 750MW 7년 장기 용량계약",
+   "f": "투자등급 상대방, 2029/30~2035/36, 회사 전망 연 약 $100M. Guernsey 잔여 588MW·Waterford 702MW도 계약.",
+   "o": "상한가 수준의 장기 쌍무 용량계약 사례.",
+   "u": "https://www.publicpower.org/periodical/article/talen-signs-750-mw-long-term-capacity-agreement",
+   "p": "APPA"
+  },
+  {
+   "d": "2026-11-09",
+   "tk": [
+    "CEG"
+   ],
+   "k": "up",
+   "t": "Constellation 3Q26: 조정 EPS $5.06, FY26 가이던스 2번째 상향",
+   "f": "FY26 $12.50~12.80. RISEC(609MW) $715M 인수 합의, 첫 Peak+ 계약, DOE 조건부 대출 최대 $5.0B.",
+   "o": "계약 누적으로 실적 상향 지속. FY27 가이던스는 미제시.",
+   "u": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+   "p": "Constellation"
+  },
+  {
+   "d": "2026-11-09",
+   "tk": [
+    "NRG"
+   ],
+   "k": "up",
+   "t": "NRG, 가스발전 4.9GW를 LS Power에 $4B 매각",
+   "f": "연 조정 EBITDA 약 $500M의 약 8배. 2Q27 종결 예정. 대금은 자사주 $1B·부채상환 $2B·유보 $1B.",
+   "o": "고밸류 자산 유동화와 주주환원 확대. 대상 발전소 수는 출처별 6기·8기로 상이.",
+   "u": "https://www.utilitydive.com/news/nrg-energy-gas-plants-ls-power-4b/874761/",
+   "p": "Utility Dive"
+  },
+  {
+   "d": "2026-11-09",
+   "tk": [
+    "NRG"
+   ],
+   "k": "flat",
+   "t": "NRG 3Q26: FY26 유지, FY27 가이던스 신규",
+   "f": "조정 EPS $4.68. FY27 조정 EBITDA $5,500~6,000M, 조정 EPS $8.05~10.05. 배당 +8%.",
+   "o": "FY27 중간값 성장이 완만. ERCOT 가격 약세 언급.",
+   "u": "https://finviz.com/news/418862/nrg-energy-reports-third-quarter-2026-results-reaffirms-2026-financial-guidance-and-initiates-2027-guidance",
+   "p": "Business Wire(재게시)"
+  },
+  {
+   "d": "2026-11-06",
+   "tk": [
+    "VST"
+   ],
+   "k": "up",
+   "t": "Vistra 3Q26: FY27 조정 EBITDA $7.7~8.5B 신규",
+   "f": "3분기 조정 EBITDA $2,378M. 자사주 한도 $1.5B 추가. 2027 헤지 약 98%.",
+   "o": "FY27 범위는 넓지만 계약·헤지 기반은 견조.",
+   "u": "https://investor.vistracorp.com/news-events/news-releases/detail/346/vistra-reports-third-quarter-2026-results",
+   "p": "Vistra"
+  },
+  {
+   "d": "2026-11-05",
+   "tk": [
+    "DUK"
+   ],
+   "k": "flat",
+   "t": "Duke 3Q26: FY26 가이던스 축소, capex $103B + α",
+   "f": "조정 EPS $1.99. 대형부하 계약에 따라 $5~10B 추가 가능(2027-02 갱신 예정). 지분 필요 약 $10B.",
+   "o": "capex 상향 여지와 지분 조달 오버행 병존.",
+   "u": "https://zacks.com/stock/news/3025583/duke-energy-q3-earnings-call-highlights-rising-capital-needs",
+   "p": "Zacks(2차)"
+  },
+  {
+   "d": "2026-11-05",
+   "tk": [
+    "SO"
+   ],
+   "k": "up",
+   "t": "Southern 3Q26: FY26 전망 $4.70으로 상향, 대형부하 계약 21GW",
+   "f": "조정 EPS $1.94. 후기 단계 7GW, 잠재 파이프라인 약 75GW.",
+   "o": "부하 계약 증가 지속.",
+   "u": "https://southerncompany.mediaroom.com/2026-11-05-Southern-Company-reports-third-quarter-2026-earnings",
+   "p": "Southern Company"
+  },
+  {
+   "d": "2026-11-04",
+   "tk": [
+    "SECTOR",
+    "VST",
+    "NRG",
+    "NEE",
+    "DUK",
+    "AEP"
+   ],
+   "k": "down",
+   "t": "중간선거 후 IPP 급락: Vistra −15%, NRG −12%",
+   "f": "11/03 중간선거에서 민주당이 상·하원 탈환. 다음 날 Vistra −15%, NRG −12%, NextEra +5%, Duke +3%. 데이터센터 규제 지방 주민투표 40여 건 중 1건 빼고 가결. 텍사스·조지아·오하이오 주지사 당선자는 데이터센터 모라토리엄 공약.",
+   "o": "데이터센터 부하 내러티브에 정치 리스크가 반영되기 시작. S&P는 AEP·Sempra의 하방 리스크를 가장 크게 봄(2차 출처).",
+   "u": "https://fortune.com/2026/11/04/seismic-blue-wave-sinking-oil-prices-energy-stocks-power-permitting-reform/",
+   "p": "Fortune"
+  },
+  {
+   "d": "2026-11-03",
+   "tk": [
+    "TLN"
+   ],
+   "k": "flat",
+   "t": "Talen 3Q26: FY27 가이던스 신규, 자사주 $3.0B로 증액",
+   "f": "조정 EBITDA $669M. FY27 조정 EBITDA $2,500~2,850M. PJM 용량 현금흐름 약 $1.5B 유동화.",
+   "o": "미래 용량수익 선현금화 구조. 두 번째 데이터센터 계약은 아직 없음.",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm",
+   "p": "SEC"
+  },
+  {
+   "d": "2026-10-30",
+   "tk": [
+    "VST"
+   ],
+   "k": "up",
+   "t": "Vistra, Cogentrix 인수 완료",
+   "f": "가스 약 5,500MW 편입.",
+   "o": "PJM 청산 물량 증가의 배경.",
+   "u": "https://investor.vistracorp.com/news-events/news-releases/detail/345/vistra-completes-acquisition-of-cogentrix-energy-expanding-diverse-generation-fleet",
+   "p": "Vistra"
+  },
+  {
+   "d": "2026-10-29",
+   "tk": [
+    "AEP"
+   ],
+   "k": "up",
+   "t": "AEP, 5개년 capex $78B → $100B 상향",
+   "f": "rate base CAGR 13%(종전 11%), 계약 부하 84GW. 오하이오 SB Energy 캠퍼스용 765kV 3개 선로(SoftBank 비용 부담).",
+   "o": "유틸리티 중 부하 성장 노출이 가장 큼.",
+   "u": "https://www.utilitydive.com/news/aep-transmission-data-center-earnings/873189/",
+   "p": "Utility Dive"
+  }
+ ],
+ "policy": [
+  {
+   "d": "2026-12-22",
+   "cat": "FERC·RTO",
+   "k": "up",
+   "t": "PJM 2029/30 용량경매 상한가 청산, 신뢰도 요건 대비 16.3GW 부족",
+   "f": "전 지역 $337.83/MW-day. 확보 131,466MW, 부족 16,313MW(직전 6,831MW). 예비율 목표 20.4% 대비 7.1%(RPM). 총비용 $16.2B. 신규·업레이트 1,344MW. PJM은 2027년 여름부터 일부 지역 통제 정전 가능성을 경고.",
+   "o": "IPP에는 긍정(4회 연속 상한가), PJM 내 규제 유틸리티에는 요금·정치 압력. 상한 유지·시장 개편 개입 가능성은 커짐.",
+   "who": "IPP(VST·CEG·TLN·NRG) + / PJM 규제 유틸리티 −",
+   "next": "다음 경매(2030/31) 2027-05 예정, PJM은 일정 개편안을 2027-02 FERC 제출 계획",
+   "u": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+   "p": "PJM"
+  },
+  {
+   "d": "2026-12-22",
+   "cat": "FERC·RTO",
+   "k": "flat",
+   "t": "PJM, backstop 의무 면제 요청 · 시장감시기구는 재경매 요구",
+   "f": "PJM이 3회 연속 부족 시 요구되는 backstop 경매·조사 의무의 면제를 FERC에 요청. 시장감시기구(IMM)는 12/17 데이터센터 예측부하를 뺀 재경매를 요구(EL27-21).",
+   "o": "IMM 요구가 받아들여지면 IPP에 부정적이나 가능성은 불확실.",
+   "who": "PJM IPP",
+   "next": "FERC 미결정",
+   "u": "https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+   "p": "POWER"
+  },
+  {
+   "d": "2026-12-21",
+   "cat": "주(州)",
+   "k": "flat",
+   "t": "펜실베이니아, 대형부하 차단 규칙·연계 규칙 추진",
+   "f": "주지사가 PUC에 대형부하 차단(curtailment) 규칙을 2027-06-01까지 시행하도록 요청. PUC는 12/17 50MW 초과 부하 연계 규칙안 제안. (단일 뉴스레터 출처, 미검증)",
+   "o": "데이터센터 연계 계약을 가진 IPP에는 소폭 부담, 규제 유틸리티는 중립.",
+   "who": "TLN·CEG / PPL·EXC·FE",
+   "next": "의견수렴 90일",
+   "u": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23",
+   "p": "AI Datacenter Insights"
+  },
+  {
+   "d": "2026-12-18",
+   "cat": "DOE",
+   "k": "flat",
+   "t": "DOE 202(c) 석탄발전 유지 명령 4건 동시 발령",
+   "f": "Sherco 1(미네소타, 신규 대상), Craig 1(콜로라도), Culley 2·Schahfer 17·18(인디애나). 90일 단위. 2026년 누계 73건(DOE 목록 기준). 12월에는 Cumberland(TVA, 12/14)·Centralia(12/11)도 발령.",
+   "o": "공급 유지로 PJM·MISO 가격에는 소폭 부담, 해당 유틸리티는 비용 회수 불확실. 9월 D.C. Circuit이 Campbell 명령을 무효화한 뒤에도 재발령이 이어져 법적 지속성은 리스크.",
+   "who": "해당 규제 유틸리티 중립~− / IPP 소폭 −",
+   "next": "Campbell 2/12·Eddystone 2/18 만료, 재연장 여부",
+   "u": "https://www.energy.gov/node/4855856",
+   "p": "DOE"
+  },
+  {
+   "d": "2026-12-17",
+   "cat": "FERC·RTO",
+   "k": "up",
+   "t": "FERC, PJM co-location 재심·준수 명령으로 규칙 확정",
+   "f": "197 FERC ¶ 61,193. 4월·6월 명령을 수정·유지하고 PJM 준수안 수리. Interim NITS / Firm Contract Demand / Non-Firm Contract Demand 3개 송전서비스 체계 확정.",
+   "o": "원전 병설 부하 계약의 규칙 불확실성이 줄어듦. 송전요금 부담은 유지.",
+   "who": "CEG·TLN·VST 중립~+",
+   "next": "Vistra·Exelon의 Third Circuit 심사 청구 계류",
+   "u": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+   "p": "FERC"
+  },
+  {
+   "d": "2026-12-17",
+   "cat": "주(州)",
+   "k": "flat",
+   "t": "텍사스 PUCT, 대형부하 송전비용 배분 규칙 승인",
+   "f": "연중 12개월 피크 사용량 기준 배분. 세부 수치는 2차 출처뿐이라 미확인.",
+   "o": "계통 접속 비용 상승으로 자가발전 유인 확대.",
+   "who": "VST·NRG 0~+",
+   "next": "시행 세부 확인 필요",
+   "u": "https://news.bgov.com/texas-brief/texas-regulator-oks-overhaul-to-spread-grid-upgrade-costs",
+   "p": "Bloomberg Government"
+  },
+  {
+   "d": "2026-12-16",
+   "cat": "FERC·RTO",
+   "k": "down",
+   "t": "PJM 주지사들, FERC에 PJM 거버넌스 개편 요구 제소",
+   "f": "EL27-27. 주 대표 참여 확대 요구. 참여 범위는 출처별 11개 주지사 / 13개 주+DC로 상이.",
+   "o": "주정부 영향력이 커지면 용량가격 억제 방향.",
+   "who": "PJM IPP −",
+   "next": "답변 기한 2027-01-05(PJM은 01-29 요청)",
+   "u": "https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+   "p": "POWER"
+  },
+  {
+   "d": "2026-12-16",
+   "cat": "주(州)",
+   "k": "flat",
+   "t": "오하이오 의회, 100MW 초과 데이터센터 전용 발전 의무 법안 통과",
+   "f": "HB 176: 전용 발전·저장으로 공급, 별도 요금군. 12/21 주지사 송부. (단일 뉴스레터 출처, 미검증)",
+   "o": "전용 발전 수요는 IPP·BTM 가스 개발에 긍정, AEP Ohio·FE는 비용 전가 차단으로 중립.",
+   "who": "AEP·FE 중립 / IPP +",
+   "next": "주지사 조치 대기, 1/5 오하이오 대법원 AEP Ohio tariff 심리",
+   "u": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23",
+   "p": "AI Datacenter Insights"
+  },
+  {
+   "d": "2026-12-16",
+   "cat": "DOE",
+   "k": "flat",
+   "t": "DOE 대출(EDF, 구 LPO): Fervo 지열 최대 $4.3B 조건부 확약",
+   "f": "Cape Station EGS 1GW. 12/09에는 Hawaiian Electric 최대 $3B, 11/17 Wyoming Intertie 최대 $2.8B 조건부 확약.",
+   "o": "상장 유틸리티 직접 영향은 제한적. DOE 대출이 원전·가스·그리드·지열로 계속 집행되는 흐름 확인.",
+   "who": "중립",
+   "next": "금융종결 전",
+   "u": "https://www.energy.gov/edf/listings/edf-news",
+   "p": "DOE"
+  },
+  {
+   "d": "2026-12-10",
+   "cat": "주(州)",
+   "k": "flat",
+   "t": "ERCOT, 대형부하 감사 보고서 제출: 18건 11.2GW 부적격",
+   "f": "344건(180.1GW)은 유지. Batch Zero 스터디는 2027-01 재개 예상, 2027-04-09 기한은 미준수 전망.",
+   "o": "대기열 실체는 대체로 확인, 접속 시점 지연은 단기 부담.",
+   "who": "VST·NRG·TLN",
+   "next": "Batch Zero 재개",
+   "u": "https://www.ercot.com/services/comm/mkt_notices/M-A121026-01",
+   "p": "ERCOT"
+  },
+  {
+   "d": "2026-12-03",
+   "cat": "입법",
+   "k": "up",
+   "t": "BAAJA 발효 (인허가 개혁법, H.R. 2347 · P.L. 119-155)",
+   "f": "상원 11/19 62-33, 하원 12/01 249-176, 12/03 대통령 서명. 대형 연산부하의 송전비용 자기부담(FERC 규칙 제안 90일 내), 230kV 이상 주간 송전선 FERC 인허가, 지역간 송전계획 법제화, NEPA 기한(EA 1년·EIS 2년)·소 제기 150일, 승인 완료 프로젝트의 허가 취소 제한, 이의 없는 원전 인허가의 의무 청문 폐지. 에너지 세액공제 변경은 확인되지 않음.",
+   "o": "송전·가스·원전 인허가 속도에 긍정. 연방 ROFR 금지와 로컬 송전 지출 감독(ROE 감액)은 기존 송전 사업자에 부담. 도매 용량·에너지 가격은 직접 대상이 아니라 IPP 영향은 제한적.",
+   "who": "송전 비중 큰 규제 유틸리티(AEP 등) + / IPP 중립",
+   "next": "FERC §2107 규칙 제안 기한 2027-03-03, 기관 규정 개정 2027-06-01. 기술적 수정법 S. 5848 서명 미확인",
+   "u": "https://www.mofo.com/resources/insights/261214-baaja-becomes-law-key-changes",
+   "p": "Morrison Foerster"
+  },
+  {
+   "d": "2026-12-03",
+   "cat": "NRC",
+   "k": "up",
+   "t": "NRC 분쟁 심리 절차 개정 규칙 발효",
+   "f": "11/03 관보 게재. 11/09에는 X-energy/Dow Long Mott(Xe-100 4기) 건설허가, 9/29 TVA Clinch River BWRX-300 건설허가.",
+   "o": "신규 원전 인허가 기간 단축 방향.",
+   "who": "원전 보유·검토 유틸리티 +",
+   "next": "운영허가 별도",
+   "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-03/html/2026-22443.htm",
+   "p": "Federal Register"
+  },
+  {
+   "d": "2026-11-23",
+   "cat": "주(州)",
+   "k": "up",
+   "t": "NextEra-Dominion 합병: DOJ 반독점 조사 종결",
+   "f": "버지니아 SCC 심리 11/17 개시, SCC staff는 현 조건 승인 반대 권고(보도). 버지니아 측 증인은 주거 크레딧·요금 동결을 제안.",
+   "o": "연방 리스크는 해소, 주 승인 조건이 강화되면 주주 비용 증가.",
+   "who": "NEE·D",
+   "next": "버지니아 SCC 결정 2027-01-11 전후, SC 01-29, NC 청문 2027-02",
+   "u": "https://www.utilitydive.com/news/doj-closes-nextera-dominion-antitrust-probe-as-state-hearings-continue/875489/",
+   "p": "Utility Dive"
+  },
+  {
+   "d": "2026-11-16",
+   "cat": "FERC·RTO",
+   "k": "up",
+   "t": "6개 RTO/ISO, 대형부하 연계 tariff 제출",
+   "f": "FERC 6/18 명령에 따른 제출(PJM ER27-531 등). 전국 단일 규칙이 아니라 RTO별 심사로 진행.",
+   "o": "규칙이 확정되면 대형부하 연계 속도가 빨라지고 비용은 부하 측에 귀속.",
+   "who": "규제·IPP 모두 +",
+   "next": "FERC 미결정, PJM 건 의견 마감 2027-01-15",
+   "u": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/",
+   "p": "Foley"
+  },
+  {
+   "d": "2026-11-13",
+   "cat": "DOE",
+   "k": "down",
+   "t": "DOE, 법원 무효 판결 뒤에도 Campbell 석탄발전 202(c) 재발령",
+   "f": "미시간 J.H. Campbell 11/15~2/12. 9월 D.C. Circuit이 이전 명령을 무효화했고 행정부 재심리 신청 계류. Consumers 순비용 9월까지 $303M.",
+   "o": "202(c) 전반의 법적 지속성과 비용 회수 불확실성 확대.",
+   "who": "CMS −",
+   "next": "재심리 결과",
+   "u": "https://utilitydive.com/news/over-court-objections-doe-issues-order-campbell-coal-plant/874733",
+   "p": "Utility Dive"
+  },
+  {
+   "d": "2026-11-09",
+   "cat": "FERC·RTO",
+   "k": "up",
+   "t": "PJM, Reliability Backstop 조달 수정안 제출",
+   "f": "ER27-454. 2027-03-01 개시, 결과 05-10 목표. 원안 조건: 신규 설비만, 최대 15년, 가중평균 상한 $555/MW-day. 제출일은 출처별 10/29~11/9로 상이.",
+   "o": "신규 가스·저장을 지을 수 있는 IPP에 기회, 기존 설비는 대상 외.",
+   "who": "신규 건설 가능한 IPP +",
+   "next": "PJM은 FERC에 2027-01-29까지 결정 요청",
+   "u": "https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+   "p": "POWER"
+  },
+  {
+   "d": "2026-11-03",
+   "cat": "주(州)",
+   "k": "down",
+   "t": "중간선거: 민주당 상·하원 장악, 텍사스 주지사 교체, 조지아 PSC 민주 3-2",
+   "f": "텍사스 주지사 당선인은 입법 전까지 데이터센터 승인 모라토리엄 방침. 오하이오 주지사 당선인도 조건부 모라토리엄 제안. 민주당 신규 trifecta 6개 주.",
+   "o": "데이터센터 부하 성장 기대와 규제 유틸리티의 요금 결정에 마찰 증가.",
+   "who": "텍사스 노출 IPP·송전사, SO, AEP 등 −",
+   "next": "텍사스 주의회 01-12 개원, 주지사 취임 01-19",
+   "u": "https://insight.factset.com/2026-election-results-could-signal-changes-in-utility-regulation",
+   "p": "FactSet"
+  },
+  {
+   "d": "2026-10-27",
+   "cat": "DOE",
+   "k": "up",
+   "t": "DOE 대출: Constellation 최대 $5B 조건부 확약 · Alliant $5.1B 종결",
+   "f": "Constellation 원전 업레이트 약 1.1GW 지원. 10/05 Vistra 최대 $4.2B 조건부 확약(업레이트 433MW·수명연장). 9/08 NextEra Duane Arnold $1.9B 종결.",
+   "o": "저리 조달로 원전 업레이트·재가동 경제성 개선.",
+   "who": "CEG·VST·NEE +",
+   "next": "조건부 건은 금융종결 전",
+   "u": "https://www.utilitydive.com/news/doe-loans-constellation-alliant-nuclear-gas/873011/",
+   "p": "Utility Dive"
+  },
+  {
+   "d": "2026-10-09",
+   "cat": "FERC·RTO",
+   "k": "up",
+   "t": "FERC, PJM 대형부하 registry 승인 · 우선 차단안 기각",
+   "f": "ER26-3515. 50MW 이상 registry 승인, curtail-first 방식(BYONG)은 기각.",
+   "o": "신규 대형부하가 용량시장 수요에 그대로 포함돼 12월 경매 결과로 이어짐.",
+   "who": "PJM IPP +",
+   "next": "PJM 대체안(자체 용량 없는 신규 부하는 non-firm) 1Q27 제출 목표",
+   "u": "https://www.techtarget.com/it-infrastructure/news/366652121/FERC-approves-PJM-load-registry-rejects-curtailment-plan",
+   "p": "TechTarget"
+  },
+  {
+   "d": "2026-09-17",
+   "cat": "EPA",
+   "k": "up",
+   "t": "EPA, 2024년 발전소 탄소기준 대부분 폐지 확정",
+   "f": "기존 석탄·신규 가스의 CCS 요건 삭제. 10월 21~25개 주·도시가 D.C. Circuit에 제소.",
+   "o": "석탄·가스 보유 사업자의 규제 비용 감소, 소송 리스크는 남음.",
+   "who": "석탄·가스 보유 유틸리티·IPP +",
+   "next": "소송 계류",
+   "u": "https://news.ballotpedia.org/2026/10/13/21-states-sue-epa-over-power-plant-emissions-rule-rollback/",
+   "p": "Ballotpedia"
+  },
+  {
+   "d": "2026-08-26",
+   "cat": "DOE",
+   "k": "down",
+   "t": "행정명령: 해외 적대국 관련 계통 장비(변압기·인버터·BESS) 규제",
+   "f": "DOE 시행규칙 기한은 서명 후 120일(12/24). 발표 여부 미확인. 행정명령 번호는 출처별 14420·14421로 상이.",
+   "o": "변압기·인버터 조달 제약과 비용 상승 가능성. 범위는 DOE 규칙에 좌우.",
+   "who": "규제 유틸리티·재생/저장 개발사 −",
+   "next": "DOE 규칙 발표",
+   "u": "https://www.morganlewis.com/blogs/powerandpipes/2026/08/bulk-power-system-executive-order-adds-a-new-grid-supply-chain-compliance-layer",
+   "p": "Morgan Lewis"
+  }
+ ],
+ "bills": [
+  {
+   "name": "BAAJA (Bipartisan American Affordability and Jobs Act, H.R. 2347)",
+   "status": "발효 (P.L. 119-155)",
+   "d": "2026-12-03",
+   "pts": "연방 인허가 개혁. 대형 연산부하 송전비용 자기부담, FERC 송전 인허가·지역간 계획, NEPA·소송 기한 단축, 허가 취소 제한, 원전 의무 청문 폐지. 요청하신 'BAJJA 법안'은 이 법으로 판단(다른 후보 없음).",
+   "impact": "송전·원전·가스 인허가 속도 +, 기존 송전 사업자는 ROFR 금지·감독 강화로 일부 −",
+   "u": "https://bipartisanpolicy.org/explainer/explaining-the-bipartisan-american-affordability-and-jobs-act/",
+   "p": "Bipartisan Policy Center"
+  },
+  {
+   "name": "S. 5848 (BAAJA 기술적 수정법)",
+   "status": "의회 통과, 서명 미확인",
+   "d": "2026-12-23",
+   "pts": "'computational load' 정의 정비(부수적 컴퓨팅 시설 제외), 문화재 심사 면제 축소 등. 서명 기한은 12/30로 추정.",
+   "impact": "데이터센터 비용 부담 범위를 명확화",
+   "u": "https://www.pillsburylaw.com/en/news-and-insights/baaja-historic-preservation-transmission-siting.html",
+   "p": "Pillsbury"
+  },
+  {
+   "name": "OBBBA 세액공제 (45Y·48E 풍력·태양광)",
+   "status": "변경 없음",
+   "d": "2026-12-24",
+   "pts": "2026-07-04까지 착공 또는 2027-12-31까지 상업운전 요건 유지. 착공 기한 경과, 연장 입법 미확인.",
+   "impact": "재생 개발은 2027년 말 준공 집중, 이후 신규 공급 둔화 가능(추론)",
+   "u": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-certain-energy-tax-credits-regarding-material-assistance-provided-by-prohibited-foreign-entities-under-the-one-big-beautiful-bill",
+   "p": "IRS"
+  },
+  {
+   "name": "금지 외국기관(PFE) 부품 규정",
+   "status": "잠정 가이던스",
+   "d": "2026-02-12",
+   "pts": "Notice 2026-15. 재무부는 2026-12-31까지 신규 safe harbor 표를 내야 하나 발행 여부 [미확보].",
+   "impact": "태양광·저장 조달 계획의 불확실성",
+   "u": "https://www.whitecase.com/insight-alert/notice-2026-15-guidance-regarding-prohibited-foreign-entity-rules",
+   "p": "White & Case"
+  },
+  {
+   "name": "SPEED Act (H.R. 4776)",
+   "status": "상원 미처리",
+   "d": "2025-12-18",
+   "pts": "2025-12 하원 통과(221-196). 상원 초당파안이 BAAJA로 대체된 것으로 보임(추론).",
+   "impact": "—",
+   "u": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
+   "p": "POWER"
+  },
+  {
+   "name": "FY2027 Energy-Water 세출",
+   "status": "임시예산(CR)",
+   "d": "2026-12-11",
+   "pts": "CR이 2027-03-19까지 연장(단일 출처, 미검증).",
+   "impact": "DOE 프로그램 예산 확정 지연",
+   "u": "https://www.crfb.org/blogs/appropriations-watch-fy-2027",
+   "p": "CRFB"
+  }
+ ],
+ "calendar": [
+  {
+   "d": "2026-12-30",
+   "c": "policy",
+   "t": "S. 5848 서명 기한",
+   "n": "BAAJA 기술적 수정법",
+   "b": "추정",
+   "tk": ""
+  },
+  {
+   "d": "2026-12-31",
+   "c": "policy",
+   "t": "재무부 PFE safe harbor 표 법정 기한",
+   "n": "Wagner 4 202(c) 만료도 같은 날",
+   "b": "법정 기한",
+   "tk": ""
+  },
+  {
+   "d": "2027-01-05",
+   "c": "policy",
+   "t": "PJM 거버넌스 제소 답변 기한",
+   "n": "오하이오 대법원 AEP Ohio tariff 심리도 같은 날",
+   "b": "FERC 일정",
+   "tk": "AEP"
+  },
+  {
+   "d": "2027-01-11",
+   "c": "earn",
+   "t": "버지니아 SCC NextEra-Dominion 결정",
+   "n": "출처별 01-11~01-15",
+   "b": "보도",
+   "tk": "NEE"
+  },
+  {
+   "d": "2027-01-12",
+   "c": "policy",
+   "t": "텍사스 주의회 개원",
+   "n": "데이터센터 모라토리엄 논의",
+   "b": "확정",
+   "tk": ""
+  },
+  {
+   "d": "2027-01-15",
+   "c": "policy",
+   "t": "PJM 대형부하 tariff 의견 마감",
+   "n": "ER27-531 등",
+   "b": "FERC 일정",
+   "tk": ""
+  },
+  {
+   "d": "2027-01-19",
+   "c": "policy",
+   "t": "텍사스 주지사 취임",
+   "n": "",
+   "b": "확정",
+   "tk": ""
+  },
+  {
+   "d": "2027-01 하순",
+   "c": "earn",
+   "t": "NextEra 4Q26 실적",
+   "n": "전년 01-27",
+   "b": "추정",
+   "tk": "NEE"
+  },
+  {
+   "d": "2027-01-29",
+   "c": "policy",
+   "t": "PJM backstop 조달 FERC 결정 요청일",
+   "n": "SC PSC 합병 명령 기한도 같은 날",
+   "b": "PJM 요청",
+   "tk": "NEE"
+  },
+  {
+   "d": "2027-02 초·중순",
+   "c": "earn",
+   "t": "Duke·AEP·Southern 4Q26 실적",
+   "n": "전년 02-10·02-12·02-19, 중장기 계획 갱신 예고",
+   "b": "추정",
+   "tk": "DUK·AEP·SO"
+  },
+  {
+   "d": "2027-02",
+   "c": "policy",
+   "t": "PJM 용량경매 일정 개편안 FERC 제출",
+   "n": "약 3년 연기·prompt 경매 전환 검토",
+   "b": "PJM 계획",
+   "tk": ""
+  },
+  {
+   "d": "2027-02-12",
+   "c": "policy",
+   "t": "Campbell 202(c) 만료",
+   "n": "Eddystone은 02-18",
+   "b": "DOE 명령",
+   "tk": ""
+  },
+  {
+   "d": "2027-02 하순",
+   "c": "earn",
+   "t": "Constellation·NRG·Vistra·Talen 4Q26 실적",
+   "n": "전년 02-24·02-26, CEG는 FY27/28 가이던스 제시 예고",
+   "b": "추정",
+   "tk": "CEG·NRG·VST·TLN"
+  },
+  {
+   "d": "2027-03-01",
+   "c": "policy",
+   "t": "PJM backstop 조달 개시 목표",
+   "n": "결과 05-10",
+   "b": "PJM 제안",
+   "tk": ""
+  },
+  {
+   "d": "2027-03-03",
+   "c": "policy",
+   "t": "FERC BAAJA 대형부하 비용 규칙 제안 기한",
+   "n": "서명 후 90일",
+   "b": "법정 기한",
+   "tk": ""
+  },
+  {
+   "d": "2027-03-19",
+   "c": "policy",
+   "t": "연방 임시예산 만료",
+   "n": "",
+   "b": "단일 출처",
+   "tk": ""
+  },
+  {
+   "d": "2027-05",
+   "c": "sector",
+   "t": "PJM 2030/31 용량경매",
+   "n": "연기 가능성",
+   "b": "PJM 일정",
+   "tk": ""
+  },
+  {
+   "d": "2027-06-01",
+   "c": "policy",
+   "t": "BAAJA 기관 규정 개정 기한",
+   "n": "서명 후 180일",
+   "b": "법정 기한",
+   "tk": ""
+  }
+ ],
+ "summary": [
+  "컨콜(3Q26): IPP 4사 모두 FY27 가이던스를 새로 냈거나 예고함 — Vistra 조정 EBITDA $7.7~8.5B, NRG $5.5~6.0B, Talen $2.5~2.85B, Constellation은 4Q 콜에서 FY27/28 제시 예정. 규제 유틸리티는 capex 상향이 공통(AEP $100B, Duke $103B+α, Southern 약 $85B).",
+  "다음 실적: 8개사 모두 일정 미발표. 전년 기준 NextEra 1월 하순, Duke·AEP·Southern 2월 초·중순, IPP 4사 2월 하순(추정).",
+  "뉴스플로우: 12/22 PJM 2029/30 경매가 상한가($337.83)로 청산되고 부족분이 16.3GW로 확대. 11/04 중간선거 직후 IPP 급락(Vistra −15%, NRG −12%)으로 데이터센터 규제 리스크가 가격에 반영되기 시작.",
+  "정책: BAAJA(인허가 개혁법)가 12/03 발효 — 대형 연산부하의 송전비용 자기부담과 FERC 송전 권한 강화가 핵심. DOE는 202(c) 석탄 유지 명령(2026년 누계 73건)과 대출 집행을 지속.",
+  "확인 못 한 것: NRG 1.2GW BYOP 최종계약 발표, DOE 계통 장비 규칙 발표 여부, S. 5848 서명, 일부 주(오하이오·조지아·펜실베이니아) 결정은 단일 출처."
+ ]
+}

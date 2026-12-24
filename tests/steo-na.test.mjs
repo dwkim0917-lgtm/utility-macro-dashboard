@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {parseSteoSheet,steoAgg,steoSummary,steoPayload,steoUrl} from '../steo-source.mjs';
+import {clusterNa} from '../na-utility-source.mjs';
+const sheet=()=>{const yr=[null,null],mo=['x',null];for(const y of [2026,2027])for(let m=0;m<12;m++){yr.push(m?null:y);mo.push(['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m]);}
+ const row=(k,f)=>[k,'n',...Array.from({length:24},(_,i)=>f(i))];return [['t'],['t'],yr,['Thursday, December 3, 2026',null,...mo.slice(2)],row('papr_world',i=>100+i),row('patc_world',i=>101),row('WTIPUUS',i=>i<12?80:70)];};
+test('STEO 시트 파싱: 연·월 머리글 → 월 키, 발간일',()=>{const p=parseSteoSheet(sheet());assert.equal(p.months[0],'2026-01');assert.equal(p.months[23],'2027-12');assert.equal(p.release,'2026-12-03');assert.equal(p.s.papr_world[12],112);});
+test('STEO 집계: 연평균은 일수 가중, 분기 키',()=>{const p=parseSteoSheet(sheet());const o={months:p.months,s:{prod:p.s.papr_world,cons:p.s.patc_world,wti:p.s.WTIPUUS,brent:p.s.WTIPUUS,opec:p.s.papr_world,nonopec:p.s.papr_world,oecdCons:p.s.patc_world,nonoecdCons:p.s.patc_world,oecdStock:p.s.papr_world,usStock:p.s.papr_world}};o.s.bal=o.months.map((_,i)=>o.s.prod[i]-o.s.cons[i]);
+ const a=steoAgg(o,m=>m.startsWith('2027'));assert.equal(a.wti,70);assert.equal(a.oecdStock,123);assert.ok(a.prod>117&&a.prod<118);const s=steoSummary(o,'2026-12');assert.deepEqual(Object.keys(s.y),['2026','2027']);assert.equal(s.q['1Q27'].wti,70);});
+test('STEO 주소: 최신본과 과거 발간본',()=>{assert.match(steoUrl(null),/STEO_m\.xlsx$/);assert.match(steoUrl('2026-11'),/archives\/nov26_base\.xlsx$/);});
+test('STEO payload: 저장본 구조·전망 구간 분리·EIA 행 자동',{skip:!fs.existsSync('data/steo.json')},()=>{const S=JSON.parse(fs.readFileSync('data/steo.json','utf8'));const P=steoPayload(S,{rows:[{inst:'A',d:'2026-12-01',wti:{'2027':70},brent:{'2027':75}},{inst:'B',d:'2026-12-01',wti:{'2027':60},brent:{}},{inst:'C',d:'2026-12-01',wti:{'2027':80},brent:{}}]});
+ assert.ok(P.series.prod.length>24);assert.ok(P.series.prod.at(-1).date<S.fcFrom+'-01');assert.ok(P.series.prodF.at(-1).date>S.fcFrom+'-01');assert.equal(P.consensus.wti[0].inst,'EIA (STEO)');assert.equal(P.consensus.wtiMed['2027'].n,4);assert.equal(P.consensus.brentMed['2027'],null);
+ for(const y of P.fy){const a=P.annual[y];assert.ok(a.prod>90&&a.prod<120&&a.cons>90&&a.cons<120,'수급 범위');assert.ok(Math.abs(a.bal-(a.prod-a.cons))<0.03,'재고 증감 = 생산−소비');}});
+test('북미 뉴스 묶기: 같은 사건 1건, 잡음 제외',()=>{const r=clusterNa([{k:'VST',t:'Vistra signs 1.2 GW nuclear deal with Amazon',p:'Reuters',u:'https://a/1',d:'2026-12-20'},{k:'VST',t:'Vistra signs 1.2 GW nuclear deal with Amazon in Texas',p:'X',u:'https://a/2',d:'2026-12-21'},{k:'VST',t:'Vistra price target raised',p:'Y',u:'https://a/3',d:'2026-12-21'}],{today:'2026-12-24'});assert.equal(r.VST.length,1);assert.equal(r.VST[0].n,2);assert.equal(r.VST[0].p,'Reuters');});
+test('북미 유틸리티 수기 파일 형식',{skip:!fs.existsSync('data/na-utility.json')},()=>{const U=JSON.parse(fs.readFileSync('data/na-utility.json','utf8'));assert.ok(U.companies.length>=8);for(const c of U.companies){assert.ok(c.tk&&c.call?.d&&c.next?.status);}for(const e of [...U.news,...U.policy]){assert.match(e.d,/^\d{4}-\d{2}-\d{2}$/);assert.match(e.u,/^https:\/\//);assert.ok(['up','down','flat'].includes(e.k));}});
