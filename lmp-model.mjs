@@ -43,4 +43,4 @@ export function lmpSummary(model,series){
  for(const m of [...smp.keys()].sort()){if(m<'2019-01')continue;const rp=rps(m)??rpsAvg;const e=smp.get(m)+A.capacityAdder+rp;hist.energyB.push({date:m+'-01',value:r1(e)});for(const k of keys)hist[k].push({date:m+'-01',value:r1(retail(e,C[k],zb,mp))});}
  return {period:{from:months[0],to:last,n:months.length},current:{...Object.fromEntries(keys.map(k=>[k,r1(cur[k])])),avg:r1(wAvg('current')),purchase:r1(purAvg),smp:r1(smpAvg),rps:r1(rpsAvg),energyB:r1(energyB)},
   lmpAvg:r1(wAvg('retail')),lmpAvgChg:r1((wAvg('retail')/wAvg('current')-1)*100),stack,scen,series:hist,
-  assumptions:A,kpxSim:model.kpxSim,stages:model.stages,updates:[...model.updates].sort((a,b)=>b.date.localeCompare(a.date)),watch:model.watch,lastUpdate:model.updates.map(u=>u.date).sort().at(-1)};}
+  assumptions:A,kpxSim:model.kpxSim,regional:model.regional||null,stages:model.stages,updates:[...model.updates].sort((a,b)=>b.date.localeCompare(a.date)),watch:model.watch,lastUpdate:model.updates.map(u=>u.date).sort().at(-1)};}

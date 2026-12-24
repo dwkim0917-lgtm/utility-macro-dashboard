@@ -21,7 +21,7 @@ export function validateRows(rows){
  return {id:r.id,date:r.date,value:r.value,source:r.source,url:r.url,collectedAt:r.collectedAt||new Date().toISOString()};});
 }
 export async function mutate(fn){await fs.mkdir(DATA,{recursive:true});const lock=path.join(DATA,'write.lock');let h;
- for(let n=0;n<30;n++){try{h=await fs.open(lock,'wx');break;}catch(e){if(e.code!=='EEXIST')throw e;await new Promise(r=>setTimeout(r,100));}}
+ for(let n=0;n<30;n++){try{h=await fs.open(lock,'wx');break;}catch(e){if(e.code!=='EEXIST')throw e;/* 2026-12-24: 쓰기는 수 초면 끝난다. 10분 넘은 잠금은 중단된 프로세스가 남긴 것 → 제거 후 재시도(12/23 13:29 잠금이 남아 로컬 수집이 하루 넘게 막혔음) */try{const st=await fs.stat(lock);if(Date.now()-st.mtimeMs>10*60*1000){await fs.unlink(lock);continue;}}catch{}await new Promise(r=>setTimeout(r,100));}}
  if(!h)throw Error('데이터 저장 작업이 진행 중입니다. 잠시 후 재시도하세요.');
  try{const db=await readStore();await fn(db);db.updatedAt=new Date().toISOString();const tmp=path.join(DATA,'observations.tmp');await fs.writeFile(tmp,JSON.stringify(db,null,2));await fs.rename(tmp,path.join(DATA,'observations.json'));return db;}finally{await h.close();await fs.unlink(lock);}}
 export function mergeRows(db,rows){for(const r of validateRows(rows)){let s=db.series[r.id]??=[];const at=s.findIndex(p=>p.date===r.date&&p.source===r.source);if(at>=0)s[at]=r;else s.push(r);s.sort((a,b)=>a.date.localeCompare(b.date)||a.collectedAt.localeCompare(b.collectedAt));}}

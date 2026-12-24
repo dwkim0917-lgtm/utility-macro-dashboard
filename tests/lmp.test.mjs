@@ -11,3 +11,8 @@ test('LMP 원가연동 소매가: 원가 적층과 교차보조 방향',()=>{con
  assert.ok(res.chg>0&&ind.chg<0,'주택용 인상·산업용 인하');
  assert.ok(res.nonCap<res.retail);assert.equal(s.lastUpdate,'2026-11-18');
  assert.equal(s.series.res.length,2);});
+test('BigFinance 월간 계열 연결: 월보·페트로넷으로 최근 달 보강, 진행 중인 달 제외',async()=>{const {deriveBridges,BRIDGE_SRC}=await import('../bridge-source.mjs');
+ const d=(m,n,v)=>Array.from({length:n},(_,i)=>({date:`${m}-${String(i+1).padStart(2,'0')}`,value:v}));
+ const out=deriveBridges({series:{kpm_sales_avg:[{date:'2026-10-01',value:42280.2,url:'https://x.kr'}],kpm_purchase_ex:[{date:'2026-10-01',value:115.94,url:'https://x.kr'}],dubai_d:[...d('2026-11',20,90),...d('2026-12',17,80),...d('2026-09',5,100)]}},{today:'2026-12-24'});
+ assert.equal(out.find(r=>r.id==='consumption').value,42280.2);assert.equal(out.find(r=>r.id==='purchase').source,BRIDGE_SRC.purchase);
+ const du=out.filter(r=>r.id==='dubai');assert.deepEqual(du.map(r=>r.date),['2026-11-01']);assert.equal(du[0].value,90);});

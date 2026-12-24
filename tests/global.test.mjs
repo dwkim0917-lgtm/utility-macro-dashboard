@@ -15,4 +15,4 @@ test('deriveGlobal computes PJM spark with HH×7 and Japan spark monthly',()=>{c
  const db={series:{pjm_west:s('pjm_west',[['2026-07-06',80]]),hh:s('hh',[['2026-07-03',3]]),jepx:s('jepx',days.map(d=>[d,20])),usdjpy:s('usdjpy',days.map(d=>[d,150])),jlng:s('jlng',[['2026-07-01',12]])}};
  const r=deriveGlobal(db);assert.equal(r.find(x=>x.id==='pjm_spark').value,59);assert.equal(r.find(x=>x.id==='jp_spark').value,7.4);});
 test('overseas catalog: every effect code is a domestic or listed overseas stock; PJM table is past-dated',async()=>{const {stocks}=await import('../catalog.mjs');for(const c of catalog)for(const e of c.effects)for(const code of e.codes)assert.ok(stocks[code]||globalStocks[code],c.id+':'+code);
- assert.ok(pjmCapacityRows().every(r=>r.date<='2026-10-13'));assert.ok(!catalog.find(c=>c.id==='wti_cl1').effects.some(e=>e.codes.includes('8031.T')),'shared effect arrays must not leak overseas codes');});
+ assert.ok(pjmCapacityRows().every(r=>r.date<=new Date().toISOString().slice(0,10)));assert.ok(!catalog.find(c=>c.id==='wti_cl1').effects.some(e=>e.codes.includes('8031.T')),'shared effect arrays must not leak overseas codes');});
