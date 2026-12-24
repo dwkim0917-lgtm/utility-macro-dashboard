@@ -1,0 +1,889 @@
+{
+ "asOf": "2026-12-24",
+ "events": [
+  {
+   "c": "kr",
+   "d": "2026-12-23",
+   "k": "up",
+   "t": "고준위 방폐장 2027년 상반기 부지 공모",
+   "f": "정부가 내년 상반기 부지 공모에 착수하고 2038년 이전 최종 부지 확정을 목표로 제시(보도).",
+   "o": "사용후핵연료 포화가 신규·계속운전의 제약이라 절차 개시 자체가 전제 조건 해소 방향.",
+   "s": [
+    "한수원(한전)",
+    "한전기술"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KZzFaaFlPRU9MUmwyY09jTU9aQlJ0YzBlblFBTlpHdURYbmcxWjBHc2ZfNTNTVENkSWt4b3ozYzByRkZPamxkRWptOXhwQWZVQ2xHeUR2VzNYOXVvbVE?oc=5",
+   "p": "기후에너지데이터뱅크"
+  },
+  {
+   "c": "kr",
+   "d": "2026-12-23",
+   "k": "up",
+   "t": "체코 두코바니 기자재 조달 착수",
+   "f": "한수원이 200개 품목 순차 입찰을 시작. 두산에너빌리티는 핵심 기자재 단독공급 확인서를 체결(보도).",
+   "o": "시공사 재선정과 무관하게 주기기·기자재 발주가 먼저 진행. 시공 지연이 기자재 매출 인식 시점을 늦출 가능성은 남음(추론).",
+   "s": [
+    "두산에너빌리티",
+    "한전기술",
+    "한전KPS"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPTWx0R0xIVXVoRVJnbFVFLVVDVTB3S2o0Nm1Wa09EdlhZODA3ME80a2ZDYkpYWWhvcWNrUGF2SVZ5ZXpiNTRickVCNFlrSUV1blF3S1drVFJqOWfSAWBBVV95cUxQVy1jNjhVRVIzaHVIeUR4bncyajAzTElGZy04NGhWNGxfaWgzMC1Cem1NVUZnSUcxQTRQMktLc2lOR2pQbWh4LUVXM2ZYSG9kWU5TWkhFcWhuVTE2SE9CeEg?oc=5",
+   "p": "연합뉴스"
+  },
+  {
+   "c": "kr",
+   "d": "2026-12-22",
+   "k": "up",
+   "t": "EU 집행위, 두코바니 5·6호기 국가보조금 승인",
+   "f": "40년 양방향 차액계약, 건설비 전액 저리 국가대출(230억~300억유로 추정), 위험분담 장치를 승인. 976MW 2기.",
+   "o": "재원 불확실성 해소. 남은 변수는 시공계약(2027년 7월 목표).",
+   "s": [
+    "두산에너빌리티",
+    "한전기술",
+    "한전KPS"
+   ],
+   "u": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "kr",
+   "d": "2026-12-22",
+   "k": "flat",
+   "t": "베트남 닌투언 2호기 “한국 적합” 내부 의견 보도",
+   "f": "베트남 정부 내부에서 한국이 적합하다는 의견을 총리실에 전달했다는 단독 보도. 공식 우선협상대상자 발표는 아님.",
+   "o": "단일 매체 보도라 확정 사실로 볼 수 없음. 사업비 보도치도 매체별로 크게 다름.",
+   "s": [
+    "한전",
+    "한전기술",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EZVdRbEdvT3JyZVM5VHZYUkJ0REdBZTA1WXRwZm93R3UtQ3R6RFhVT3A4UU9GZ00zRHVhT1RxbTFSeTVybVV0RG9YSTU4RmhPSUJROWdwSnZTQQ?oc=5",
+   "p": "파이낸셜뉴스"
+  },
+  {
+   "c": "smr",
+   "d": "2026-12-21",
+   "k": "up",
+   "t": "아마존·비스트라·엑스에너지, 펜실베이니아 12기 구상",
+   "f": "Xe-100 12기(960MW) 타당성 검토 착수. 최종투자결정 전.",
+   "o": "확정 물량이 아닌 검토 단계. 두산의 16기 예약분과 연결될 가능성(추론).",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-20",
+   "k": "up",
+   "t": "중국 싼먼 3호기 연료 장전",
+   "f": "40년 운영허가를 받은 다음 날 장전 시작. 2027년 계통연결 예정.",
+   "o": "중국은 착공 후 약 5~6년에 연결하는 속도를 유지.",
+   "s": [],
+   "u": "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-18",
+   "k": "up",
+   "t": "대만 전력공사, 궈성 원전 재가동 신청",
+   "f": "국민투표(11/28) 가결 이후 궈성 2기(각 985MW)의 운전 연장과 재가동 계획을 제출.",
+   "o": "탈원전 국가의 정책 전환 사례. 대만 LNG 수요에는 감소 요인.",
+   "s": [],
+   "u": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "kr",
+   "d": "2026-12-17",
+   "k": "flat",
+   "t": "공론화위, 2040년 원전 비중 30~50% 권고",
+   "f": "2040년 전력수요 750TWh를 경계로 이상이면 30~50%, 미만이면 30~40% 중심으로 권고. 신규 기수는 제시하지 않음.",
+   "o": "정부 수요 전망치(750TWh 상회)를 쓰면 신규 원전 여지가 넓음. 비중 30%와 50%의 기수 차이가 커 12차 전기본 정부안의 숫자가 핵심.",
+   "s": [
+    "한전",
+    "한전기술",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYaGlFOXVqUFhNNXEwb3k5cHYzWTFqYzZwMmI1Q2pRZGhXZ0wyOE5tRDZ5ek4xT2pDZ2QxNkg1RjlzelRwNmVYQXZJWjJNNWczdDg5a1VnTmo1S2REU3BVRVFuZXF6djA?oc=5",
+   "p": "연합뉴스TV"
+  },
+  {
+   "c": "smr",
+   "d": "2026-12-16",
+   "k": "flat",
+   "t": "폴란드 퐁트누프 SMR 원칙결정 신청",
+   "f": "BWRX-300 계열, 총 약 1.8GW 규모.",
+   "o": "석탄 부지 전환형. 폴란드는 대형·SMR 병행.",
+   "s": [],
+   "u": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "smr",
+   "d": "2026-12-16",
+   "k": "up",
+   "t": "칼레이도스 마이크로원자로 첫 임계",
+   "f": "래디언트의 열출력 3MW 실증로. 미 에너지부 승인 방식의 여섯 번째 임계 사례.",
+   "o": "에너지부 실증 승인과 NRC 상업 인허가는 별개.",
+   "s": [],
+   "u": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "kr",
+   "d": "2026-12-12",
+   "k": "flat",
+   "t": "원전수출진흥법 이달 발의 추진",
+   "f": "수출 추진 체계를 정비하는 법안을 12월 중 발의 예정(보도).",
+   "o": "한전·한수원 이원화와 팀코리아 분쟁의 재발 방지가 목적. 발의·통과 여부 확인 필요.",
+   "s": [
+    "한전"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIUWplSUxFUERCMEZ3WkhmM2hfRVRvQ0NaeVh4UnFDbUV5eEVDVkZCdDF1MGg2M3g5SUVMa0gzanNPbjYzelZXNmZhVWp1N01ucURSM3FHRGJOa03SAWBBVV95cUxONmpUUzBoY3U2TTdqWkM0N09PWnN6RE9yTUcwSHZrcHhOeEtPVFlKVGhPeU1PWlB1UmtsNjhFSXlXQ1NiREtEU1lLUHB4emlIZ2FMUEJEbGltTjN4eGNOSU0?oc=5",
+   "p": "연합뉴스"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-11",
+   "k": "down",
+   "t": "불가리아 코즐로두이 계약 연장, 준공 목표 후퇴",
+   "f": "웨스팅하우스·현대건설이 엔지니어링 계약을 연장. 가동 목표는 2038·2039년으로 늦춰짐(보도).",
+   "o": "현대건설의 EPC 본계약 시점도 함께 뒤로 이동.",
+   "s": [
+    "현대건설"
+   ],
+   "u": "https://www.world-nuclear-news.org/articles/westinghouse-hyundai-ec-sign-kozloduy-contract-extension",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-11",
+   "k": "flat",
+   "t": "네덜란드 신규 2기 선호부지로 테르뇌전 지정",
+   "f": "2027년 하반기 선호결정 초안 예정.",
+   "o": "한수원은 과거 참여를 접은 시장으로 알려져 팀코리아 직접 영향은 제한적(추정).",
+   "s": [],
+   "u": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "smr",
+   "d": "2026-12-10",
+   "k": "down",
+   "t": "루마니아, 뉴스케일과 협력 종료 발표",
+   "f": "뉴클리어엘렉트리카가 조건 미충족을 이유로 종료 발표. 뉴스케일은 부지·상업조건 문제라고 반박.",
+   "o": "뉴스케일의 유럽 첫 사업 이탈. 두산·삼성물산 관련 기대 물량을 낮춰 봐야 함.",
+   "s": [
+    "두산에너빌리티",
+    "삼성물산"
+   ],
+   "u": "https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-10",
+   "k": "flat",
+   "t": "미국 AP1000, 첫 발주자가 없는 상태",
+   "f": "“준비됐지만 보글 이후 아무도 먼저 나서려 하지 않는다”는 현지 분석. 신규 대형 최종투자결정은 확인되지 않음.",
+   "o": "미국 물량 기대의 핵심 병목은 기술이 아니라 비용초과 위험 분담.",
+   "s": [
+    "현대건설",
+    "두산에너빌리티",
+    "한전기술"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSkZHckR2S1hQYm03LVl6Ri1VNUxUQzNnU2V5NEMtTGI5QzUyWXV0VWRiMlEtMUdQRTZwTGxJNnQ0MDBQYkxXeldjZm9WWDNuRFZ1SF92bG90eVBNOVl2M0FrZi1mSWJPVVFJRkcyUW9FM0lNSjNNWFBWMkk3OHR3c2Y5MHhaRzZoZkFpTVVyQzFwclRvbFE?oc=5",
+   "p": "Utility Dive"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-10",
+   "k": "up",
+   "t": "프랑스 EDF, EPR2 6기 최종투자결정",
+   "f": "총 728억유로(2020년 가격). 팡리·그라블린·뷔제 순, 2029년 착공 예상.",
+   "o": "유럽에서 다수 호기를 한 번에 결정한 사례. 자국 공급망 중심이라 국내 수혜는 제한적(추론).",
+   "s": [],
+   "u": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "kr",
+   "d": "2026-12-10",
+   "k": "flat",
+   "t": "두코바니 시공사 재선정 착수",
+   "f": "한수원 설명회에 대우건설 등 6개 건설사가 참석. 2027년 7월까지 새 시공계약 체결 목표.",
+   "o": "새 입찰은 확정금액(럼섬) 구조가 쟁점. 건설사 수익성보다 한수원 원가 확정에 유리한 조건(추론).",
+   "s": [
+    "대우건설",
+    "현대건설",
+    "삼성물산"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Yk03bm5EUzRkd3ZfOHZUeVBHRXdKcEk4MGgtN2stOG9GWElFMWtrZ21Tb2JyeUdJaFZRdUx3ZFd0YTREcDlseW1oV2JJSm5GWnlHNTA4bUpfUWPSAWBBVV95cUxQRWRpdHJOVnhqWVBMZGtlVl9ESXdFT2cwczhIRDRhUkZzek0yejZza1RMOWs2MkQ5V0tySjU4Y2ZjdFVFdEpEWk9mRTVSNlVSX1VfM1U3MDFPYl9zQXZrOHo?oc=5",
+   "p": "연합뉴스"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-09",
+   "k": "flat",
+   "t": "웨스팅하우스, 사우디 AP1000 2기 제안 승인",
+   "f": "약 2.3GW 규모의 예비 제안을 이사회가 승인.",
+   "o": "한국은 단독보다 미국 진영 내 협력 구도가 유력(추론).",
+   "s": [
+    "한전",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzU3c3ZSTVBSdktsSVJVdjBJQ2YxaFZyaDFiZlVwZV85RmJEUVU1akdhNWNsc2tjMDI2V3pKUEFMUUJVODJiOHhURlgtTjZBVDZ0OU8teDJDbnBwVUF2cUVzYlhuRnZ3MmRTS2plWEFYTE1DYzduTVlqM1B1djJHNFVEaGpRQTVzaXVxODZua3F3OTlxRWZWN3hnX05VaEhlcEE?oc=5",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "smr",
+   "d": "2026-12-08",
+   "k": "flat",
+   "t": "다우, 롱모트 투자결정 검토 2027년 시작",
+   "f": "엑스에너지 Xe-100 4기(320MW). NRC 건설허가는 11월 확보.",
+   "o": "인허가보다 투자결정이 남은 관문.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdnk1SFNSMVZKLXdWZnpVT2VPZk1McnRFUUhwUDQtQ2V5bHZMYWxWVS1pdnQ5bzBVWUZ1VFkyOHd6YXRoaEh2TDg5S0NNVVVRR1Ezem1rQkNTSlVGaWp4aUNaVlllaTgtc1lmOGo4bEJOYmpHUHhFZGtscDYyZ3BaeUtMcDFEMTBCcmNva1dKZ1ltRVZ1QUNPV1hKZGlVMG93eUNLVEZ3?oc=5",
+   "p": "Oil & Gas 360"
+  },
+  {
+   "c": "global",
+   "d": "2026-12-04",
+   "k": "down",
+   "t": "헝가리, 팍스 II 재검토",
+   "f": "2월 첫 콘크리트 이후 정부가 러시아 주도 사업을 재검토.",
+   "o": "착공 후에도 정치 위험이 남는 사례. 타임라인의 예상 가동연도는 유동적.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQkxsa2ZDdGpIUzRHUVBGTWM3czkxb3NfbHFCVDdmZ1kyXzBkcnItUVQybkNPaVVzV3ZsS3piUV8yMjB4aFc5VUNfek5IX3BaSDdOZFVieTJLRmpRLXNtWUZwWVdIY1hjdnVOdFJjY0Fpc0dyVi1mSnVsQy1peFBWQUdFaDN2Mlh3ZXg0eVV4aUpwcDBJeHZ3LXJyMlRvYjdWZXU4TDlQMW52VVcwWUFmZDJwR004ZDBUWkZtdkxqWGxydw?oc=5",
+   "p": "Reuters"
+  },
+  {
+   "c": "global",
+   "d": "2026-11-30",
+   "k": "up",
+   "t": "미국 팰리세이즈 재가동 막바지",
+   "f": "연료 장전을 마치고 저온정지 상태(Mode 5) 진입.",
+   "o": "폐로 결정 원전의 첫 재가동 사례에 근접.",
+   "s": [
+    "현대건설"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXdTSmY1VkZKM0tzRUMzMm41bUo1YXlBd1hBdTdWR04zd1NFc0NseWNrVkk3V212QzBxNlhwd2M1b1hlOXZRYi0yYVEtTWxST2tkZkxHdHRjd2s1YkNIT0c3Vk54al81dGx3OTRwMlpEYXRaSUszU1pNWFlDSkVwVkJaekt4Y2IydGxIeDhnU1J5UVk?oc=5",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "smr",
+   "d": "2026-11-27",
+   "k": "up",
+   "t": "NRC, 블루에너지 텍사스 건설허가 신청 접수",
+   "f": "가스 발전으로 시작해 원전으로 전환하는 사업.",
+   "o": "초기 전력은 가스터빈이 담당하는 구조.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXI1c2E4ZnNvWnB4QzdxWnhLalFZSHJtRy1EQm1fYTRnNHJMdjBZaVd3My0tclpUUFJNajlNNjV2NGJpVGcweWV1QzFuY29sOFR5RENPU19NaEZmZ0tJUEd3QmlqV2tzT0U2Yl9SU3JheE00RG9uS2pNbGR6RFF0U19FNUhWQXJQQmFwcEt4LXVJUDY3OUVDNDZ5Uy1mcXBJdzI1TERR?oc=5",
+   "p": "POWER Magazine"
+  },
+  {
+   "c": "global",
+   "d": "2026-11-26",
+   "k": "down",
+   "t": "가시와자키-가리와 7호기 재가동 추가 지연",
+   "f": "도쿄전력이 테러대책 시설 완공 지연을 발표.",
+   "o": "일본 LNG 수요 감소 시점도 함께 지연.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83cG5MMm5fdzJOR0lWMmhPd25lYkFoWGJMejhyWnRVOFZPRnpHVVZiQmZEWkhESnJvWEtQNk1KYmUxMlZoeWhuTi1TZw?oc=5",
+   "p": "一般社団法人 日本原子力産業協会"
+  },
+  {
+   "c": "global",
+   "d": "2026-11-20",
+   "k": "down",
+   "t": "폴란드 첫 원전 EPC 계약 2027년 초로 연기",
+   "f": "웨스팅하우스·벡텔과의 본계약이 내년 초로 이동. 2028년 착공 목표는 유지.",
+   "o": "AP1000 유럽 첫 본계약이라 기자재 하도급의 선행지표.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMnIxNHF1SC13ZFNvemU1WDNiUVZ2LVZnaS1odmdCX0lONlJLZ0sxSzFRbHVtN01OSDNxQjZiMkViN1laNnAxMVptdERSb0RnOVNJdmYzSzV6a0hEclZEajZvdVFmX1BmWTVndGlCbjdwbFZ3bGdkOURkQU9PU1dFM3oyLWE4bmxNYW5BT3NnTG00MjdfaGxaVDN2bXlDdzQ3?oc=5",
+   "p": "energynews.pro"
+  },
+  {
+   "c": "kr",
+   "d": "2026-11-20",
+   "k": "down",
+   "t": "두코바니 시공 공동협약 종료",
+   "f": "대우건설·두산 컨소시엄과의 시공협약을 공식 종료. 물량 증가분 정산 방식에서 이견.",
+   "o": "주계약과 주기기 계약은 유지. 시공 원가가 재산정되는 구간.",
+   "s": [
+    "대우건설",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRGowT1RLMG1XT0s1MFRFb1B6eEpuVHg3WHJMYVNHNXFNRmpTcTVJb1Z3NWo1RmtPVktUR2NBbXBGNFI2eGFyNHNxT1VXelphNE1jRW9HZnNfbExGYU5zYm13Ti1Jdk9UZ2ZLZ1MzbTg2eUUya01VS1dMR25VaVMzWUFtMEJ6eUk3RlE?oc=5",
+   "p": "글로벌이코노믹"
+  },
+  {
+   "c": "kr",
+   "d": "2026-11-15",
+   "k": "up",
+   "t": "영덕 신규 원전 2기 발전사업 허가안 의결",
+   "f": "발전사업 허가안이 원안 의결. 첫 호기 2037년 준공 목표(보도).",
+   "o": "11차 전기본 물량의 인허가가 실제로 시작된 단계.",
+   "s": [
+    "한전기술",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uUnhiTnBnNWJfaWEzTHhCdUtvZkU2VHVSVm1ibWdEQS1kYTFXaGtJWnBKV09QMkhKc3QwOFd2c0k0XzVsN1R1ZjlJS193aFVrR2ZEdUYwZEN0dw?oc=5",
+   "p": "경북매일"
+  },
+  {
+   "c": "smr",
+   "d": "2026-11-12",
+   "k": "down",
+   "t": "달링턴 SMR 1호기, 2030년·예산 목표 미달",
+   "f": "온타리오전력(OPG)이 일정과 비용 목표를 지키지 못한다고 인정.",
+   "o": "서방 첫 상업용 SMR의 비용 검증이 후퇴. 후속 BWRX-300 사업 경제성에도 부담.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1lhTFBpMkVRNmhJUVI1ZFI0WUh5a1lDWHBCREp1dGk0eWNCVmdHUDFHNzhGSGxyTjFjMVVsNGxLUmIyWDJXSFo0ekxFdDEyX0NGUnpiZnBNdC05TmZGTHc0X3dHM3Y1Z2ZlQVVWSUJ5dG4yUlVQYU1SZ3lVbUtqLUpzRG42TUNFSmkySm9Tcl9rblpySjR0OEpFTQ?oc=5",
+   "p": "energynews.pro"
+  },
+  {
+   "c": "smr",
+   "d": "2026-11-10",
+   "k": "up",
+   "t": "중국 링룽 1호(ACP100) 고온기능시험",
+   "f": "상업용 육상 소형 가압경수로 중 가장 앞선 공정.",
+   "o": "실제 운전 실적은 중국이 먼저 확보할 가능성.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQmxVNmE2UV8wTkJ0LTd6LUZVMTZfSkw5VmFMU1JBREhVTWRlaTZtcm5YSHg3WnI2MERER3ZZdE9neEJFU0NBUTYzYTRNUm9XekxVRVFPWGl3OWkzUDhwcmxTWUtUMThRSjNnam1IaElrWldtZW9hZDFoX0VQVEtPQmlseG9LbmVmYjZKajFjQTVvRklXWHAyMU1fZ2E4R3RjWTFYcGFMdjlWUnVaMXc?oc=5",
+   "p": "oEnergetice.cz"
+  },
+  {
+   "c": "smr",
+   "d": "2026-11-09",
+   "k": "up",
+   "t": "NRC, 롱모트 Xe-100 건설허가",
+   "f": "다우 텍사스 부지, 4기 320MW.",
+   "o": "나트륨(3월)에 이은 미국 비경수로 상업 건설허가.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1V4N2hFaGVGWDF6a29paFF5QWxaS0pHLW0yQnE1cDdvUnBheE5TOWgyc3hYVWhzWVAydHFzb0ZSVEdxZTVET2hlZFRWLThDR2FMZjVNSEtNMUl1S1NZOEpWWDBhMTZ2Y1Q2UGU2OGl1VjlsTW8yNVZqRDlrQXc0V0k2MGhqelpLMVRJT21PUDdDZ1haRDBwQU9BYURqTnMzWmFJN2tlWkxBT3lyYTlmTzcwZw?oc=5",
+   "p": ""
+  },
+  {
+   "c": "kr",
+   "d": "2026-11-03",
+   "k": "flat",
+   "t": "한·튀르키예 원전 금융 협력",
+   "f": "시놉 원전 금융조달 등 협력 문서에 서명.",
+   "o": "수주 확정이 아닌 협력 단계.",
+   "s": [
+    "한전"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEhoTlZBWjFmSWoxRml4U3NKNjNYMm9aTHFEeGdIVk5BamNJUTVrRW1BTmtXSmkzZndBRkVCOUxicmVFdndNeWJ5TzFHMG10aWM2and4SmVTdW5UbXB3R08wTzBmU3ROQnZiYndIMFROUnBEZWhJckY3VS1MejBoSEpyMFI3S3FkTE4zaUhXb3BNX1JKb3FpTWt6cjgxQlBscFJkS2FQOVM?oc=5",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "smr",
+   "d": "2026-10-29",
+   "k": "up",
+   "t": "두산에너빌리티–뉴스케일 첫 원자로 제작 계약",
+   "f": "핵심 기기 본제작에 착수.",
+   "o": "국내 SMR 제작 매출이 실제로 시작되는 신호. 최종 수요처 확정 여부는 별도 확인.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3UDRrR2xCZGcwU0N4RWxIQzctTnF0M1UtMW1zTHFiZWV1X2FueHdnUUJ2dlR2cEwyc0Z6RlVPRjFVZWp0OEYtTXpYM1ZtUWVFX0NJN01CZXpsTklsMDVRdmtNaU5XTjRFdEVla9IBcEFVX3lxTE1ZNHhUTzYwMTZUY0Foekw5azB6Qy1kZ2VsSzVDTGw2V3JVcmR4UUpMRllta2xKOGJrMnRvRnZlTG92VjBPeUpOS25NMVdNSDdvWUN4QXdoRnRZeVNyWDhBYkNDampUd3hXSjVfcmVOXzY?oc=5",
+   "p": "전기신문"
+  },
+  {
+   "c": "kr",
+   "d": "2026-10-27",
+   "k": "up",
+   "t": "원안위, 고리 3·4호기 계속운전 허가",
+   "f": "3호기 2034년, 4호기 2035년까지 10년 연장. 2027년 상반기 순차 재가동 전망.",
+   "o": "950MW 2기 복귀는 원전 이용률과 한전 구입비에 우호적. 같은 양만큼 LNG 발전 수요는 감소 요인.",
+   "s": [
+    "한전",
+    "한전KPS"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmLTFkVi15M29BUjFsYmlRU0tpUnNObzY0RFdYVFczbmROU0dtLVM1RW1uSjRHSTllYUVBM1FuQW1zY2YyQm1sSU1CYzFRcnZCTnVlMjJsWko5b3fSAWBBVV95cUxPb1ZZd1YyUXJkVUhrQU83OWNJU3EzTC1vLXd0RzVLdkNlX1l1bkQtYUw4RkVGMGFGT0VBZUR0bjdMLXNLc1A5SmQwcnlFMGJIMFJKNFNMS0VpWFRXYXhiNFo?oc=5",
+   "p": "연합뉴스"
+  },
+  {
+   "c": "global",
+   "d": "2026-10-21",
+   "k": "flat",
+   "t": "켄터키 AP1000 6기(6.6GW) 구상",
+   "f": "더뉴클리어컴퍼니가 제안. 인허가·투자결정 전 단계.",
+   "o": "발표 용량과 실제 착공의 격차를 감안해야 함.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQby0yV3JQVndwWUtkM3ItNDRLWWJzSUtUdnlhSEVoZmU3bURfbzNmM3lWN1hYMjA2cUtZaGtyekdpM0pTZzFyWW5PX1lUT1FLS3ZCMmJSSEJGSXdSNVctbWtmX3VPS1JnQThnU1pzOTB2bHNkcjZ4eFFtRENQNy1xeTFxOF9GSFkxMERJZVpEZkU4TEdOZlE?oc=5",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "kr",
+   "d": "2026-10-14",
+   "k": "flat",
+   "t": "국내 4개 그룹의 웨스팅하우스 지분 투자 검토",
+   "f": "SK·삼성·현대·두산이 최대 약 4조원 지분 투자를 검토(보도). 계약 체결 공시는 미확인.",
+   "o": "성사 시 AP1000 공급망 참여 폭이 관건. 지분 규모·의결권 조건은 [미확보].",
+   "s": [
+    "두산에너빌리티",
+    "현대건설",
+    "삼성물산"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZDhwbzNDR3J5dTN3amRXMEZabnVGbnBNSEVQZ3B1U0hpUjdtUDNHN2doTDhNdi1Xb1dwQ005c1dVRTgyMW5rcl9ndmVMUzFtdTVaMVpn?oc=5",
+   "p": "중앙일보"
+  },
+  {
+   "c": "kr",
+   "d": "2026-10-01",
+   "k": "up",
+   "t": "대미투자 원전 8기·1,200억달러 계획",
+   "f": "미국 대형원전 8기에 최대 1,200억달러 투자 계획. 이 중 2기는 한국형으로 보도.",
+   "o": "11월 하순 산업장관이 진전이 더디다고 언급해 부지·일정은 미정. 계획 금액을 수주로 환산하기 이름.",
+   "s": [
+    "한전",
+    "한전기술",
+    "두산에너빌리티",
+    "현대건설"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iZzZWQnp5NTdGT21TRDN3cldrUTdfMzNoWFo1bUtJYkhrOHFjZXgzOUZrdXZfQWRoQVdtVFhNcTRaU0lBQVhJT0FyaXFJRjdVMWJDZllubHJydw?oc=5",
+   "p": "경향신문"
+  },
+  {
+   "c": "smr",
+   "d": "2026-09-29",
+   "k": "up",
+   "t": "TVA 클린치리버 BWRX-300 건설허가",
+   "f": "미국에서 BWRX-300의 첫 건설허가.",
+   "o": "허가 이후 투자결정과 비용 확정이 남음.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2JlcngyYzYweDZhdUFESXZnalhTbm44bG54R0ZBdkVKVW1YQWE2SDRvTUNNYmdPTHRFN0RSR1p2c0dnSkktbndpWDl3dTd1VjN1S2h3SjZaZkNiTENFMk5kcHlQTUROa1BNNm5uNmpfZVhVMWk3UU0tOFRJOGgzVjVpRVVZV0NUcHpNNDV1VkEtdzIzRXp0STFGTDJxWnc?oc=5",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "kr",
+   "d": "2026-09-28",
+   "k": "down",
+   "t": "새울 3호기 상업운전 12월로 연기",
+   "f": "4월 임계 이후 8월 자동정지, 9월 배관 누설 정지를 거쳐 12월로 연기(보도). 실제 개시 여부는 [미확보].",
+   "o": "1,400MW 신규 물량의 반영 시점이 밀림. 후속인 새울 4호기 일정도 확인 필요.",
+   "s": [
+    "한전",
+    "한전기술"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LWTQzRGl2Qzhfcl9tYXpLbm02RFdwN1ptREVLWEoyRDF5Nl9VbXc1dUs2NEM1RlNqMHpqYk1lWjVxMURsLXRXMnhRTUpWX0NjbU9OMkVRU3Y3d3lxR3loUlQxOV9PYzQ?oc=5",
+   "p": "울산시민신문"
+  },
+  {
+   "c": "smr",
+   "d": "2026-09-21",
+   "k": "down",
+   "t": "벡텔, 테라파워 나트륨 사업에서 이탈",
+   "f": "주시공사 교체.",
+   "o": "공정·원가 재산정 가능성.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUhKTTU3bkw3OW56RE1ieE94ZkNOa1hBZFVXejd2T3pRMldaejhzV3ROZDVGVC1FVEtnb0lJRzkxdlpCNWx3UzJLRjljbVFXQVEyQnF2eE54NUhwdGV3SWxiVVY1Y004dnVvN1NwY0VkZWc4Y0MxS2R4UHpWTUNzZkdOa1RBSHFkMjdqRFlMRTVIR2U0eDZhZ0dlQVFXQQ?oc=5",
+   "p": ""
+  },
+  {
+   "c": "smr",
+   "d": "2026-09-11",
+   "k": "up",
+   "t": "국내 SMR 특별법 시행",
+   "f": "2월 국회 통과 후 시행. 정부는 2035년 상용화 목표.",
+   "o": "실증·부지·인허가 지원의 법적 근거.",
+   "s": [
+    "한전기술",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zUm4tcFBzM1gxMTVyTG9iYU9JUWVXaEtUMFJlWi1wTHhHUkJjTlhhV0gtbHpyXzJYVjJNTEQzQjJ3SkxYQWg1dkNjR1VmWk9ibnQ3SG9tYzJXVEh1OGJOV3NlMUw1MnR4M1BFeg?oc=5",
+   "p": "대한민국 정책브리핑"
+  },
+  {
+   "c": "smr",
+   "d": "2026-08-14",
+   "k": "up",
+   "t": "두산에너빌리티, 테라파워 핵심 기자재 수주",
+   "f": "나트륨 초도기용 기자재 본계약.",
+   "o": "뉴스케일·엑스에너지에 이은 세 번째 노형.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XNzM5NUFoTENZa3VTRDltUVJtZDJ3eDJ3MGlWZHJNeC1HNmtQNlE4N0ZCZEpzOGljZWs0d0VaLVN0SjhtMmhqV3JlSmtQWGVNR0FZdVpMckdmMVnSAWBBVV95cUxNVVctUnlGVHpfakdqb1pwR0xkbzFKR016NmF5QU16YUloaHF6VTNtaUNOcWxBZmRRYnlYek43c3JvaGRfMnlKRWFyNElua1oyX2FudUhDOENyLW92YkFWUms?oc=5",
+   "p": "연합뉴스"
+  },
+  {
+   "c": "smr",
+   "d": "2026-07-29",
+   "k": "up",
+   "t": "체코, 롤스로이스 SMR 선정",
+   "f": "10월에는 테멜린 환경영향평가를 제출.",
+   "o": "두산은 롤스로이스와 유럽 공급 협력을 체결(5월 보도).",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yMXRPVHVOeVhjcHNXZWloZ2lRWFhKTGh4LW1pWkhLNmlnaW83Rk0wejd4RTV3bGdQdTItM2M0dEt2eGFMdGM5WjJ0aHlRRmxHYVZna3dTQ0Z5NHR5dmNsQTVhbzE2OS1xNG8xSU1PeFV3UE5oUjJHWFFfVQ?oc=5",
+   "p": "Nuclear Engineering International"
+  },
+  {
+   "c": "global",
+   "d": "2026-06-23",
+   "k": "up",
+   "t": "미 에너지부, 원전 10기 공급망에 175억달러 대출",
+   "f": "장납기 기자재 선발주를 위한 대출을 제시.",
+   "o": "단조품·주기기 선발주가 본계약보다 먼저 나올 수 있는 통로.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSk5wMmt4N0QyWFhOTkhsYWVfUDViS1U4aC0xanNwTjhCY2NLOGRZV1liS3FWR0N5aGM2SExDY1JrTURTYXRSZ1pHVGc3Nm1ULWMyRW9SZG9zelZlRFo1TmQ4ZDUzNnNaaDcyWktFc2hrSXZrcy1QUC11SzhXcTF0LWJoOXh5d1ZEeVZZNXM5ZmZxdWMwWC1MTklIWW10T3ln?oc=5",
+   "p": "Utility Dive"
+  },
+  {
+   "c": "kr",
+   "d": "2026-06-18",
+   "k": "up",
+   "t": "신규 대형원전 2기 영덕, 첫 SMR 기장",
+   "f": "대형원전 2기 부지로 경북 영덕, i-SMR 부지로 부산 기장을 선정.",
+   "o": "2015년 이후 처음으로 신규 부지가 확정된 사건(추정).",
+   "s": [
+    "한전기술",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXFGV1BuaGdXWjlSWlVBclMwc1FCR25CR0pHQWtLanVJbGF6SDNxMjV3VjQwYk4ydVJQSldHZ0lZWmdhNGh1TnRETVdPUjVRaXpnVVlLREVudkJ2dGticHRlWDFMdXYtWkZrM0xnb1pzUWE1TWRZMFRheWJIQzc5N2Y4WVEyS3o0MWFVN3JR?oc=5",
+   "p": "조선일보"
+  },
+  {
+   "c": "smr",
+   "d": "2026-06-04",
+   "k": "up",
+   "t": "우즈베키스탄 지자흐 원전 착공",
+   "f": "러시아 주도. 대형 2기와 RITM-200N 소형로를 함께 짓는 2.1GW 구성(보도).",
+   "o": "러시아형 육상 소형로의 수출 사례. 세계원자력협회 목록에는 아직 건설 중으로 반영되지 않음.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenlvM1NjaVNuNFdlUXpVWlgtM0FYNGRKUFNoc2Nkck02ZkdKR09IeTBnMk5zZC0wNEJuR3Y1RFZuUlFrc0t0Z3RxaF96a3ZZNTB5eEFkWTN5N0lDeHFEOHdRTWhMT2xVdGN2MmExa3VUcnNWSERkWUVrLUlCb1BZOTVHTTZ2ODdncjdudGxuOW93WFJNOHk4dHlRdlVyQ0NucnI0RUFRSy1sb1BC?oc=5",
+   "p": "Reuters"
+  },
+  {
+   "c": "smr",
+   "d": "2026-03-04",
+   "k": "up",
+   "t": "NRC, 테라파워 나트륨 건설허가",
+   "f": "와이오밍 케머러 345MW 소듐냉각로.",
+   "o": "미국 비경수로 상업로 허가의 선례.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQldTbjhjU2hzYS1VLVhhOWt1dkdNeDhNXzVSclA4aDBvRGtuS3pHUkhOTlFoMWljVmNZSmppSFdHWUVOUEM3SzNkM1Z3YkRWVXEyY0RKMjRUaW13TnhaTFliQkdzbzc0LXFmU1g1NXNiN2pEcE0xa1ppcEw3bVliRFdqU0NmS0RJWW0tOWJPbk1ITnVTb2k1bVl3?oc=5",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "smr",
+   "d": "2026-02-26",
+   "k": "up",
+   "t": "i-SMR 표준설계인가 신청",
+   "f": "2028년 인가, 2035년 초도기 완공 목표.",
+   "o": "한전기술 설계, 두산 주기기 구조(추정).",
+   "s": [
+    "한전기술",
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWmVuZ2YyTWpoWnVpRnMwaGppdDRGM3FLOHVXZ2MzNEduSEgzWTlET0pkOTJYOHhvenktLWlNUjlJbzF6QV94WTU0UzM5NE12WWxLaU92RFlvVlnSAWBBVV95cUxNQUxrV01iR21jaEpkRzFJc1JvdXdkM0dhM0cxMzBXdmtSU2tsN09oMGdRZFFqbFZSTnE1dlgwWWZyNlpDVC1LcWNjVGVsdkt1bVFMUmsxTFVBVExJaXhWZ3g?oc=5",
+   "p": "연합뉴스"
+  },
+  {
+   "c": "global",
+   "d": "2026-02-05",
+   "k": "up",
+   "t": "헝가리 팍스 II-1 첫 콘크리트",
+   "f": "러시아형 VVER-1200 착공.",
+   "o": "12월 재검토 보도와 함께 볼 것.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkNvUjllek5fblNOVVlpOHY5VFViX3RsUjZKUDZDRUZiX2QyczdYTVRvSWNJQlpkcjhHQ1ZDdXgwcEI0RTJoV3hLWXlNb2JhMHk0NE9UaFRQNG1IczR5RUFYOFVxeXBOVWZPc096bHBtVVRLVTJ4MXlGOExFNXUzYXRuRlZLMHFuVVFSNnpvU0ljcWwyWk1aOWNzYUtFMk0?oc=5",
+   "p": "World Nuclear News"
+  },
+  {
+   "c": "smr",
+   "d": "2025-12-18",
+   "k": "up",
+   "t": "두산–엑스에너지 16기 기자재 예약 계약",
+   "f": "Xe-100 16기 물량을 예약하고 SMR 전용 공장을 증설.",
+   "o": "예약 계약이라 최종 발주로 확정되는 비율을 추적해야 함.",
+   "s": [
+    "두산에너빌리티"
+   ],
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOHQtc2RUTkJiM29mMEJJMXo3RV9BM1pUOUVsbkl4NFBnZTZUOWRnWFI3TC13Z0FrT2JFa0FMLUZrSFVBNkJUOUMtNlZWc0pkMGx0V2VQaFJsWEg1bTMza0FORnlXaFVoVDd4dGlGNFd5UVlkR3pyOW1LcTVxLXNidUEwMnVSTzNoNHFEdXdrSmVieU8zNWxrOXJ4ZTlsYWY0XzJLQzNoN3NZd2R6cVdQU1B1T0hXdUQ1RElfUXdoSXhUVWtZYUZCT3I0U3VDYWZRTUZacUpjMXU?oc=5",
+   "p": "X-energy"
+  },
+  {
+   "c": "global",
+   "d": "2025-07-22",
+   "k": "up",
+   "t": "영국 사이즈웰 C 최종투자결정",
+   "f": "총 380억파운드, EPR 2기.",
+   "o": "영국 원전에 규제자산(RAB) 방식을 적용한 사례.",
+   "s": [],
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLU1Cb2ZjdmxWcHl4c2lpMExfS2k2T0NqWmNWaUoxWld4R1FuLXBOTE9STkhERHhpeFk3MjdxVGIxZmlkOWVMWFd2Z1hiWjBTYmpEY3JfYnpGdklIRkRsS1R2MUoweHFyNVBheXZ6dTNmX2pMb0RKRXBodkNZaE5PQkdTQk1QQklCYUNxTG51VDZPN0xlRHluVA?oc=5",
+   "p": "GOV.UK"
+  }
+ ],
+ "milestones": [
+  {
+   "d": "2027-01",
+   "c": "kr",
+   "t": "12차 전력수급기본계획 정부안",
+   "n": "원전 비중과 신규 기수 확정 여부",
+   "b": "보도"
+  },
+  {
+   "d": "2027 상반기",
+   "c": "kr",
+   "t": "한빛 1·2호기 계속운전 심의",
+   "n": "원안위 상정 계획",
+   "b": "공식 계획"
+  },
+  {
+   "d": "2027 상반기",
+   "c": "kr",
+   "t": "고리 3·4호기 재가동",
+   "n": "허가 후 설비 확인",
+   "b": "보도"
+  },
+  {
+   "d": "2027 상반기",
+   "c": "kr",
+   "t": "고준위 방폐장 부지 공모",
+   "n": "2038년 이전 부지 확정 목표",
+   "b": "보도"
+  },
+  {
+   "d": "2027 초",
+   "c": "global",
+   "t": "폴란드 AP1000 EPC 본계약",
+   "n": "2026년에서 연기",
+   "b": "보도"
+  },
+  {
+   "d": "2027-07",
+   "c": "kr",
+   "t": "두코바니 새 시공계약",
+   "n": "입찰은 상반기",
+   "b": "한수원 목표"
+  },
+  {
+   "d": "2027",
+   "c": "smr",
+   "t": "다우 롱모트 투자결정 검토",
+   "n": "Xe-100 4기",
+   "b": "회사 계획"
+  },
+  {
+   "d": "2027 하반기",
+   "c": "global",
+   "t": "네덜란드 테르뇌전 선호결정 초안",
+   "n": "대형 2기",
+   "b": "공식 계획"
+  },
+  {
+   "d": "2028",
+   "c": "global",
+   "t": "폴란드 첫 원전 착공",
+   "n": "AP1000 3기",
+   "b": "공식 목표"
+  },
+  {
+   "d": "2028",
+   "c": "smr",
+   "t": "i-SMR 표준설계인가",
+   "n": "신청 2026년 2월",
+   "b": "한수원 목표"
+  },
+  {
+   "d": "2029",
+   "c": "kr",
+   "t": "두코바니 5호기 착공",
+   "n": "APR1000",
+   "b": "사업 목표"
+  },
+  {
+   "d": "2029",
+   "c": "global",
+   "t": "프랑스 팡리 EPR2 착공",
+   "n": "6기 순차",
+   "b": "공식 목표"
+  },
+  {
+   "d": "2030",
+   "c": "smr",
+   "t": "i-SMR 초도기 착공",
+   "n": "부산 기장",
+   "b": "사업 목표"
+  },
+  {
+   "d": "2030",
+   "c": "global",
+   "t": "미국 대형원전 10기 착공 목표",
+   "n": "행정명령 목표",
+   "b": "정부 목표"
+  },
+  {
+   "d": "2032",
+   "c": "kr",
+   "t": "신한울 3호기 준공",
+   "n": "2025년 5월 착공",
+   "b": "사업 목표"
+  },
+  {
+   "d": "2033",
+   "c": "kr",
+   "t": "신한울 4호기 준공",
+   "n": "2026년 5월 착공",
+   "b": "사업 목표"
+  },
+  {
+   "d": "2035",
+   "c": "smr",
+   "t": "i-SMR 초도기 완공",
+   "n": "",
+   "b": "한수원 목표"
+  },
+  {
+   "d": "2036",
+   "c": "kr",
+   "t": "두코바니 5호기 가동",
+   "n": "",
+   "b": "사업 목표"
+  },
+  {
+   "d": "2037",
+   "c": "kr",
+   "t": "영덕 신규 원전 첫 호기 준공",
+   "n": "",
+   "b": "보도"
+  },
+  {
+   "d": "2038~2039",
+   "c": "global",
+   "t": "코즐로두이 7·8호기 가동",
+   "n": "AP1000",
+   "b": "보도"
+  }
+ ],
+ "smr": [
+  {
+   "m": "BWRX-300",
+   "v": "GE버노바 히타치",
+   "l": "캐나다 달링턴",
+   "mw": "300",
+   "st": "건설 중",
+   "n": "2030년 목표 미달 인정",
+   "k": "—"
+  },
+  {
+   "m": "BWRX-300",
+   "v": "GE버노바 히타치",
+   "l": "미국 클린치리버(TVA)",
+   "mw": "300",
+   "st": "건설허가(2026-09)",
+   "n": "투자결정 전",
+   "k": "—"
+  },
+  {
+   "m": "나트륨",
+   "v": "테라파워",
+   "l": "미국 케머러",
+   "mw": "345",
+   "st": "건설허가(2026-03)",
+   "n": "시공사 교체",
+   "k": "두산에너빌리티 기자재"
+  },
+  {
+   "m": "Xe-100",
+   "v": "엑스에너지",
+   "l": "미국 롱모트(다우)",
+   "mw": "320(4기)",
+   "st": "건설허가(2026-11)",
+   "n": "투자결정 검토 2027년",
+   "k": "두산에너빌리티 예약"
+  },
+  {
+   "m": "Xe-100",
+   "v": "엑스에너지",
+   "l": "미국 펜실베이니아(아마존·비스트라)",
+   "mw": "960(12기)",
+   "st": "타당성 검토",
+   "n": "2026-12 발표",
+   "k": "두산에너빌리티 예약(가능성)"
+  },
+  {
+   "m": "VOYGR",
+   "v": "뉴스케일",
+   "l": "루마니아 도이체슈티",
+   "mw": "462(6기)",
+   "st": "협력 종료 발표(2026-12)",
+   "n": "뉴스케일은 협의 지속 의사",
+   "k": "두산에너빌리티·삼성물산"
+  },
+  {
+   "m": "SMR-300",
+   "v": "홀텍",
+   "l": "미국 팰리세이즈",
+   "mw": "약 680(2기)",
+   "st": "건설허가 심사",
+   "n": "2026-01 신청서 일부 제출",
+   "k": "현대건설"
+  },
+  {
+   "m": "롤스로이스 SMR",
+   "v": "롤스로이스",
+   "l": "영국 윌파",
+   "mw": "약 1,410(3기)",
+   "st": "사업 개발",
+   "n": "의견수렴 진행",
+   "k": "두산에너빌리티 협력"
+  },
+  {
+   "m": "롤스로이스 SMR",
+   "v": "롤스로이스",
+   "l": "체코 테멜린",
+   "mw": "약 470",
+   "st": "환경영향평가",
+   "n": "2026-10 제출",
+   "k": "두산에너빌리티 협력"
+  },
+  {
+   "m": "ACP100(링룽 1호)",
+   "v": "중국핵공업집단",
+   "l": "중국 창장",
+   "mw": "100(순출력)",
+   "st": "시운전",
+   "n": "고온기능시험(2026-11)",
+   "k": "—"
+  },
+  {
+   "m": "RITM-200N",
+   "v": "로사톰",
+   "l": "우즈베키스탄 지자흐",
+   "mw": "55",
+   "st": "건설 중",
+   "n": "2029년 가동 목표(보도)",
+   "k": "—"
+  },
+  {
+   "m": "i-SMR",
+   "v": "한수원·원자력연",
+   "l": "한국 기장",
+   "mw": "680(4모듈)",
+   "st": "표준설계인가 심사",
+   "n": "2028 인가 · 2035 완공 목표",
+   "k": "한전기술·두산에너빌리티"
+  }
+ ]
+}

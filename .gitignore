@@ -44,3 +44,6 @@ data/ici/*.png
 !data/kdhc-oh.json
 !data/skgas-ir-indicators.json
 !data/seoul-forecast.json
+!data/nuclear-world.json
+!data/nuclear-news.json
+!data/nuclear-events.json

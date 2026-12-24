@@ -317,3 +317,5 @@ catalog.push(
  item('jp_fuel_lag','일본 연료비조정 시차(期ずれ) 지표','해외·일본','%','월간','엔화 연료비 지수(Brent 70%·Newcastle 석탄 30%, 2020=100) 당월 ÷ 3~5개월 전 평균 − 1. 일본 전력 요금의 연료비조정 단가는 3~5개월 전 3개월 평균 수입가로 정해진다. (+)면 원가가 요금보다 빨리 올라 일시 손실(期ずれ差損), (−)면 일시 이익. 가중치는 자체 가정(C등급).',[e(JPU,'(+) 확대 → 분기 경상이익 감소(시차 손실), (−) → 시차 이익. 일본 전력주 분기 실적 서프라이즈의 최대 변수','3~5개월 시차',0)],{priority:'핵심',sourceHint:'자체 산출 · ICE Brent·Newcastle·FRB 엔/달러',staleDays:40}));
 // 기존 유가 계열을 '유가' 탭에도 표시
 for(const id of ['wti_cl1','brent_b1','dubai_d','wti','brent','dubai','wti_m12','brent_m12']){const c=catalog.find(v=>v.id===id);if(c)c.tabs=[...(c.tabs||[]),'유가'];}
+// 2026-12-24 원전 탭에도 함께 표시
+for(const c of catalog)if(/^nuclear/.test(c.id))c.tabs=[...(c.tabs||[]),'원전'];
